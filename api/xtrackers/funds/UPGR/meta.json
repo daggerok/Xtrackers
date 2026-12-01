@@ -8,18 +8,18 @@
   "terValue": 0.35,
   "terGross": "0.35%",
   "terGrossValue": 0.35,
-  "nav": "$20.00",
-  "navValue": 20,
-  "aum": "$500,037",
-  "aumValue": 500037,
-  "asOfDate": "2026-11-27",
+  "nav": "$20.18",
+  "navValue": 20.18,
+  "aum": "$504,643",
+  "aumValue": 504643,
+  "asOfDate": "2026-11-30",
   "inceptionDate": "2023-07-13",
   "exchange": "NASDAQ",
-  "closePrice": "$20.21",
-  "closePriceAsOfDate": "2026-11-30",
-  "premiumDiscount": "-0.07%",
-  "premiumDiscountValue": -0.075,
-  "premiumDiscountAsOfDate": "2026-11-27",
+  "closePrice": "$20.72",
+  "closePriceAsOfDate": "2026-12-01",
+  "premiumDiscount": "0.15%",
+  "premiumDiscountValue": 0.1487,
+  "premiumDiscountAsOfDate": "2026-11-30",
   "cusip": "23306X704",
   "isin": "US23306X7049",
   "distributions": {
@@ -84,13 +84,13 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-10-30",
-      "ytd": -12.49,
-      "yr1": -18.72,
-      "yr3": 6.64,
+      "asOfDate": "2026-11-30",
+      "ytd": -14.31,
+      "yr1": -15.86,
+      "yr3": 3.69,
       "yr5": null,
       "yr10": null,
-      "sinceInception": -4.36
+      "sinceInception": -4.85
     },
     "quarterEnd": {
       "asOfDate": "2026-09-30",
@@ -103,22 +103,22 @@
     }
   },
   "metrics": {
-    "ytd": -12.49,
-    "tr1y": -18.72,
-    "cagr3y": 6.64,
+    "ytd": -14.31,
+    "tr1y": -15.86,
+    "cagr3y": 3.69,
     "cagr5y": null,
     "cagr10y": null,
-    "tr3y": 21.27,
+    "tr3y": 11.48,
     "tr5y": null,
     "tr10y": null,
-    "siAnn": -4.36,
-    "dividendYield": 11.05,
-    "dividendYieldText": "11.05%",
+    "siAnn": -4.85,
+    "dividendYield": 10.95,
+    "dividendYieldText": "10.95%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 0.32,
-    "secYieldText": "0.32%",
+    "secYield": 0.31,
+    "secYieldText": "0.31%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
-    "performanceAsOf": "2026-10-30"
+    "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 46,
-    "asOfDate": "2026-11-27",
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/UPGR/Securities"
   },
   "history": {
@@ -134,11 +134,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 851,
-    "asOfDate": "2026-11-30",
+    "totalRows": 852,
+    "asOfDate": "2026-12-01",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/UPGR/Performance + https://query1.finance.yahoo.com/v8/finance/chart/UPGR"
   },
-  "generatedAt": "2026-12-01T04:59:02.790Z",
+  "generatedAt": "2026-12-01T17:25:28.284Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -158,12 +158,12 @@
     "indexTicker": "SOLUSGIT"
   },
   "yields": {
-    "dividendYield": 11.05,
-    "dividendYieldText": "11.05%",
+    "dividendYield": 10.95,
+    "dividendYieldText": "10.95%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 11.05,
-    "secYield": 0.32,
-    "secYieldText": "0.32%",
+    "distributionRate": 10.95,
+    "secYield": 0.31,
+    "secYieldText": "0.31%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

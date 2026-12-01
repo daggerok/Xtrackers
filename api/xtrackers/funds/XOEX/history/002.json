@@ -2,7 +2,7 @@
   "ticker": "XOEX",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1018,
+  "totalRows": 1019,
   "headers": [
     "Date",
     "NAV",
@@ -114,8 +114,14 @@
     },
     {
       "Date": "2026-11-30",
-      "NAV": "",
+      "NAV": "39.91",
       "Market Price": "39.966999",
+      "Premium/Discount": "0.1428"
+    },
+    {
+      "Date": "2026-12-01",
+      "NAV": "",
+      "Market Price": "40.060001",
       "Premium/Discount": ""
     }
   ]

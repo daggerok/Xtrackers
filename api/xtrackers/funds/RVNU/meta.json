@@ -8,34 +8,30 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$24.03",
-  "navValue": 24.03,
-  "aum": "$129,780,768",
-  "aumValue": 129780768,
-  "asOfDate": "2026-11-27",
+  "nav": "$24.00",
+  "navValue": 24,
+  "aum": "$129,599,531",
+  "aumValue": 129599531,
+  "asOfDate": "2026-11-30",
   "inceptionDate": "2013-06-04",
   "exchange": "NYSE",
-  "closePrice": "$23.79",
-  "closePriceAsOfDate": "2026-11-30",
-  "premiumDiscount": "-1.21%",
-  "premiumDiscountValue": -1.2068,
-  "premiumDiscountAsOfDate": "2026-11-27",
+  "closePrice": "$23.55",
+  "closePriceAsOfDate": "2026-12-01",
+  "premiumDiscount": "-0.88%",
+  "premiumDiscountValue": -0.875,
+  "premiumDiscountAsOfDate": "2026-11-30",
   "cusip": "233051705",
   "isin": "US2330517051",
   "distributions": {
     "frequency": "Monthly",
-    "exDate": "2026-11-02",
-    "dividend": "0.07732",
+    "exDate": "2026-12-01",
+    "dividend": "0.07444",
     "paymentsPerYear": 12,
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
-      [
-        "2025-12-05",
-        "0"
-      ],
       [
         "2025-12-22",
         "0.07065"
@@ -79,18 +75,22 @@
       [
         "2026-11-02",
         "0.07732"
+      ],
+      [
+        "2026-12-01",
+        "0.07444"
       ]
     ]
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-10-30",
-      "ytd": -0.28,
-      "yr1": -0.29,
-      "yr3": 5.12,
-      "yr5": -0.67,
-      "yr10": 1.67,
-      "sinceInception": 2.6
+      "asOfDate": "2026-11-30",
+      "ytd": 0.04,
+      "yr1": -0.11,
+      "yr3": 2.02,
+      "yr5": -0.89,
+      "yr10": 2.24,
+      "sinceInception": 2.61
     },
     "quarterEnd": {
       "asOfDate": "2026-09-30",
@@ -103,22 +103,22 @@
     }
   },
   "metrics": {
-    "ytd": -0.28,
-    "tr1y": -0.29,
-    "cagr3y": 5.12,
-    "cagr5y": -0.67,
-    "cagr10y": 1.67,
-    "tr3y": 16.16,
-    "tr5y": -3.31,
-    "tr10y": 18.01,
-    "siAnn": 2.6,
-    "dividendYield": 3.86,
-    "dividendYieldText": "3.86%",
+    "ytd": 0.04,
+    "tr1y": -0.11,
+    "cagr3y": 2.02,
+    "cagr5y": -0.89,
+    "cagr10y": 2.24,
+    "tr3y": 6.18,
+    "tr5y": -4.37,
+    "tr10y": 24.8,
+    "siAnn": 2.61,
+    "dividendYield": 3.87,
+    "dividendYieldText": "3.87%",
     "dividendYieldBasis": "official-distribution-rate",
     "secYield": 3.94,
     "secYieldText": "3.94%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
-    "performanceAsOf": "2026-10-30"
+    "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 200,
-    "asOfDate": "2026-11-27",
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/RVNU/Securities"
   },
   "history": {
@@ -137,11 +137,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3395,
-    "asOfDate": "2026-11-30",
+    "totalRows": 3396,
+    "asOfDate": "2026-12-01",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/RVNU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/RVNU"
   },
-  "generatedAt": "2026-12-01T04:58:36.212Z",
+  "generatedAt": "2026-12-01T17:25:00.149Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -161,10 +161,10 @@
     "indexTicker": null
   },
   "yields": {
-    "dividendYield": 3.86,
-    "dividendYieldText": "3.86%",
+    "dividendYield": 3.87,
+    "dividendYieldText": "3.87%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 3.86,
+    "distributionRate": 3.87,
     "secYield": 3.94,
     "secYieldText": "3.94%",
     "secYieldKind": "official DWS 30-day SEC yield"
@@ -1338,6 +1338,13 @@
       "amount": 0.07732,
       "recordDate": "2026-11-02",
       "payDate": "2026-11-09"
+    },
+    {
+      "exDate": "2026-12-01",
+      "epoch": 1796083200,
+      "amount": 0.07444,
+      "recordDate": "2026-12-01",
+      "payDate": "2026-12-08"
     }
   ]
 }

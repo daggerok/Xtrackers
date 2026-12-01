@@ -8,34 +8,30 @@
   "terValue": 0.05,
   "terGross": "0.05%",
   "terGrossValue": 0.05,
-  "nav": "$34.90",
-  "navValue": 34.9,
-  "aum": "$3,314,804,855",
-  "aumValue": 3314804855,
-  "asOfDate": "2026-11-27",
+  "nav": "$34.98",
+  "navValue": 34.98,
+  "aum": "$3,339,775,638",
+  "aumValue": 3339775638,
+  "asOfDate": "2026-11-30",
   "inceptionDate": "2016-12-07",
   "exchange": "NYSE",
-  "closePrice": "$34.89",
-  "closePriceAsOfDate": "2026-11-30",
-  "premiumDiscount": "0.00%",
-  "premiumDiscountValue": 0,
-  "premiumDiscountAsOfDate": "2026-11-27",
+  "closePrice": "$34.70",
+  "closePriceAsOfDate": "2026-12-01",
+  "premiumDiscount": "-0.26%",
+  "premiumDiscountValue": -0.2573,
+  "premiumDiscountAsOfDate": "2026-11-30",
   "cusip": "233051432",
   "isin": "US2330514322",
   "distributions": {
     "frequency": "Monthly",
-    "exDate": "2026-11-02",
-    "dividend": "0.19374",
+    "exDate": "2026-12-01",
+    "dividend": "0.19853",
     "paymentsPerYear": 12,
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
-      [
-        "2025-12-05",
-        "0"
-      ],
       [
         "2025-12-22",
         "0.20891"
@@ -79,18 +75,22 @@
       [
         "2026-11-02",
         "0.19374"
+      ],
+      [
+        "2026-12-01",
+        "0.19853"
       ]
     ]
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-10-30",
-      "ytd": 0.37,
-      "yr1": 1.7,
-      "yr3": 8.5,
-      "yr5": 3.56,
+      "asOfDate": "2026-11-30",
+      "ytd": 0.21,
+      "yr1": 0.94,
+      "yr3": 6.84,
+      "yr5": 3.75,
       "yr10": null,
-      "sinceInception": 2.17
+      "sinceInception": 2.14
     },
     "quarterEnd": {
       "asOfDate": "2026-09-30",
@@ -103,22 +103,22 @@
     }
   },
   "metrics": {
-    "ytd": 0.37,
-    "tr1y": 1.7,
-    "cagr3y": 8.5,
-    "cagr5y": 3.56,
+    "ytd": 0.21,
+    "tr1y": 0.94,
+    "cagr3y": 6.84,
+    "cagr5y": 3.75,
     "cagr10y": null,
-    "tr3y": 27.73,
-    "tr5y": 19.11,
+    "tr3y": 21.96,
+    "tr5y": 20.21,
     "tr10y": null,
-    "siAnn": 2.17,
-    "dividendYield": 6.66,
-    "dividendYieldText": "6.66%",
+    "siAnn": 2.14,
+    "dividendYield": 6.65,
+    "dividendYieldText": "6.65%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 8.33,
-    "secYieldText": "8.33%",
+    "secYield": 8.32,
+    "secYieldText": "8.32%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
-    "performanceAsOf": "2026-10-30"
+    "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
@@ -130,8 +130,8 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1284,
-    "asOfDate": "2026-11-27",
+    "totalRows": 1304,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYLB/Securities"
   },
   "history": {
@@ -141,11 +141,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2509,
-    "asOfDate": "2026-11-30",
+    "totalRows": 2510,
+    "asOfDate": "2026-12-01",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYLB/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYLB"
   },
-  "generatedAt": "2026-12-01T04:58:05.778Z",
+  "generatedAt": "2026-12-01T17:24:29.318Z",
   "netTerValue": 0.05,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -165,12 +165,12 @@
     "indexTicker": "SOLHYCTM"
   },
   "yields": {
-    "dividendYield": 6.66,
-    "dividendYieldText": "6.66%",
+    "dividendYield": 6.65,
+    "dividendYieldText": "6.65%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 6.66,
-    "secYield": 8.33,
-    "secYieldText": "8.33%",
+    "distributionRate": 6.65,
+    "secYield": 8.32,
+    "secYieldText": "8.32%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
@@ -1048,6 +1048,13 @@
       "amount": 0.19374,
       "recordDate": "2026-11-02",
       "payDate": "2026-11-09"
+    },
+    {
+      "exDate": "2026-12-01",
+      "epoch": 1796083200,
+      "amount": 0.19853,
+      "recordDate": "2026-12-01",
+      "payDate": "2026-12-08"
     }
   ]
 }
