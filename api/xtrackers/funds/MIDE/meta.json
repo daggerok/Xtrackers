@@ -15,8 +15,8 @@
   "asOfDate": "2026-11-27",
   "inceptionDate": "2021-02-24",
   "exchange": "NYSE",
-  "closePrice": "$36.91",
-  "closePriceAsOfDate": "2026-11-27",
+  "closePrice": "$36.84",
+  "closePriceAsOfDate": "2026-11-30",
   "premiumDiscount": "-0.08%",
   "premiumDiscountValue": -0.0812,
   "premiumDiscountAsOfDate": "2026-11-27",
@@ -136,11 +136,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1449,
-    "asOfDate": "2026-11-27",
+    "totalRows": 1450,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/MIDE/Performance + https://query1.finance.yahoo.com/v8/finance/chart/MIDE"
   },
-  "generatedAt": "2026-11-28T08:55:45.953Z",
+  "generatedAt": "2026-12-01T04:58:21.114Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

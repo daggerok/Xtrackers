@@ -15,8 +15,8 @@
   "asOfDate": "2026-11-27",
   "inceptionDate": "2013-06-04",
   "exchange": "NYSE",
-  "closePrice": "$23.74",
-  "closePriceAsOfDate": "2026-11-27",
+  "closePrice": "$23.79",
+  "closePriceAsOfDate": "2026-11-30",
   "premiumDiscount": "-1.21%",
   "premiumDiscountValue": -1.2068,
   "premiumDiscountAsOfDate": "2026-11-27",
@@ -137,11 +137,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3394,
-    "asOfDate": "2026-11-27",
+    "totalRows": 3395,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/RVNU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/RVNU"
   },
-  "generatedAt": "2026-11-28T08:56:01.007Z",
+  "generatedAt": "2026-12-01T04:58:36.212Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

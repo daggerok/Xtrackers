@@ -15,8 +15,8 @@
   "asOfDate": "2026-11-27",
   "inceptionDate": "2019-06-26",
   "exchange": "NYSE",
-  "closePrice": "$64.97",
-  "closePriceAsOfDate": "2026-11-27",
+  "closePrice": "$65.35",
+  "closePriceAsOfDate": "2026-11-30",
   "premiumDiscount": "0.15%",
   "premiumDiscountValue": 0.1542,
   "premiumDiscountAsOfDate": "2026-11-27",
@@ -136,11 +136,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1868,
-    "asOfDate": "2026-11-27",
+    "totalRows": 1869,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SNPE/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SNPE"
   },
-  "generatedAt": "2026-11-28T08:56:15.305Z",
+  "generatedAt": "2026-12-01T04:58:48.112Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",

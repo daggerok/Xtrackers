@@ -15,8 +15,8 @@
   "asOfDate": "2026-11-27",
   "inceptionDate": "2025-07-24",
   "exchange": "NASDAQ",
-  "closePrice": "$30.14",
-  "closePriceAsOfDate": "2026-11-27",
+  "closePrice": "$30.08",
+  "closePriceAsOfDate": "2026-11-30",
   "premiumDiscount": "-0.05%",
   "premiumDiscountValue": -0.0498,
   "premiumDiscountAsOfDate": "2026-11-27",
@@ -112,11 +112,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 341,
-    "asOfDate": "2026-11-27",
+    "totalRows": 342,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SPXD/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SPXD"
   },
-  "generatedAt": "2026-11-28T08:56:22.744Z",
+  "generatedAt": "2026-12-01T04:58:55.262Z",
   "netTerValue": 0.09,
   "source": {
     "provider": "Xtrackers (DWS)",

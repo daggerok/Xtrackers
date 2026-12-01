@@ -2,7 +2,7 @@
   "ticker": "HAUZ",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3311,
+  "totalRows": 3312,
   "headers": [
     "Date",
     "NAV",
@@ -1875,6 +1875,12 @@
       "NAV": "21.52",
       "Market Price": "21.59",
       "Premium/Discount": "0.3253"
+    },
+    {
+      "Date": "2026-11-30",
+      "NAV": "",
+      "Market Price": "21.41",
+      "Premium/Discount": ""
     }
   ]
 }

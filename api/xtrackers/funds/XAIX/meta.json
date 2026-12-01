@@ -15,8 +15,8 @@
   "asOfDate": "2026-11-27",
   "inceptionDate": "2024-08-02",
   "exchange": "NASDAQ",
-  "closePrice": "$50.15",
-  "closePriceAsOfDate": "2026-11-27",
+  "closePrice": "$50.85",
+  "closePriceAsOfDate": "2026-11-30",
   "premiumDiscount": "-0.02%",
   "premiumDiscountValue": -0.0199,
   "premiumDiscountAsOfDate": "2026-11-27",
@@ -110,11 +110,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 584,
-    "asOfDate": "2026-11-27",
+    "totalRows": 585,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XAIX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XAIX"
   },
-  "generatedAt": "2026-11-28T08:56:45.283Z",
+  "generatedAt": "2026-12-01T04:59:17.790Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",

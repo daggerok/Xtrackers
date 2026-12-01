@@ -15,8 +15,8 @@
   "asOfDate": "2026-11-27",
   "inceptionDate": "2022-11-09",
   "exchange": "Cboe",
-  "closePrice": "$39.93",
-  "closePriceAsOfDate": "2026-11-27",
+  "closePrice": "$39.97",
+  "closePriceAsOfDate": "2026-11-30",
   "premiumDiscount": "-0.03%",
   "premiumDiscountValue": -0.025,
   "premiumDiscountAsOfDate": "2026-11-27",
@@ -135,11 +135,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1017,
-    "asOfDate": "2026-11-27",
+    "totalRows": 1018,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XOEX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XOEX"
   },
-  "generatedAt": "2026-11-28T08:56:53.525Z",
+  "generatedAt": "2026-12-01T04:59:27.131Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

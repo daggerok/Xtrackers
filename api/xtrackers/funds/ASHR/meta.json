@@ -15,8 +15,8 @@
   "asOfDate": "2026-11-27",
   "inceptionDate": "2013-11-06",
   "exchange": "NYSE",
-  "closePrice": "$30.75",
-  "closePriceAsOfDate": "2026-11-27",
+  "closePrice": "$30.85",
+  "closePriceAsOfDate": "2026-11-30",
   "premiumDiscount": "0.42%",
   "premiumDiscountValue": 0.4246,
   "premiumDiscountAsOfDate": "2026-11-27",
@@ -138,11 +138,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3285,
-    "asOfDate": "2026-11-27",
+    "totalRows": 3286,
+    "asOfDate": "2026-11-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/ASHR/Performance + https://query1.finance.yahoo.com/v8/finance/chart/ASHR"
   },
-  "generatedAt": "2026-11-28T08:54:18.556Z",
+  "generatedAt": "2026-12-01T04:56:53.369Z",
   "netTerValue": 0.65,
   "source": {
     "provider": "Xtrackers (DWS)",

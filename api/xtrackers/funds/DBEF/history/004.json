@@ -2,7 +2,7 @@
   "ticker": "DBEF",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3892,
+  "totalRows": 3893,
   "headers": [
     "Date",
     "NAV",
@@ -5361,6 +5361,12 @@
       "NAV": "54.16",
       "Market Price": "54.490002",
       "Premium/Discount": "0.6093"
+    },
+    {
+      "Date": "2026-11-30",
+      "NAV": "",
+      "Market Price": "54.599998",
+      "Premium/Discount": ""
     }
   ]
 }
