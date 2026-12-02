@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-01",
   "inceptionDate": "2018-09-06",
   "exchange": "NYSE",
-  "closePrice": "$36.11",
-  "closePriceAsOfDate": "2026-12-01",
+  "closePrice": "$36.46",
+  "closePriceAsOfDate": "2026-12-02",
   "premiumDiscount": "-0.18%",
   "premiumDiscountValue": -0.1824,
   "premiumDiscountAsOfDate": "2026-12-01",
@@ -138,11 +138,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2071,
-    "asOfDate": "2026-12-01",
+    "totalRows": 2072,
+    "asOfDate": "2026-12-02",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DMXU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DMXU"
   },
-  "generatedAt": "2026-12-02T12:39:01.375Z",
+  "generatedAt": "2026-12-02T22:44:12.472Z",
   "netTerValue": 0.03,
   "source": {
     "provider": "Xtrackers (DWS)",

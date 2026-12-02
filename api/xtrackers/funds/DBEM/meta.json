@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-01",
   "inceptionDate": "2011-06-09",
   "exchange": "NYSE",
-  "closePrice": "$35.22",
-  "closePriceAsOfDate": "2026-12-01",
+  "closePrice": "$35.05",
+  "closePriceAsOfDate": "2026-12-02",
   "premiumDiscount": "0.71%",
   "premiumDiscountValue": 0.7149,
   "premiumDiscountAsOfDate": "2026-12-01",
@@ -141,11 +141,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3894,
-    "asOfDate": "2026-12-01",
+    "totalRows": 3895,
+    "asOfDate": "2026-12-02",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DBEM/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DBEM"
   },
-  "generatedAt": "2026-12-02T12:38:38.906Z",
+  "generatedAt": "2026-12-02T22:43:48.214Z",
   "netTerValue": 0.66,
   "source": {
     "provider": "Xtrackers (DWS)",

@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-01",
   "inceptionDate": "2018-12-06",
   "exchange": "NYSE",
-  "closePrice": "$41.53",
-  "closePriceAsOfDate": "2026-12-01",
+  "closePrice": "$41.27",
+  "closePriceAsOfDate": "2026-12-02",
   "premiumDiscount": "0.93%",
   "premiumDiscountValue": 0.9283,
   "premiumDiscountAsOfDate": "2026-12-01",
@@ -136,11 +136,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2008,
-    "asOfDate": "2026-12-01",
+    "totalRows": 2009,
+    "asOfDate": "2026-12-02",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EMCS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EMCS"
   },
-  "generatedAt": "2026-12-02T12:39:11.862Z",
+  "generatedAt": "2026-12-02T22:44:24.520Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

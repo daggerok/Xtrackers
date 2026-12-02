@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-01",
   "inceptionDate": "2023-07-13",
   "exchange": "NASDAQ",
-  "closePrice": "$69.30",
-  "closePriceAsOfDate": "2026-12-01",
+  "closePrice": "$67.66",
+  "closePriceAsOfDate": "2026-12-02",
   "premiumDiscount": "1.26%",
   "premiumDiscountValue": 1.2566,
   "premiumDiscountAsOfDate": "2026-12-01",
@@ -134,11 +134,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 852,
-    "asOfDate": "2026-12-01",
+    "totalRows": 853,
+    "asOfDate": "2026-12-02",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/CHPS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/CHPS"
   },
-  "generatedAt": "2026-12-02T12:38:20.694Z",
+  "generatedAt": "2026-12-02T22:43:31.229Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

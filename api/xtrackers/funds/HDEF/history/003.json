@@ -2,7 +2,7 @@
   "ticker": "HDEF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2844,
+  "totalRows": 2845,
   "headers": [
     "Date",
     "NAV",
@@ -5073,6 +5073,12 @@
       "NAV": "34.03",
       "Market Price": "34.029999",
       "Premium/Discount": "0"
+    },
+    {
+      "Date": "2026-12-02",
+      "NAV": "",
+      "Market Price": "34.32",
+      "Premium/Discount": ""
     }
   ]
 }

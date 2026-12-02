@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-01",
   "inceptionDate": "2015-11-24",
   "exchange": "NYSE",
-  "closePrice": "$67.55",
-  "closePriceAsOfDate": "2026-12-01",
+  "closePrice": "$67.73",
+  "closePriceAsOfDate": "2026-12-02",
   "premiumDiscount": "0.22%",
   "premiumDiscountValue": 0.2226,
   "premiumDiscountAsOfDate": "2026-12-01",
@@ -139,11 +139,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2771,
-    "asOfDate": "2026-12-01",
+    "totalRows": 2772,
+    "asOfDate": "2026-12-02",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DEUS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DEUS"
   },
-  "generatedAt": "2026-12-02T12:38:56.409Z",
+  "generatedAt": "2026-12-02T22:44:08.876Z",
   "netTerValue": 0.17,
   "source": {
     "provider": "Xtrackers (DWS)",
