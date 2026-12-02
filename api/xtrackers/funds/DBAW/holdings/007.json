@@ -2,7 +2,7 @@
   "ticker": "DBAW",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 1741,
+  "totalRows": 1697,
   "headers": [
     "Name",
     "Ticker",
@@ -14,137 +14,128 @@
   ],
   "rows": [
     {
-      "Name": "Laopu Gold Co Ltd Cny 1.0",
-      "Ticker": "6181",
-      "Identifier": "Y5S72L108",
-      "Weight": "0.00293161",
-      "Market Value": "10572.21",
-      "Shares Held": "300",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "NMDC Ltd",
-      "Ticker": "NMDC",
-      "Identifier": "Y6223W100",
-      "Weight": "0.00289153",
-      "Market Value": "10427.67",
-      "Shares Held": "13836",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "INNER MONGOLIA YILI INDUS-A",
       "Ticker": "600887 C1",
       "Identifier": "Y408DG116",
-      "Weight": "0.00283978",
-      "Market Value": "10241.05",
+      "Weight": "0.00285554",
+      "Market Value": "10350.49",
       "Shares Held": "2100",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lens Technology Co Ltd - A",
-      "Ticker": "300433",
-      "Identifier": "Y5227A106",
-      "Weight": "0.00283313",
-      "Market Value": "10217.06",
-      "Shares Held": "2610",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Yes Bank Ltd",
-      "Ticker": "YES",
-      "Identifier": "Y97636123",
-      "Weight": "0.00283189",
-      "Market Value": "10212.61",
-      "Shares Held": "52644",
       "Asset Category": "Equity"
     },
     {
       "Name": "BANK OF BEIJING CO LTD -A",
       "Ticker": "601169 C1",
       "Identifier": "Y06958113",
-      "Weight": "0.00282252",
-      "Market Value": "10178.82",
+      "Weight": "0.00282574",
+      "Market Value": "10242.46",
       "Shares Held": "11100",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Lg Uplus Corp",
-      "Ticker": "032640 KP",
-      "Identifier": "Y5293P102",
-      "Weight": "0.00277479",
-      "Market Value": "10006.69",
-      "Shares Held": "922",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "JIANGXI COPPER CO LTD-A",
-      "Ticker": "600362 C1",
-      "Identifier": "Y4446C118",
-      "Weight": "0.00276775",
-      "Market Value": "9981.28",
-      "Shares Held": "2200",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Shanghai Rural Commercial Bank Co Ltd - A",
-      "Ticker": "601825",
-      "Identifier": "Y7690Q113",
-      "Weight": "0.00276333",
-      "Market Value": "9965.35",
-      "Shares Held": "7000",
+      "Name": "NMDC Ltd",
+      "Ticker": "NMDC",
+      "Identifier": "Y6223W100",
+      "Weight": "0.0028201",
+      "Market Value": "10222.02",
+      "Shares Held": "13836",
       "Asset Category": "Equity"
     },
     {
       "Name": "ENEL CHILE SA",
       "Ticker": "1369585",
       "Identifier": "P3762G109",
-      "Weight": "0.00276117",
-      "Market Value": "9957.55",
+      "Weight": "0.00280105",
+      "Market Value": "10152.97",
       "Shares Held": "123794",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "MBRF Global Foods Company",
-      "Ticker": "MBRF3",
-      "Identifier": "P64386116",
-      "Weight": "0.00275585",
-      "Market Value": "9938.36",
-      "Shares Held": "2905",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "AXIA ENERGIA PREF C",
-      "Ticker": "AXIA7",
-      "Identifier": "BRAXIAACNPC9",
-      "Weight": "0.00274969",
-      "Market Value": "9916.15",
-      "Shares Held": "1073",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Financials",
-      "Ticker": "DUBK",
-      "Identifier": "M28189104",
-      "Weight": "0.00274687",
-      "Market Value": "9905.99",
-      "Shares Held": "10103",
       "Asset Category": "Equity"
     },
     {
       "Name": "Dabur India Ltd",
       "Ticker": "DABUR IS",
       "Identifier": "Y1855D140",
-      "Weight": "0.00273019",
-      "Market Value": "9845.83",
+      "Weight": "0.00278882",
+      "Market Value": "10108.63",
       "Shares Held": "2240",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Shanghai Rural Commercial Bank Co Ltd - A",
+      "Ticker": "601825",
+      "Identifier": "Y7690Q113",
+      "Weight": "0.00278745",
+      "Market Value": "10103.68",
+      "Shares Held": "7000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Yes Bank Ltd",
+      "Ticker": "YES",
+      "Identifier": "Y97636123",
+      "Weight": "0.00278339",
+      "Market Value": "10088.94",
+      "Shares Held": "52644",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "INNER MONGOLIA BAOTOU STE-A",
+      "Ticker": "600010 C1",
+      "Identifier": "Y4084T100",
+      "Weight": "0.00275285",
+      "Market Value": "9978.24",
+      "Shares Held": "32600",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "JIANGXI COPPER CO LTD-A",
+      "Ticker": "600362 C1",
+      "Identifier": "Y4446C118",
+      "Weight": "0.00273836",
+      "Market Value": "9925.73",
+      "Shares Held": "2200",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Laopu Gold Co Ltd Cny 1.0",
+      "Ticker": "6181",
+      "Identifier": "Y5S72L108",
+      "Weight": "0.00272629",
+      "Market Value": "9881.99",
+      "Shares Held": "300",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Lg Uplus Corp",
+      "Ticker": "032640 KP",
+      "Identifier": "Y5293P102",
+      "Weight": "0.00272552",
+      "Market Value": "9879.19",
+      "Shares Held": "922",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Yealink Network Technology Co Ltd",
+      "Ticker": "300628",
+      "Identifier": "Y9750S104",
+      "Weight": "0.00271741",
+      "Market Value": "9849.81",
+      "Shares Held": "1600",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Lens Technology Co Ltd - A",
+      "Ticker": "300433",
+      "Identifier": "Y5227A106",
+      "Weight": "0.00271391",
+      "Market Value": "9837.09",
+      "Shares Held": "2610",
       "Asset Category": "Equity"
     },
     {
       "Name": "FOSHAN HAITIAN FLAVOURING -A",
       "Ticker": "603288 C1",
       "Identifier": "Y23840104",
-      "Weight": "0.00266138",
-      "Market Value": "9597.68",
+      "Weight": "0.00266913",
+      "Market Value": "9674.81",
       "Shares Held": "1821",
       "Asset Category": "Equity"
     },
@@ -152,17 +143,53 @@
       "Name": "China State Construction Engineering A",
       "Ticker": "601668 C1",
       "Identifier": "Y1R16Z106",
-      "Weight": "0.0026306",
-      "Market Value": "9486.7",
+      "Weight": "0.00265822",
+      "Market Value": "9635.25",
       "Shares Held": "13900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Financials",
+      "Ticker": "DUBK",
+      "Identifier": "M28189104",
+      "Weight": "0.00265636",
+      "Market Value": "9628.51",
+      "Shares Held": "10103",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "AXIA ENERGIA PREF C",
+      "Ticker": "AXIA7",
+      "Identifier": "BRAXIAACNPC9",
+      "Weight": "0.00265075",
+      "Market Value": "9608.18",
+      "Shares Held": "1073",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "MBRF Global Foods Company",
+      "Ticker": "MBRF3",
+      "Identifier": "P64386116",
+      "Weight": "0.00262739",
+      "Market Value": "9523.48",
+      "Shares Held": "2905",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Beijing Enterprises Holdings Ltd",
+      "Ticker": "392 HK",
+      "Identifier": "Y07702122",
+      "Weight": "0.00258221",
+      "Market Value": "9359.72",
+      "Shares Held": "2297",
       "Asset Category": "Equity"
     },
     {
       "Name": "China Oilfield Services Ltd-H",
       "Ticker": "2883 HK",
       "Identifier": "Y15002101",
-      "Weight": "0.00259289",
-      "Market Value": "9350.71",
+      "Weight": "0.0025756",
+      "Market Value": "9335.76",
       "Shares Held": "10996",
       "Asset Category": "Equity"
     },
@@ -170,278 +197,260 @@
       "Name": "BAOSHAN IRON & STEEL CO-A",
       "Ticker": "600019 C1",
       "Identifier": "Y0698U103",
-      "Weight": "0.00257666",
-      "Market Value": "9292.17",
+      "Weight": "0.00257552",
+      "Market Value": "9335.47",
       "Shares Held": "10200",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Beijing Enterprises Holdings Ltd",
-      "Ticker": "392 HK",
-      "Identifier": "Y07702122",
-      "Weight": "0.00256344",
-      "Market Value": "9244.49",
-      "Shares Held": "2297",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "INNER MONGOLIA BAOTOU STE-A",
-      "Ticker": "600010 C1",
-      "Identifier": "Y4084T100",
-      "Weight": "0.00255482",
-      "Market Value": "9213.4",
-      "Shares Held": "32600",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Smoore International Holdings Ltd",
-      "Ticker": "6969",
-      "Identifier": "G8245V102",
-      "Weight": "0.00253073",
-      "Market Value": "9126.54",
-      "Shares Held": "10110",
       "Asset Category": "Equity"
     },
     {
       "Name": "SF Holding Co Ltd-A",
       "Ticker": "002352",
       "Identifier": "Y5349E101",
-      "Weight": "0.00251524",
-      "Market Value": "9070.65",
+      "Weight": "0.00251149",
+      "Market Value": "9103.39",
       "Shares Held": "1860",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Great Wall Motor Co Ltd",
-      "Ticker": "2333 HK",
-      "Identifier": "Y2882P106",
-      "Weight": "0.00248014",
-      "Market Value": "8944.09",
-      "Shares Held": "12420",
+      "Name": "Smoore International Holdings Ltd",
+      "Ticker": "6969",
+      "Identifier": "G8245V102",
+      "Weight": "0.00250506",
+      "Market Value": "9080.1",
+      "Shares Held": "10110",
       "Asset Category": "Equity"
     },
     {
       "Name": "Shenzhen Inovance Technology Co Ltd-A",
       "Ticker": "300124",
       "Identifier": "Y7744Z101",
-      "Weight": "0.00246861",
-      "Market Value": "8902.52",
+      "Weight": "0.00240787",
+      "Market Value": "8727.81",
       "Shares Held": "1050",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Engie Brasil Energia SA",
-      "Ticker": "EGIE3",
-      "Identifier": "P37625103",
-      "Weight": "0.00245835",
-      "Market Value": "8865.51",
-      "Shares Held": "1825",
+      "Name": "Great Wall Motor Co Ltd",
+      "Ticker": "2333 HK",
+      "Identifier": "Y2882P106",
+      "Weight": "0.00239551",
+      "Market Value": "8682.99",
+      "Shares Held": "12420",
       "Asset Category": "Equity"
     },
     {
       "Name": "Telekom Malaysia Bhd",
       "Ticker": "T MK",
       "Identifier": "Y8578H118",
-      "Weight": "0.0024124",
-      "Market Value": "8699.78",
+      "Weight": "0.00239345",
+      "Market Value": "8675.54",
       "Shares Held": "4800",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China Merchants Expressway Networks & Technology Holdings Co Ltd - Class A",
-      "Ticker": "001965",
-      "Identifier": "Y1504Y107",
-      "Weight": "0.00237945",
-      "Market Value": "8580.96",
-      "Shares Held": "5300",
       "Asset Category": "Equity"
     },
     {
       "Name": "ZHEJIANG ZHENENG ELECTRIC-A",
       "Ticker": "600023 C1",
       "Identifier": "Y9897X107",
-      "Weight": "0.0023729",
-      "Market Value": "8557.36",
+      "Weight": "0.00237844",
+      "Market Value": "8621.13",
       "Shares Held": "10700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Engie Brasil Energia SA",
+      "Ticker": "EGIE3",
+      "Identifier": "P37625103",
+      "Weight": "0.00237318",
+      "Market Value": "8602.07",
+      "Shares Held": "1825",
       "Asset Category": "Equity"
     },
     {
       "Name": "ALUMINUM CORP OF CHINA LTD-A",
       "Ticker": "601600 C1",
       "Identifier": "Y0094N125",
-      "Weight": "0.00236749",
-      "Market Value": "8537.82",
+      "Weight": "0.00235998",
+      "Market Value": "8554.22",
       "Shares Held": "7300",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Shanghai Zhangjiang High-Tech-A",
-      "Ticker": "600895",
-      "Identifier": "Y7699D105",
-      "Weight": "0.0023338",
-      "Market Value": "8416.35",
-      "Shares Held": "2100",
+      "Name": "China Merchants Expressway Networks & Technology Holdings Co Ltd - Class A",
+      "Ticker": "001965",
+      "Identifier": "Y1504Y107",
+      "Weight": "0.00234744",
+      "Market Value": "8508.75",
+      "Shares Held": "5300",
       "Asset Category": "Equity"
     },
     {
       "Name": "SHANXI XINGHUACUN FEN WINE-A",
       "Ticker": "600809 C1",
       "Identifier": "Y77013103",
-      "Weight": "0.0023268",
-      "Market Value": "8391.1",
+      "Weight": "0.00234667",
+      "Market Value": "8505.99",
       "Shares Held": "420",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Qinghai Salt Lake Industry Co-A",
-      "Ticker": "000792",
-      "Identifier": "Y7170U105",
-      "Weight": "0.00229103",
-      "Market Value": "8262.11",
-      "Shares Held": "2400",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Sungrow Power Supply Co Ltd-A",
-      "Ticker": "300274",
-      "Identifier": "Y8211M102",
-      "Weight": "0.00226932",
-      "Market Value": "8183.79",
-      "Shares Held": "700",
       "Asset Category": "Equity"
     },
     {
       "Name": "China National Nuclear Power Co Ltd",
       "Ticker": "601985",
       "Identifier": "Y1507R109",
-      "Weight": "0.00226202",
-      "Market Value": "8157.49",
+      "Weight": "0.002274",
+      "Market Value": "8242.58",
       "Shares Held": "5600",
       "Asset Category": "Equity"
     },
     {
-      "Name": "SHANDONG GOLD MINING CO LT-A",
-      "Ticker": "600547 C1",
-      "Identifier": "Y76831109",
-      "Weight": "0.00225785",
-      "Market Value": "8142.45",
-      "Shares Held": "2200",
+      "Name": "Shanghai Zhangjiang High-Tech-A",
+      "Ticker": "600895",
+      "Identifier": "Y7699D105",
+      "Weight": "0.00227313",
+      "Market Value": "8239.43",
+      "Shares Held": "2100",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Qinghai Salt Lake Industry Co-A",
+      "Ticker": "000792",
+      "Identifier": "Y7170U105",
+      "Weight": "0.00226407",
+      "Market Value": "8206.57",
+      "Shares Held": "2400",
       "Asset Category": "Equity"
     },
     {
       "Name": "BANK OF HANGZHOU CO LTD-A",
       "Ticker": "600926",
       "Identifier": "Y0R98A104",
-      "Weight": "0.00223818",
-      "Market Value": "8071.5",
+      "Weight": "0.00225202",
+      "Market Value": "8162.91",
       "Shares Held": "3100",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Guosen Securities Co Ltd A",
-      "Ticker": "002736",
-      "Identifier": "Y295A2103",
-      "Weight": "0.00223318",
-      "Market Value": "8053.46",
-      "Shares Held": "5900",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SHENWAN HONGYUAN GROUP CO-A",
-      "Ticker": "000166",
-      "Identifier": "Y774B4102",
-      "Weight": "0.00221241",
-      "Market Value": "7978.59",
-      "Shares Held": "11900",
       "Asset Category": "Equity"
     },
     {
       "Name": "CRRC Corp Ltd",
       "Ticker": "601766 C1",
       "Identifier": "Y1R16T100",
-      "Weight": "0.002211",
-      "Market Value": "7973.48",
+      "Weight": "0.00222201",
+      "Market Value": "8054.13",
       "Shares Held": "8000",
       "Asset Category": "Equity"
     },
     {
-      "Name": "CHINA CONSTRUCTION BANK-A",
-      "Ticker": "601939 C1",
-      "Identifier": "Y1397N119",
-      "Weight": "0.00221012",
-      "Market Value": "7970.32",
-      "Shares Held": "4300",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Beijing Kunlun Tech Co Ltd - A",
-      "Ticker": "300418",
-      "Identifier": "Y0R7Z5109",
-      "Weight": "0.00218149",
-      "Market Value": "7867.05",
-      "Shares Held": "1400",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Shenzhen Mindray Bio-Medical Electronics Co Ltd",
-      "Ticker": "300760",
-      "Identifier": "Y774E3101",
-      "Weight": "0.00215785",
-      "Market Value": "7781.81",
-      "Shares Held": "290",
+      "Name": "SHANDONG GOLD MINING CO LT-A",
+      "Ticker": "600547 C1",
+      "Identifier": "Y76831109",
+      "Weight": "0.00222201",
+      "Market Value": "8054.13",
+      "Shares Held": "2200",
       "Asset Category": "Equity"
     },
     {
       "Name": "CHINA PETROLEUM & CHEMICAL-A",
       "Ticker": "600028 C1",
       "Identifier": "Y15010112",
-      "Weight": "0.00215531",
-      "Market Value": "7772.64",
+      "Weight": "0.00219354",
+      "Market Value": "7950.91",
       "Shares Held": "9200",
       "Asset Category": "Equity"
     },
     {
-      "Name": "SHREE CEMENT",
-      "Ticker": "SRCM",
-      "Identifier": "Y7757Y132",
-      "Weight": "0.00212348",
-      "Market Value": "7657.88",
-      "Shares Held": "27",
+      "Name": "Guosen Securities Co Ltd A",
+      "Ticker": "002736",
+      "Identifier": "Y295A2103",
+      "Weight": "0.00218091",
+      "Market Value": "7905.14",
+      "Shares Held": "5900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "CHINA CONSTRUCTION BANK-A",
+      "Ticker": "601939 C1",
+      "Identifier": "Y1397N119",
+      "Weight": "0.00217863",
+      "Market Value": "7896.89",
+      "Shares Held": "4300",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Sungrow Power Supply Co Ltd-A",
+      "Ticker": "300274",
+      "Identifier": "Y8211M102",
+      "Weight": "0.00217346",
+      "Market Value": "7878.14",
+      "Shares Held": "700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "SHENWAN HONGYUAN GROUP CO-A",
+      "Ticker": "000166",
+      "Identifier": "Y774B4102",
+      "Weight": "0.0021526",
+      "Market Value": "7802.52",
+      "Shares Held": "11900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Shenzhen Mindray Bio-Medical Electronics Co Ltd",
+      "Ticker": "300760",
+      "Identifier": "Y774E3101",
+      "Weight": "0.00214491",
+      "Market Value": "7774.64",
+      "Shares Held": "290",
       "Asset Category": "Equity"
     },
     {
       "Name": "Chongqing Rural Commercial Bank Co Ltd",
       "Ticker": "601077",
       "Identifier": "Y1594G115",
-      "Weight": "0.00206881",
-      "Market Value": "7460.71",
+      "Weight": "0.00208372",
+      "Market Value": "7552.85",
       "Shares Held": "7100",
       "Asset Category": "Equity"
     },
     {
-      "Name": "CNPC Capital Co Ltd",
-      "Ticker": "000617",
-      "Identifier": "Y4444L102",
-      "Weight": "0.00205493",
-      "Market Value": "7410.65",
-      "Shares Held": "7900",
+      "Name": "Beijing Kunlun Tech Co Ltd - A",
+      "Ticker": "300418",
+      "Identifier": "Y0R7Z5109",
+      "Weight": "0.00205727",
+      "Market Value": "7456.98",
+      "Shares Held": "1400",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "SHREE CEMENT",
+      "Ticker": "SRCM",
+      "Identifier": "Y7757Y132",
+      "Weight": "0.00204992",
+      "Market Value": "7430.36",
+      "Shares Held": "27",
       "Asset Category": "Equity"
     },
     {
       "Name": "Jiangsu Hengli Hydraulic Co Ltd - A",
       "Ticker": "601100",
       "Identifier": "Y443AC115",
-      "Weight": "0.00205405",
-      "Market Value": "7407.49",
+      "Weight": "0.0020196",
+      "Market Value": "7320.44",
       "Shares Held": "500",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "CNPC Capital Co Ltd",
+      "Ticker": "000617",
+      "Identifier": "Y4444L102",
+      "Weight": "0.00200457",
+      "Market Value": "7265.98",
+      "Shares Held": "7900",
       "Asset Category": "Equity"
     },
     {
       "Name": "Want Want China Holdings Ltd",
       "Ticker": "151 HK",
       "Identifier": "G9431R103",
-      "Weight": "0.00205063",
-      "Market Value": "7395.15",
+      "Weight": "0.00200311",
+      "Market Value": "7260.66",
       "Shares Held": "25127",
       "Asset Category": "Equity"
     },
@@ -449,17 +458,26 @@
       "Name": "China Minsheng Banking Corp Ltd-A",
       "Ticker": "600016 C1",
       "Identifier": "Y1495M104",
-      "Weight": "0.00199215",
-      "Market Value": "7184.25",
+      "Weight": "0.00194468",
+      "Market Value": "7048.87",
       "Shares Held": "13500",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "CHINA NORTHERN RARE EARTH -A",
+      "Ticker": "600111 C1",
+      "Identifier": "Y1500E105",
+      "Weight": "0.00192808",
+      "Market Value": "6988.7",
+      "Shares Held": "1300",
       "Asset Category": "Equity"
     },
     {
       "Name": "BANK OF SHANGHAI CO LTD-A",
       "Ticker": "601229",
       "Identifier": "Y0R98R107",
-      "Weight": "0.00196903",
-      "Market Value": "7100.89",
+      "Weight": "0.00192054",
+      "Market Value": "6961.39",
       "Shares Held": "5590",
       "Asset Category": "Equity"
     },
@@ -467,62 +485,62 @@
       "Name": "CHINA CSSC HOLDINGS LTD-A",
       "Ticker": "600150 C1",
       "Identifier": "Y1414Q103",
-      "Weight": "0.00194221",
-      "Market Value": "7004.16",
+      "Weight": "0.00191194",
+      "Market Value": "6930.19",
       "Shares Held": "1300",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China International Capital Corp Ltd",
-      "Ticker": "601995",
-      "Identifier": "Y1R99Y117",
-      "Weight": "0.00192045",
-      "Market Value": "6925.68",
-      "Shares Held": "1700",
       "Asset Category": "Equity"
     },
     {
       "Name": "Will Semiconductor Ltd - A",
       "Ticker": "603501",
       "Identifier": "Y9584K103",
-      "Weight": "0.00189513",
-      "Market Value": "6834.37",
+      "Weight": "0.00188678",
+      "Market Value": "6839.02",
       "Shares Held": "540",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "China International Capital Corp Ltd",
+      "Ticker": "601995",
+      "Identifier": "Y1R99Y117",
+      "Weight": "0.00187816",
+      "Market Value": "6807.75",
+      "Shares Held": "1700",
       "Asset Category": "Equity"
     },
     {
       "Name": "CHINA EVERBRIGHT BANK CO-A",
       "Ticker": "601818 C1",
       "Identifier": "Y1477U116",
-      "Weight": "0.00188502",
-      "Market Value": "6797.9",
+      "Weight": "0.00185444",
+      "Market Value": "6721.78",
       "Shares Held": "14000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CHINA UNITED NETWORK-A",
-      "Ticker": "600050 C1",
-      "Identifier": "Y15075107",
-      "Weight": "0.00183416",
-      "Market Value": "6614.5",
-      "Shares Held": "10000",
       "Asset Category": "Equity"
     },
     {
       "Name": "SANY HEAVY INDUSTRY CO LTD-A",
       "Ticker": "600031 C1",
       "Identifier": "Y75268105",
-      "Weight": "0.00182837",
-      "Market Value": "6593.61",
+      "Weight": "0.00183937",
+      "Market Value": "6667.17",
       "Shares Held": "2300",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "CHINA UNITED NETWORK-A",
+      "Ticker": "600050 C1",
+      "Identifier": "Y15075107",
+      "Weight": "0.00182546",
+      "Market Value": "6616.75",
+      "Shares Held": "10000",
       "Asset Category": "Equity"
     },
     {
       "Name": "CSC Financial Co Ltd - A",
       "Ticker": "601066",
       "Identifier": "Y1R11K104",
-      "Weight": "0.00181627",
-      "Market Value": "6549.98",
+      "Weight": "0.0017922",
+      "Market Value": "6496.18",
       "Shares Held": "1960",
       "Asset Category": "Equity"
     },
@@ -530,8 +548,8 @@
       "Name": "China Railway Group Ltd-H",
       "Ticker": "390 HK",
       "Identifier": "Y1509D116",
-      "Weight": "0.00180695",
-      "Market Value": "6516.36",
+      "Weight": "0.00178648",
+      "Market Value": "6475.45",
       "Shares Held": "18491",
       "Asset Category": "Equity"
     },
@@ -539,116 +557,98 @@
       "Name": "ZTE Corp-A",
       "Ticker": "000063",
       "Identifier": "Y0004F121",
-      "Weight": "0.00177614",
-      "Market Value": "6405.27",
+      "Weight": "0.0017368",
+      "Market Value": "6295.37",
       "Shares Held": "1512",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CHINA NORTHERN RARE EARTH -A",
-      "Ticker": "600111 C1",
-      "Identifier": "Y1500E105",
-      "Weight": "0.00176501",
-      "Market Value": "6365.11",
-      "Shares Held": "1300",
       "Asset Category": "Equity"
     },
     {
       "Name": "People's Insurance Company Group of China Ltd - A",
       "Ticker": "601319",
       "Identifier": "Y6800A117",
-      "Weight": "0.00172511",
-      "Market Value": "6221.24",
+      "Weight": "0.00171304",
+      "Market Value": "6209.25",
       "Shares Held": "5600",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Pharmaron Beijing Co Ltd",
-      "Ticker": "300759",
-      "Identifier": "Y989K6101",
-      "Weight": "0.0017134",
-      "Market Value": "6179",
-      "Shares Held": "900",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "EVE Energy Co Ltd",
-      "Ticker": "300014",
-      "Identifier": "Y2303F109",
-      "Weight": "0.0017044",
-      "Market Value": "6146.53",
-      "Shares Held": "900",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China Energy Engineering Corp",
-      "Ticker": "601868",
-      "Identifier": "Y1475W114",
-      "Weight": "0.00169702",
-      "Market Value": "6119.92",
-      "Shares Held": "17700",
       "Asset Category": "Equity"
     },
     {
       "Name": "BANK OF NANJING CO LTD -A",
       "Ticker": "601009 C1",
       "Identifier": "Y0698E109",
-      "Weight": "0.00169414",
-      "Market Value": "6109.55",
+      "Weight": "0.00169511",
+      "Market Value": "6144.28",
       "Shares Held": "3100",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "China Energy Engineering Corp",
+      "Ticker": "601868",
+      "Identifier": "Y1475W114",
+      "Weight": "0.00169247",
+      "Market Value": "6134.68",
+      "Shares Held": "17700",
       "Asset Category": "Equity"
     },
     {
       "Name": "HUADIAN POWER A (HK-C)",
       "Ticker": "600027 C1",
       "Identifier": "Y3738Y119",
-      "Weight": "0.00168409",
-      "Market Value": "6073.32",
+      "Weight": "0.00169218",
+      "Market Value": "6133.63",
       "Shares Held": "8000",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China Three Gorges New Energy Group Co Ltd - A",
-      "Ticker": "600905",
-      "Identifier": "Y1521K106",
-      "Weight": "0.00168076",
-      "Market Value": "6061.29",
-      "Shares Held": "12800",
       "Asset Category": "Equity"
     },
     {
       "Name": "SDIC POWER HOLDINGS CO LTD-A",
       "Ticker": "600886 C1",
       "Identifier": "Y3746G100",
-      "Weight": "0.00167784",
-      "Market Value": "6050.77",
+      "Weight": "0.00168886",
+      "Market Value": "6121.62",
       "Shares Held": "2500",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Wens Foodstuffs Group Co Ltd",
-      "Ticker": "300498",
-      "Identifier": "Y2R30P108",
-      "Weight": "0.00167419",
-      "Market Value": "6037.6",
-      "Shares Held": "2440",
       "Asset Category": "Equity"
     },
     {
       "Name": "AIR CHINA LTD-A",
       "Ticker": "601111 C1",
       "Identifier": "Y002A6138",
-      "Weight": "0.00167401",
-      "Market Value": "6036.94",
+      "Weight": "0.00167657",
+      "Market Value": "6077.06",
       "Shares Held": "6900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "China Three Gorges New Energy Group Co Ltd - A",
+      "Ticker": "600905",
+      "Identifier": "Y1521K106",
+      "Weight": "0.00166899",
+      "Market Value": "6049.6",
+      "Shares Held": "12800",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Wens Foodstuffs Group Co Ltd",
+      "Ticker": "300498",
+      "Identifier": "Y2R30P108",
+      "Weight": "0.0016655",
+      "Market Value": "6036.94",
+      "Shares Held": "2440",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "EVE Energy Co Ltd",
+      "Ticker": "300014",
+      "Identifier": "Y2303F109",
+      "Weight": "0.00166527",
+      "Market Value": "6036.1",
+      "Shares Held": "900",
       "Asset Category": "Equity"
     },
     {
       "Name": "Gree Electric Appliances Inc of Zhuhai-A",
       "Ticker": "000651",
       "Identifier": "Y2882R102",
-      "Weight": "0.00166742",
-      "Market Value": "6013.18",
+      "Weight": "0.00166072",
+      "Market Value": "6019.6",
       "Shares Held": "1000",
       "Asset Category": "Equity"
     },
@@ -656,35 +656,53 @@
       "Name": "China International Travel Service Corp Ltd",
       "Ticker": "601888 C1",
       "Identifier": "Y149A3100",
-      "Weight": "0.00166409",
-      "Market Value": "6001.16",
+      "Weight": "0.00164581",
+      "Market Value": "5965.58",
       "Shares Held": "800",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Ningbo Tuopu Group Co Ltd-A",
-      "Ticker": "601689",
-      "Identifier": "Y62990109",
-      "Weight": "0.0016616",
-      "Market Value": "5992.21",
-      "Shares Held": "725",
+      "Name": "Pharmaron Beijing Co Ltd",
+      "Ticker": "300759",
+      "Identifier": "Y989K6101",
+      "Weight": "0.00161796",
+      "Market Value": "5864.6",
+      "Shares Held": "900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Zhejiang Huayou Cobalt Co Ltd",
+      "Ticker": "603799",
+      "Identifier": "Y9898D100",
+      "Weight": "0.00161754",
+      "Market Value": "5863.1",
+      "Shares Held": "1150",
       "Asset Category": "Equity"
     },
     {
       "Name": "GF Securities Co Ltd-A",
       "Ticker": "000776",
       "Identifier": "Y270AF107",
-      "Weight": "0.00164741",
-      "Market Value": "5941.03",
+      "Weight": "0.00161022",
+      "Market Value": "5836.55",
       "Shares Held": "2000",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Ningbo Tuopu Group Co Ltd-A",
+      "Ticker": "601689",
+      "Identifier": "Y62990109",
+      "Weight": "0.00158635",
+      "Market Value": "5750.05",
+      "Shares Held": "725",
       "Asset Category": "Equity"
     },
     {
       "Name": "Shanghai Electric Group Co Ltd",
       "Ticker": "601727 C1",
       "Identifier": "Y76824112",
-      "Weight": "0.0016274",
-      "Market Value": "5868.87",
+      "Weight": "0.00158422",
+      "Market Value": "5742.32",
       "Shares Held": "6400",
       "Asset Category": "Equity"
     },
@@ -692,26 +710,17 @@
       "Name": "Ningbo Deye Technology Co Ltd - A",
       "Ticker": "605117",
       "Identifier": "Y6368K101",
-      "Weight": "0.00158885",
-      "Market Value": "5729.85",
+      "Weight": "0.00154555",
+      "Market Value": "5602.17",
       "Shares Held": "492",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Zhejiang Huayou Cobalt Co Ltd",
-      "Ticker": "603799",
-      "Identifier": "Y9898D100",
-      "Weight": "0.00158868",
-      "Market Value": "5729.21",
-      "Shares Held": "1150",
       "Asset Category": "Equity"
     },
     {
       "Name": "DAQIN RAILWAY CO LTD -A",
       "Ticker": "601006 C1",
       "Identifier": "Y1997H108",
-      "Weight": "0.00152786",
-      "Market Value": "5509.88",
+      "Weight": "0.00151716",
+      "Market Value": "5499.26",
       "Shares Held": "7700",
       "Asset Category": "Equity"
     },
@@ -719,17 +728,26 @@
       "Name": "GoerTek Inc-A",
       "Ticker": "002241",
       "Identifier": "Y27360109",
-      "Weight": "0.00149818",
-      "Market Value": "5402.85",
+      "Weight": "0.00147403",
+      "Market Value": "5342.92",
       "Shares Held": "1500",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Sichuan Chuantou Energy Co Ltd-A",
+      "Ticker": "600674 C1",
+      "Identifier": "Y7925C103",
+      "Weight": "0.00146207",
+      "Market Value": "5299.55",
+      "Shares Held": "1900",
       "Asset Category": "Equity"
     },
     {
       "Name": "AIER EYE HOSPITAL GROUP CO-A",
       "Ticker": "300015",
       "Identifier": "Y0029J108",
-      "Weight": "0.00148801",
-      "Market Value": "5366.19",
+      "Weight": "0.00146079",
+      "Market Value": "5294.92",
       "Shares Held": "4061",
       "Asset Category": "Equity"
     },
@@ -737,26 +755,17 @@
       "Name": "Guangdong LY Intelligent Manufacturing Co Ltd - A",
       "Ticker": "002600",
       "Identifier": "Y446BS104",
-      "Weight": "0.00145637",
-      "Market Value": "5252.07",
+      "Weight": "0.00142564",
+      "Market Value": "5167.52",
       "Shares Held": "3100",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Sichuan Chuantou Energy Co Ltd-A",
-      "Ticker": "600674 C1",
-      "Identifier": "Y7925C103",
-      "Weight": "0.00145099",
-      "Market Value": "5232.67",
-      "Shares Held": "1900",
       "Asset Category": "Equity"
     },
     {
       "Name": "Sichuan Road & Bridge Co Ltd-A",
       "Ticker": "600039",
       "Identifier": "Y7932N100",
-      "Weight": "0.0014102",
-      "Market Value": "5085.59",
+      "Weight": "0.00137275",
+      "Market Value": "4975.8",
       "Shares Held": "3920",
       "Asset Category": "Equity"
     },
@@ -764,8 +773,8 @@
       "Name": "Guoxuan High-Tech Co Ltd A",
       "Ticker": "002074",
       "Identifier": "Y4439F110",
-      "Weight": "0.00138875",
-      "Market Value": "5008.23",
+      "Weight": "0.00137096",
+      "Market Value": "4969.32",
       "Shares Held": "1500",
       "Asset Category": "Equity"
     },
@@ -773,8 +782,8 @@
       "Name": "Iflytek Co Ltd-A",
       "Ticker": "002230",
       "Identifier": "Y013A6101",
-      "Weight": "0.00137537",
-      "Market Value": "4959.97",
+      "Weight": "0.00133855",
+      "Market Value": "4851.84",
       "Shares Held": "900",
       "Asset Category": "Equity"
     },
@@ -782,8 +791,8 @@
       "Name": "Jiangsu Zhongtian Technology Co Ltd",
       "Ticker": "600522",
       "Identifier": "Y444E8100",
-      "Weight": "0.00133364",
-      "Market Value": "4809.49",
+      "Weight": "0.00128503",
+      "Market Value": "4657.83",
       "Shares Held": "1300",
       "Asset Category": "Equity"
     },
@@ -791,44 +800,62 @@
       "Name": "CHINA RESOURCES MICROELECT-A",
       "Ticker": "688396",
       "Identifier": "E100003S9",
-      "Weight": "0.00133142",
-      "Market Value": "4801.48",
+      "Weight": "0.00127447",
+      "Market Value": "4619.57",
       "Shares Held": "622",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Ingenic Semiconductor Co Ltd",
-      "Ticker": "300223",
-      "Identifier": "Y4088K105",
-      "Weight": "0.00129146",
-      "Market Value": "4657.36",
-      "Shares Held": "300",
       "Asset Category": "Equity"
     },
     {
       "Name": "Yunnan Baiyao Group Co Ltd-A",
       "Ticker": "000538",
       "Identifier": "Y9879F108",
-      "Weight": "0.00126057",
-      "Market Value": "4545.97",
+      "Weight": "0.00126241",
+      "Market Value": "4575.85",
       "Shares Held": "560",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Ingenic Semiconductor Co Ltd",
+      "Ticker": "300223",
+      "Identifier": "Y4088K105",
+      "Weight": "0.00124628",
+      "Market Value": "4517.4",
+      "Shares Held": "300",
       "Asset Category": "Equity"
     },
     {
       "Name": "ANHUI JIANGHUAI AUTO GROUP-A",
       "Ticker": "600418",
       "Identifier": "Y0141C106",
-      "Weight": "0.00124123",
-      "Market Value": "4476.21",
+      "Weight": "0.00120671",
+      "Market Value": "4373.96",
       "Shares Held": "1600",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "360 Security Technology Inc - Class A",
+      "Ticker": "601360",
+      "Identifier": "Y444T7106",
+      "Weight": "0.00120075",
+      "Market Value": "4352.35",
+      "Shares Held": "3700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Henan Shuanghui Investment & Development Co Ltd-A",
+      "Ticker": "000895",
+      "Identifier": "Y3121R101",
+      "Weight": "0.00119433",
+      "Market Value": "4329.1",
+      "Shares Held": "1100",
       "Asset Category": "Equity"
     },
     {
       "Name": "Kuang-Chi Technologies Co Ltd - A",
       "Ticker": "002625",
       "Identifier": "Y9895R102",
-      "Weight": "0.00123931",
-      "Market Value": "4469.3",
+      "Weight": "0.00119028",
+      "Market Value": "4314.39",
       "Shares Held": "1500",
       "Asset Category": "Equity"
     },
@@ -836,44 +863,26 @@
       "Name": "HUNDSUN TECHNOLOGIES INC-A",
       "Ticker": "600570 C1",
       "Identifier": "Y3041V109",
-      "Weight": "0.00121388",
-      "Market Value": "4377.6",
+      "Weight": "0.00117706",
+      "Market Value": "4266.48",
       "Shares Held": "1456",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "360 Security Technology Inc - Class A",
-      "Ticker": "601360",
-      "Identifier": "Y444T7106",
-      "Weight": "0.00119687",
-      "Market Value": "4316.26",
-      "Shares Held": "3700",
       "Asset Category": "Equity"
     },
     {
       "Name": "Shanghai United Imaging Healthcare",
       "Ticker": "688271",
       "Identifier": "CNE100005PN5",
-      "Weight": "0.00118339",
-      "Market Value": "4267.62",
+      "Weight": "0.00116909",
+      "Market Value": "4237.61",
       "Shares Held": "246",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Henan Shuanghui Investment & Development Co Ltd-A",
-      "Ticker": "000895",
-      "Identifier": "Y3121R101",
-      "Weight": "0.00118028",
-      "Market Value": "4256.43",
-      "Shares Held": "1100",
       "Asset Category": "Equity"
     },
     {
       "Name": "CHINA EASTERN AIRLINES CO-A",
       "Ticker": "600115 C1",
       "Identifier": "Y1407D101",
-      "Weight": "0.00116953",
-      "Market Value": "4217.65",
+      "Weight": "0.00116134",
+      "Market Value": "4209.52",
       "Shares Held": "8400",
       "Asset Category": "Equity"
     },
@@ -881,8 +890,8 @@
       "Name": "RONGSHENG PETRO CHEMICAL-A",
       "Ticker": "002493",
       "Identifier": "Y7324B102",
-      "Weight": "0.00116184",
-      "Market Value": "4189.91",
+      "Weight": "0.00115054",
+      "Market Value": "4170.36",
       "Shares Held": "2550",
       "Asset Category": "Equity"
     },
@@ -890,116 +899,125 @@
       "Name": "Zhejiang Chint Electrics Co Ltd A",
       "Ticker": "601877",
       "Identifier": "Y988AY103",
-      "Weight": "0.00114702",
-      "Market Value": "4136.47",
+      "Weight": "0.0011375",
+      "Market Value": "4123.09",
       "Shares Held": "1200",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Wuhu Shunrong Sanqi Interactive Entertainment Network A",
-      "Ticker": "002555",
-      "Identifier": "Y9717X105",
-      "Weight": "0.00112943",
-      "Market Value": "4073.03",
-      "Shares Held": "1900",
       "Asset Category": "Equity"
     },
     {
       "Name": "Zoomlion Heavy Industry Science & Technolagy Co Ltd-A",
       "Ticker": "000157",
       "Identifier": "Y1293Y102",
-      "Weight": "0.00112617",
-      "Market Value": "4061.3",
+      "Weight": "0.00112012",
+      "Market Value": "4060.08",
       "Shares Held": "4400",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Tianqi Lithium Industries Inc-A",
-      "Ticker": "002466",
-      "Identifier": "Y79327105",
-      "Weight": "0.0011185",
-      "Market Value": "4033.64",
-      "Shares Held": "800",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CHINA LIFE INSURANCE CO-A",
-      "Ticker": "601628 C1",
-      "Identifier": "Y1477R220",
-      "Weight": "0.00111759",
-      "Market Value": "4030.34",
-      "Shares Held": "700",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Hengli Petrochemical Co Ltd-A",
-      "Ticker": "600346",
-      "Identifier": "Y1963X103",
-      "Weight": "0.00111425",
-      "Market Value": "4018.31",
-      "Shares Held": "1800",
+      "Name": "Wuhu Shunrong Sanqi Interactive Entertainment Network A",
+      "Ticker": "002555",
+      "Identifier": "Y9717X105",
+      "Weight": "0.00111287",
+      "Market Value": "4033.82",
+      "Shares Held": "1900",
       "Asset Category": "Equity"
     },
     {
       "Name": "HUANENG POWER INTL INC-A",
       "Ticker": "600011 C1",
       "Identifier": "Y3744A113",
-      "Weight": "0.00109424",
-      "Market Value": "3946.15",
+      "Weight": "0.00110687",
+      "Market Value": "4012.06",
       "Shares Held": "3500",
       "Asset Category": "Equity"
     },
     {
-      "Name": "CHINA RAILWAY GROUP LTD-A",
-      "Ticker": "601390 C1",
-      "Identifier": "Y1509D108",
-      "Weight": "0.00109324",
-      "Market Value": "3942.54",
-      "Shares Held": "6200",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Shanghai Precise Packaging Co Ltd",
-      "Ticker": "300442",
-      "Identifier": "Y768A5102",
-      "Weight": "0.00109028",
-      "Market Value": "3931.87",
-      "Shares Held": "500",
+      "Name": "Tianqi Lithium Industries Inc-A",
+      "Ticker": "002466",
+      "Identifier": "Y79327105",
+      "Weight": "0.00110538",
+      "Market Value": "4006.66",
+      "Shares Held": "800",
       "Asset Category": "Equity"
     },
     {
       "Name": "HUAYU AUTOMOTIVE SYSTEMS -A",
       "Ticker": "600741 C1",
       "Identifier": "Y3750U102",
-      "Weight": "0.00108424",
-      "Market Value": "3910.07",
+      "Weight": "0.0011048",
+      "Market Value": "4004.56",
       "Shares Held": "1700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Hengli Petrochemical Co Ltd-A",
+      "Ticker": "600346",
+      "Identifier": "Y1963X103",
+      "Weight": "0.00109826",
+      "Market Value": "3980.85",
+      "Shares Held": "1800",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "CHINA RAILWAY GROUP LTD-A",
+      "Ticker": "601390 C1",
+      "Identifier": "Y1509D108",
+      "Weight": "0.00109073",
+      "Market Value": "3953.55",
+      "Shares Held": "6200",
       "Asset Category": "Equity"
     },
     {
       "Name": "POWER CONSTRUCTION CORP OF-A",
       "Ticker": "601669 C1",
       "Identifier": "Y7999Z103",
-      "Weight": "0.00108216",
-      "Market Value": "3902.56",
+      "Weight": "0.00107947",
+      "Market Value": "3912.74",
       "Shares Held": "5900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "CHINA LIFE INSURANCE CO-A",
+      "Ticker": "601628 C1",
+      "Identifier": "Y1477R220",
+      "Weight": "0.0010747",
+      "Market Value": "3895.48",
+      "Shares Held": "700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Shanghai Precise Packaging Co Ltd",
+      "Ticker": "300442",
+      "Identifier": "Y768A5102",
+      "Weight": "0.00105968",
+      "Market Value": "3841.02",
+      "Shares Held": "500",
       "Asset Category": "Equity"
     },
     {
       "Name": "ZHANGZHOU PIENTZEHUANG PHA-A",
       "Ticker": "600436 C1",
       "Identifier": "Y9890Q109",
-      "Weight": "0.00106715",
-      "Market Value": "3848.44",
+      "Weight": "0.00105554",
+      "Market Value": "3826.01",
       "Shares Held": "200",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "SKF Vertevo B",
+      "Ticker": "-",
+      "Identifier": "SE0030336244",
+      "Weight": "0.00102452",
+      "Market Value": "3713.58",
+      "Shares Held": "627",
       "Asset Category": "Equity"
     },
     {
       "Name": "EVERBRIGHT SECURITIE CO -A",
       "Ticker": "601788",
       "Identifier": "Y2357S106",
-      "Weight": "0.00103622",
-      "Market Value": "3736.89",
+      "Weight": "0.00102226",
+      "Market Value": "3705.38",
       "Shares Held": "1800",
       "Asset Category": "Equity"
     },
@@ -1007,8 +1025,8 @@
       "Name": "LONGI GREEN ENERGY TECHNOL-A",
       "Ticker": "601012",
       "Identifier": "Y9727F102",
-      "Weight": "0.0010262",
-      "Market Value": "3700.75",
+      "Weight": "0.00101809",
+      "Market Value": "3690.26",
       "Shares Held": "2240",
       "Asset Category": "Equity"
     },
@@ -1016,26 +1034,17 @@
       "Name": "Jiangsu Yanghe Brewery Joint-Stock Co Ltd-A",
       "Ticker": "002304",
       "Identifier": "Y444AE101",
-      "Weight": "0.0010067",
-      "Market Value": "3630.46",
+      "Weight": "0.00099937",
+      "Market Value": "3622.41",
       "Shares Held": "700",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Prestige Estates Project Ltd",
-      "Ticker": "PEPL",
-      "Identifier": "Y707AN101",
-      "Weight": "0.00100578",
-      "Market Value": "3627.14",
-      "Shares Held": "177",
       "Asset Category": "Equity"
     },
     {
       "Name": "Huizhou Desay Sv Automotive Co Ltd - A",
       "Ticker": "002920",
       "Identifier": "Y374EM108",
-      "Weight": "0.0009882",
-      "Market Value": "3563.71",
+      "Weight": "0.00097793",
+      "Market Value": "3544.69",
       "Shares Held": "300",
       "Asset Category": "Equity"
     },
@@ -1043,8 +1052,8 @@
       "Name": "SAIC MOTOR CORP LTD-A",
       "Ticker": "600104 C1",
       "Identifier": "Y7443N102",
-      "Weight": "0.00098444",
-      "Market Value": "3550.18",
+      "Weight": "0.00096762",
+      "Market Value": "3507.33",
       "Shares Held": "2400",
       "Asset Category": "Equity"
     },
@@ -1052,8 +1061,8 @@
       "Name": "Shanghai Fosun Pharmaceutical-A",
       "Ticker": "600196 C1",
       "Identifier": "Y7687D117",
-      "Weight": "0.00097669",
-      "Market Value": "3522.22",
+      "Weight": "0.00096667",
+      "Market Value": "3503.88",
       "Shares Held": "1100",
       "Asset Category": "Equity"
     },
@@ -1061,8 +1070,8 @@
       "Name": "YANZHOU COAL MINING CO-A",
       "Ticker": "600188 C1",
       "Identifier": "Y97417110",
-      "Weight": "0.00095366",
-      "Market Value": "3439.15",
+      "Weight": "0.00096054",
+      "Market Value": "3481.67",
       "Shares Held": "1365",
       "Asset Category": "Equity"
     },
@@ -1070,8 +1079,8 @@
       "Name": "Shenzhen Transsion Holding Co Ltd - A",
       "Ticker": "688036",
       "Identifier": "Y774FC100",
-      "Weight": "0.00094358",
-      "Market Value": "3402.81",
+      "Weight": "0.00091748",
+      "Market Value": "3325.58",
       "Shares Held": "368",
       "Asset Category": "Equity"
     },
@@ -1079,53 +1088,53 @@
       "Name": "SHANDONG HUALU HENGSHENG-A",
       "Ticker": "600426",
       "Identifier": "Y76843104",
-      "Weight": "0.00090862",
-      "Market Value": "3276.75",
+      "Weight": "0.00089354",
+      "Market Value": "3238.83",
       "Shares Held": "1170",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Shanghai Baosight Software Co Ltd - A",
-      "Ticker": "600845",
-      "Identifier": "Y7691Z112",
-      "Weight": "0.00090267",
-      "Market Value": "3255.28",
-      "Shares Held": "1310",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SG Micro Corp",
-      "Ticker": "300661",
-      "Identifier": "Y7679C101",
-      "Weight": "0.00089645",
-      "Market Value": "3232.84",
-      "Shares Held": "253",
       "Asset Category": "Equity"
     },
     {
       "Name": "Shanghai Putailai New Energy Technology Co Ltd - A",
       "Ticker": "603659",
       "Identifier": "Y7T892106",
-      "Weight": "0.00088055",
-      "Market Value": "3175.5",
+      "Weight": "0.00087726",
+      "Market Value": "3179.82",
       "Shares Held": "1160",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Shanghai Baosight Software Co Ltd - A",
+      "Ticker": "600845",
+      "Identifier": "Y7691Z112",
+      "Weight": "0.00087304",
+      "Market Value": "3164.49",
+      "Shares Held": "1310",
       "Asset Category": "Equity"
     },
     {
       "Name": "SHANGHAI PHARMACEUTICALS-A",
       "Ticker": "601607 C1",
       "Identifier": "Y7685S116",
-      "Weight": "0.00088006",
-      "Market Value": "3173.76",
+      "Weight": "0.00087068",
+      "Market Value": "3155.94",
       "Shares Held": "1300",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "SG Micro Corp",
+      "Ticker": "300661",
+      "Identifier": "Y7679C101",
+      "Weight": "0.00086347",
+      "Market Value": "3129.81",
+      "Shares Held": "253",
       "Asset Category": "Equity"
     },
     {
       "Name": "Jiangsu Eastern Shenghong Co Ltd - A",
       "Ticker": "000301",
       "Identifier": "Y9717R108",
-      "Weight": "0.00087765",
-      "Market Value": "3165.04",
+      "Weight": "0.00085693",
+      "Market Value": "3106.12",
       "Shares Held": "2200",
       "Asset Category": "Equity"
     },
@@ -1133,80 +1142,80 @@
       "Name": "Chongqing Sokon Industry Group Co Ltd-A",
       "Ticker": "601127",
       "Identifier": "Y1586E102",
-      "Weight": "0.00086685",
-      "Market Value": "3126.1",
+      "Weight": "0.00085354",
+      "Market Value": "3093.82",
       "Shares Held": "500",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Tongwei Co Ltd",
-      "Ticker": "600438",
-      "Identifier": "Y8884V108",
-      "Weight": "0.00084684",
-      "Market Value": "3053.95",
-      "Shares Held": "1700",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Zhejiang Jingsheng Mechanical & Electrical Co Ltd - A",
-      "Ticker": "300316",
-      "Identifier": "Y9803K108",
-      "Weight": "0.00083988",
-      "Market Value": "3028.84",
-      "Shares Held": "600",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Guangzhou Tinci Materials -A",
-      "Ticker": "002709",
-      "Identifier": "Y2R33P105",
-      "Weight": "0.00083538",
-      "Market Value": "3012.61",
-      "Shares Held": "800",
       "Asset Category": "Equity"
     },
     {
       "Name": "POLY REAL ESTATE GROUP CO -A",
       "Ticker": "600048 C1",
       "Identifier": "Y7000Q100",
-      "Weight": "0.0008275",
-      "Market Value": "2984.19",
+      "Weight": "0.00084754",
+      "Market Value": "3072.06",
       "Shares Held": "3900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Guangzhou Tinci Materials -A",
+      "Ticker": "002709",
+      "Identifier": "Y2R33P105",
+      "Weight": "0.00083052",
+      "Market Value": "3010.4",
+      "Shares Held": "800",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Tongwei Co Ltd",
+      "Ticker": "600438",
+      "Identifier": "Y8884V108",
+      "Weight": "0.00082332",
+      "Market Value": "2984.29",
+      "Shares Held": "1700",
       "Asset Category": "Equity"
     },
     {
       "Name": "Chongqing Changan Automobile Co Ltd-A",
       "Ticker": "000625",
       "Identifier": "Y1R84W100",
-      "Weight": "0.00082117",
-      "Market Value": "2961.37",
+      "Weight": "0.00081039",
+      "Market Value": "2937.42",
       "Shares Held": "3040",
       "Asset Category": "Equity"
     },
     {
-      "Name": "HANGZHOU SILAN MICROELECTR-A",
-      "Ticker": "600460",
-      "Identifier": "Y30432101",
-      "Weight": "0.00080036",
-      "Market Value": "2886.33",
-      "Shares Held": "800",
+      "Name": "Zhejiang Jingsheng Mechanical & Electrical Co Ltd - A",
+      "Ticker": "300316",
+      "Identifier": "Y9803K108",
+      "Weight": "0.00080792",
+      "Market Value": "2928.48",
+      "Shares Held": "600",
       "Asset Category": "Equity"
     },
     {
       "Name": "Guangdong Haid Group Co-A",
       "Ticker": "002311",
       "Identifier": "Y29255109",
-      "Weight": "0.00079236",
-      "Market Value": "2857.46",
+      "Weight": "0.00079277",
+      "Market Value": "2873.56",
       "Shares Held": "400",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "HANGZHOU SILAN MICROELECTR-A",
+      "Ticker": "600460",
+      "Identifier": "Y30432101",
+      "Weight": "0.00079145",
+      "Market Value": "2868.76",
+      "Shares Held": "800",
       "Asset Category": "Equity"
     },
     {
       "Name": "HUAXIA BANK CO LTD-A",
       "Ticker": "600015 C1",
       "Identifier": "Y37467118",
-      "Weight": "0.00078786",
-      "Market Value": "2841.23",
+      "Weight": "0.00078002",
+      "Market Value": "2827.35",
       "Shares Held": "2800",
       "Asset Category": "Equity"
     },
@@ -1214,44 +1223,53 @@
       "Name": "CHINA MERCHANTS SHEKOU IND-A",
       "Ticker": "001979",
       "Identifier": "Y14907102",
-      "Weight": "0.00070853",
-      "Market Value": "2555.15",
+      "Weight": "0.00071595",
+      "Market Value": "2595.09",
       "Shares Held": "2300",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Huadong Medicine Co Ltd-A",
-      "Ticker": "000963",
-      "Identifier": "Y3740R102",
-      "Weight": "0.00070849",
-      "Market Value": "2555",
-      "Shares Held": "700",
       "Asset Category": "Equity"
     },
     {
       "Name": "Focus Media Information Technology Co Ltd-A",
       "Ticker": "002027",
       "Identifier": "Y29327114",
-      "Weight": "0.00070165",
-      "Market Value": "2530.35",
+      "Weight": "0.00070204",
+      "Market Value": "2544.67",
       "Shares Held": "3200",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Huadong Medicine Co Ltd-A",
+      "Ticker": "000963",
+      "Identifier": "Y3740R102",
+      "Weight": "0.0006986",
+      "Market Value": "2532.22",
+      "Shares Held": "700",
       "Asset Category": "Equity"
     },
     {
       "Name": "YTO EXPRESS GROUP CO LTD-A",
       "Ticker": "600233",
       "Identifier": "Y1963V107",
-      "Weight": "0.00069969",
-      "Market Value": "2523.28",
+      "Weight": "0.00069293",
+      "Market Value": "2511.67",
       "Shares Held": "900",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "CHINA GALAXY SECURITIES CO-A",
+      "Ticker": "601881",
+      "Identifier": "Y1R92J117",
+      "Weight": "0.00068759",
+      "Market Value": "2492.31",
+      "Shares Held": "1470",
       "Asset Category": "Equity"
     },
     {
       "Name": "ORIENT SECURITIES CO LTD-A",
       "Ticker": "600958",
       "Identifier": "Y6S79P100",
-      "Weight": "0.00069834",
-      "Market Value": "2518.42",
+      "Weight": "0.00068328",
+      "Market Value": "2476.69",
       "Shares Held": "2048",
       "Asset Category": "Equity"
     },
@@ -1259,26 +1277,17 @@
       "Name": "Information Technology",
       "Ticker": "688223",
       "Identifier": "Y4S532106",
-      "Weight": "0.00069429",
-      "Market Value": "2503.8",
+      "Weight": "0.00067673",
+      "Market Value": "2452.94",
       "Shares Held": "4383",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "CHINA GALAXY SECURITIES CO-A",
-      "Ticker": "601881",
-      "Identifier": "Y1R92J117",
-      "Weight": "0.00069366",
-      "Market Value": "2501.54",
-      "Shares Held": "1470",
       "Asset Category": "Equity"
     },
     {
       "Name": "Luzhou Laojiao Co Ltd-A",
       "Ticker": "000568",
       "Identifier": "Y5347R104",
-      "Weight": "0.00065863",
-      "Market Value": "2375.21",
+      "Weight": "0.00065543",
+      "Market Value": "2375.73",
       "Shares Held": "200",
       "Asset Category": "Equity"
     },
@@ -1286,8 +1295,8 @@
       "Name": "Zhejiang Supcon Technology Ltd A",
       "Ticker": "688777",
       "Identifier": "CNE100005D92",
-      "Weight": "0.00063579",
-      "Market Value": "2292.83",
+      "Weight": "0.00062877",
+      "Market Value": "2279.1",
       "Shares Held": "248",
       "Asset Category": "Equity"
     },
@@ -1295,26 +1304,26 @@
       "Name": "Metallurgical Corp of China Ltd",
       "Ticker": "601618 C1",
       "Identifier": "Y5949Y101",
-      "Weight": "0.00062716",
-      "Market Value": "2261.71",
+      "Weight": "0.00062277",
+      "Market Value": "2257.35",
       "Shares Held": "5900",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SANAN OPTOELECTRONICS CO L-A",
-      "Ticker": "600703 C1",
-      "Identifier": "Y7478M102",
-      "Weight": "0.00059669",
-      "Market Value": "2151.82",
-      "Shares Held": "1700",
       "Asset Category": "Equity"
     },
     {
       "Name": "YONYOU NETWORK TECHNOLOGY-A",
       "Ticker": "600588 C1",
       "Identifier": "Y9042R104",
-      "Weight": "0.00059598",
-      "Market Value": "2149.26",
+      "Weight": "0.00058336",
+      "Market Value": "2114.51",
+      "Shares Held": "1700",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "SANAN OPTOELECTRONICS CO L-A",
+      "Ticker": "600703 C1",
+      "Identifier": "Y7478M102",
+      "Weight": "0.00057844",
+      "Market Value": "2096.66",
       "Shares Held": "1700",
       "Asset Category": "Equity"
     },
@@ -1322,8 +1331,8 @@
       "Name": "Eastroc Beverage Group Co Ltd - A",
       "Ticker": "605499",
       "Identifier": "CNE100005576",
-      "Weight": "0.00059198",
-      "Market Value": "2134.86",
+      "Weight": "0.00057778",
+      "Market Value": "2094.27",
       "Shares Held": "130",
       "Asset Category": "Equity"
     },
@@ -1331,8 +1340,8 @@
       "Name": "Kesko OYJ - Rights",
       "Ticker": "-",
       "Identifier": "FI4000625470",
-      "Weight": "0.0005673",
-      "Market Value": "2045.85",
+      "Weight": "0.0005631",
+      "Market Value": "2041.06",
       "Shares Held": "2794",
       "Asset Category": "Right"
     },
@@ -1340,8 +1349,8 @@
       "Name": "Inner Mongolia Junzheng Energy & Chemical Industry Group Co Ltd",
       "Ticker": "601216 C1",
       "Identifier": "Y40887104",
-      "Weight": "0.00051915",
-      "Market Value": "1872.2",
+      "Weight": "0.00051121",
+      "Market Value": "1852.99",
       "Shares Held": "2600",
       "Asset Category": "Equity"
     },
@@ -1349,71 +1358,71 @@
       "Name": "Hangzhou First Applied Materials-A",
       "Ticker": "603806",
       "Identifier": "Y29846105",
-      "Weight": "0.00050713",
-      "Market Value": "1828.87",
+      "Weight": "0.00050449",
+      "Market Value": "1828.64",
       "Shares Held": "1097",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Tianjin Zhonghuan Semiconductor Co Ltd - A",
-      "Ticker": "002129",
-      "Identifier": "Y88171106",
-      "Weight": "0.0004637",
-      "Market Value": "1672.23",
-      "Shares Held": "1375",
       "Asset Category": "Equity"
     },
     {
       "Name": "TSINGTAO BREWERY CO LTD-A",
       "Ticker": "600600 C1",
       "Identifier": "Y8997D110",
-      "Weight": "0.00046004",
-      "Market Value": "1659.04",
+      "Weight": "0.00045674",
+      "Market Value": "1655.54",
       "Shares Held": "200",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Beijing Enlight Media Co Ltd-A",
-      "Ticker": "300251",
-      "Identifier": "Y0773B103",
-      "Weight": "0.0004322",
-      "Market Value": "1558.62",
-      "Shares Held": "900",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "INDUSTRIAL SECURITIES CO-A",
-      "Ticker": "601377 C1",
-      "Identifier": "Y3994T101",
-      "Weight": "0.00043082",
-      "Market Value": "1553.66",
-      "Shares Held": "1950",
+      "Name": "Tianjin Zhonghuan Semiconductor Co Ltd - A",
+      "Ticker": "002129",
+      "Identifier": "Y88171106",
+      "Weight": "0.00044736",
+      "Market Value": "1621.55",
+      "Shares Held": "1375",
       "Asset Category": "Equity"
     },
     {
       "Name": "Anhui Gujing Distillery Co-A",
       "Ticker": "000596",
       "Identifier": "Y0137M118",
-      "Weight": "0.00042932",
-      "Market Value": "1548.24",
+      "Weight": "0.00043877",
+      "Market Value": "1590.42",
       "Shares Held": "100",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "INDUSTRIAL SECURITIES CO-A",
+      "Ticker": "601377 C1",
+      "Identifier": "Y3994T101",
+      "Weight": "0.00042538",
+      "Market Value": "1541.88",
+      "Shares Held": "1950",
       "Asset Category": "Equity"
     },
     {
       "Name": "Shanxi Xishan Coal & Electricity Co Ltd-A",
       "Ticker": "000983",
       "Identifier": "Y7701C103",
-      "Weight": "0.00041352",
-      "Market Value": "1491.27",
+      "Weight": "0.00041328",
+      "Market Value": "1498",
       "Shares Held": "1600",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Beijing Enlight Media Co Ltd-A",
+      "Ticker": "300251",
+      "Identifier": "Y0773B103",
+      "Weight": "0.00041091",
+      "Market Value": "1489.44",
+      "Shares Held": "900",
       "Asset Category": "Equity"
     },
     {
       "Name": "New Hope Liuhe Co Ltd-A",
       "Ticker": "000876",
       "Identifier": "Y7933V101",
-      "Weight": "0.00039393",
-      "Market Value": "1420.61",
+      "Weight": "0.00038711",
+      "Market Value": "1403.17",
       "Shares Held": "1400",
       "Asset Category": "Equity"
     },
@@ -1421,26 +1430,17 @@
       "Name": "XCMG Construction Machinery Co Ltd-A",
       "Ticker": "000425",
       "Identifier": "Y9T17R112",
-      "Weight": "0.00038809",
-      "Market Value": "1399.57",
+      "Weight": "0.00037784",
+      "Market Value": "1369.56",
       "Shares Held": "1400",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SKF Vertevo B",
-      "Ticker": "-",
-      "Identifier": "SE0030336244",
-      "Weight": "0.00021104",
-      "Market Value": "761.06",
-      "Shares Held": "627",
       "Asset Category": "Equity"
     },
     {
       "Name": "STMicroelectronics NV EUR 1.04 ADR",
       "Ticker": "STM",
       "Identifier": "861012102",
-      "Weight": "0.00006933",
-      "Market Value": "250.02",
+      "Weight": "0.00007197",
+      "Market Value": "260.88",
       "Shares Held": "6",
       "Asset Category": "Equity"
     },
@@ -1448,8 +1448,8 @@
       "Name": "KLABIN SA-PREF",
       "Ticker": "KLBN4 BS",
       "Identifier": "P60933101",
-      "Weight": "3.4e-7",
-      "Market Value": "1.21",
+      "Weight": "3.2e-7",
+      "Market Value": "1.17",
       "Shares Held": "2",
       "Asset Category": "Equity"
     },
@@ -1517,15 +1517,6 @@
       "Asset Category": "Equity"
     },
     {
-      "Name": "JBS NV",
-      "Ticker": "JBSS32",
-      "Identifier": "BRJBSSBDR002",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Constellation Software Inc Warrants",
       "Ticker": "-",
       "Identifier": "CA21037X1",
@@ -1535,108 +1526,9 @@
       "Asset Category": "Other"
     },
     {
-      "Name": "Covivio SA",
-      "Ticker": "COV",
-      "Identifier": "F2R22T119",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Gecina SA",
-      "Ticker": "GFC FP",
-      "Identifier": "F4268U171",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Airtel Africa PLC",
       "Ticker": "AAF",
       "Identifier": "G01415101",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Chailease Holding Co Ltd",
-      "Ticker": "5871 TT",
-      "Identifier": "G20288109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China Gas Holdings Ltd",
-      "Ticker": "384 HK",
-      "Identifier": "G2109G103",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China Feihe Ltd",
-      "Ticker": "6186",
-      "Identifier": "G2121Q105",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "C&D International Investment Group Ltd",
-      "Ticker": "1908",
-      "Identifier": "G3165D109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Giant Biogene Holding (P Chip)",
-      "Ticker": "2367",
-      "Identifier": "G3887G109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Haitian International Holdings",
-      "Ticker": "1882 HK",
-      "Identifier": "G4232C108",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Hengan International Group Co",
-      "Ticker": "1044",
-      "Identifier": "G4402L151",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Longfor Properties Co Ltd",
-      "Ticker": "960 HK",
-      "Identifier": "G5635P109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Miniso Group Holding Ltd",
-      "Ticker": "9896",
-      "Identifier": "G6180F108",
       "Weight": "0",
       "Market Value": "0",
       "Shares Held": "0",
@@ -1652,162 +1544,9 @@
       "Asset Category": "Equity"
     },
     {
-      "Name": "Sands China Ltd",
-      "Ticker": "1928 HK",
-      "Identifier": "G7800X107",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Xtalpi Holdings Ltd Usd 0.00001",
-      "Ticker": "2228",
-      "Identifier": "G7S12M105",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Tongcheng-Elong Holdings Ltd",
-      "Ticker": "780",
-      "Identifier": "G8918W106",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Verisure",
-      "Ticker": "VSURE",
-      "Identifier": "G933QZ109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Yadea Group Holdings Ltd",
-      "Ticker": "1585",
-      "Identifier": "G9830F106",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "BKW",
-      "Ticker": "BKW",
-      "Identifier": "H10053108",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "BUMI RESOURCES MINERALS T IDR 625.0",
-      "Ticker": "BRMS",
-      "Identifier": "ID1000117609",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "ANA Holdings Inc",
       "Ticker": "9202 JT",
       "Identifier": "J0156Q112",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Daito Trust Construction Co Ltd",
-      "Ticker": "1878 JT",
-      "Identifier": "J11151107",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Hankyu Hanshin Holdings Inc",
-      "Ticker": "9042 JT",
-      "Identifier": "J18439109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Nippon Building Fund Inc",
-      "Ticker": "8951 JT",
-      "Identifier": "J52088101",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Nissan Motor Co Ltd",
-      "Ticker": "7201 JT",
-      "Identifier": "J57160129",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "ADES Holding Co",
-      "Ticker": "ADES",
-      "Identifier": "M0183W104",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Astor Enerji AS",
-      "Ticker": "ASTOR",
-      "Identifier": "M1505L115",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Eastern Tobacco",
-      "Ticker": "ESTC.EY",
-      "Identifier": "M2932V106",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Mesaieed Petrochemical Holding Co",
-      "Ticker": "MPHC",
-      "Identifier": "M6872B103",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Qatar Electricity & Water Co QSC",
-      "Ticker": "QEWS QD",
-      "Identifier": "M8179S102",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "HACI OMER SABANCI HOLDING",
-      "Ticker": "SAHOL TI",
-      "Identifier": "M8223R100",
       "Weight": "0",
       "Market Value": "0",
       "Shares Held": "0",
@@ -1829,33 +1568,6 @@
       "Weight": "0",
       "Market Value": "0",
       "Shares Held": "1576",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Pilbara Minerals Ltd",
-      "Ticker": "PLS",
-      "Identifier": "Q7539C100",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Vicinity Centres",
-      "Ticker": "VCX",
-      "Identifier": "Q9395F102",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Xero Ltd",
-      "Ticker": "XRO",
-      "Identifier": "Q98665104",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
       "Asset Category": "Equity"
     },
     {
@@ -1901,15 +1613,6 @@
       "Weight": "0",
       "Market Value": "0",
       "Shares Held": "15266",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Elisa Oyj",
-      "Ticker": "ELI1V FH",
-      "Identifier": "X1949T102",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
       "Asset Category": "Equity"
     },
     {
@@ -2081,105 +1784,6 @@
       "Weight": "0",
       "Market Value": "0",
       "Shares Held": "3389",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Ascendas Real Estate Investment",
-      "Ticker": "AREIT SP",
-      "Identifier": "Y0205X103",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "China National Building Material-H",
-      "Ticker": "3323 HK",
-      "Identifier": "Y15045100",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "E INK HOLDINGS INC",
-      "Ticker": "8069 TT",
-      "Identifier": "Y2266Z100",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Far East Horizon Ltd",
-      "Ticker": "3360 HK",
-      "Identifier": "Y24286109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Ganfeng Lithium Co Ltd",
-      "Ticker": "1772",
-      "Identifier": "Y2690M105",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lotes Co Ltd",
-      "Ticker": "3533",
-      "Identifier": "Y53302116",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Manila Electric Co",
-      "Ticker": "MER PM",
-      "Identifier": "Y5764J148",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "PLDT Inc",
-      "Ticker": "TEL",
-      "Identifier": "Y7072Q103",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Barito Pacific Tbk PT",
-      "Ticker": "BRPT",
-      "Identifier": "Y71198124",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Wan Hai Lines Ltd",
-      "Ticker": "2615 TT",
-      "Identifier": "Y9507R102",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Zhuzhou CRRC Times Electric Co-H",
-      "Ticker": "3898 HK",
-      "Identifier": "Y9892N104",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
       "Asset Category": "Equity"
     }
   ]

@@ -8,18 +8,18 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$48.09",
-  "navValue": 48.09,
-  "aum": "$6,492,400",
-  "aumValue": 6492400,
-  "asOfDate": "2026-11-30",
+  "nav": "$47.85",
+  "navValue": 47.85,
+  "aum": "$6,460,210",
+  "aumValue": 6460210,
+  "asOfDate": "2026-12-01",
   "inceptionDate": "2023-07-13",
   "exchange": "NASDAQ",
-  "closePrice": "$47.74",
+  "closePrice": "$48.01",
   "closePriceAsOfDate": "2026-12-01",
-  "premiumDiscount": "0.30%",
-  "premiumDiscountValue": 0.2974,
-  "premiumDiscountAsOfDate": "2026-11-30",
+  "premiumDiscount": "0.33%",
+  "premiumDiscountValue": 0.326,
+  "premiumDiscountAsOfDate": "2026-12-01",
   "cusip": "23306X803",
   "isin": "US23306X8039",
   "distributions": {
@@ -115,8 +115,8 @@
     "dividendYield": 0.37,
     "dividendYieldText": "0.37%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": -0.01,
-    "secYieldText": "-0.01%",
+    "secYield": -0.02,
+    "secYieldText": "-0.02%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 53,
-    "asOfDate": "2026-11-30",
+    "asOfDate": "2026-12-01",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/PSWD/Securities"
   },
   "history": {
@@ -138,7 +138,7 @@
     "asOfDate": "2026-12-01",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/PSWD/Performance + https://query1.finance.yahoo.com/v8/finance/chart/PSWD"
   },
-  "generatedAt": "2026-12-01T17:24:52.243Z",
+  "generatedAt": "2026-12-02T12:39:49.332Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -162,8 +162,8 @@
     "dividendYieldText": "0.37%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
     "distributionRate": 0.37,
-    "secYield": -0.01,
-    "secYieldText": "-0.01%",
+    "secYield": -0.02,
+    "secYieldText": "-0.02%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
