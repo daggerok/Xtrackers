@@ -14,20 +14,11 @@
   ],
   "rows": [
     {
-      "Name": "Datadog Inc",
-      "Ticker": "DDOG",
-      "Identifier": "23804L103",
-      "Weight": "0.0047182",
-      "Market Value": "369.74",
-      "Shares Held": "2",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Old Dominion Freight Line Inc",
       "Ticker": "ODFL",
       "Identifier": "679580100",
-      "Weight": "0.00467073",
-      "Market Value": "366.02",
+      "Weight": "0.0046735",
+      "Market Value": "368.14",
       "Shares Held": "2",
       "Asset Category": "Equity"
     },
@@ -35,8 +26,8 @@
       "Name": "Incyte",
       "Ticker": "INCY",
       "Identifier": "45337C102",
-      "Weight": "0.00150093",
-      "Market Value": "117.62",
+      "Weight": "0.00147781",
+      "Market Value": "116.41",
       "Shares Held": "1",
       "Asset Category": "Equity"
     },
@@ -44,7 +35,7 @@
       "Name": "TPG Inc. - Contingent Value Right",
       "Ticker": "-",
       "Identifier": "436CVR021",
-      "Weight": "0.00000319",
+      "Weight": "0.00000317",
       "Market Value": "0.25",
       "Shares Held": "25",
       "Asset Category": "Equity"
@@ -57,6 +48,15 @@
       "Market Value": "0",
       "Shares Held": "1",
       "Asset Category": "Future"
+    },
+    {
+      "Name": "AES Corp",
+      "Ticker": "AES",
+      "Identifier": "00130H105",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "0",
+      "Asset Category": "Equity"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "DBAW",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3236,
+  "totalRows": 3237,
   "headers": [
     "Date",
     "NAV",
@@ -1422,8 +1422,14 @@
     },
     {
       "Date": "2026-12-02",
-      "NAV": "",
+      "NAV": "46.43",
       "Market Price": "46.580002",
+      "Premium/Discount": "0.3231"
+    },
+    {
+      "Date": "2026-12-03",
+      "NAV": "",
+      "Market Price": "46.855",
       "Premium/Discount": ""
     }
   ]

@@ -2,7 +2,7 @@
   "ticker": "HYLB",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2511,
+  "totalRows": 2512,
   "headers": [
     "Date",
     "NAV",
@@ -3072,8 +3072,14 @@
     },
     {
       "Date": "2026-12-02",
-      "NAV": "",
+      "NAV": "34.77",
       "Market Price": "34.759998",
+      "Premium/Discount": "-0.0288"
+    },
+    {
+      "Date": "2026-12-03",
+      "NAV": "",
+      "Market Price": "34.75",
       "Premium/Discount": ""
     }
   ]

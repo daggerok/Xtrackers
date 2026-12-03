@@ -2,7 +2,7 @@
   "ticker": "EAFH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 44,
+  "totalRows": 46,
   "headers": [
     "Date",
     "NAV",
@@ -273,6 +273,18 @@
       "NAV": "24.53",
       "Market Price": "24.639999",
       "Premium/Discount": "0.4484"
+    },
+    {
+      "Date": "2026-12-02",
+      "NAV": "24.73",
+      "Market Price": "24.93",
+      "Premium/Discount": "0.8087"
+    },
+    {
+      "Date": "2026-12-03",
+      "NAV": "",
+      "Market Price": "24.93",
+      "Premium/Discount": ""
     }
   ]
 }
