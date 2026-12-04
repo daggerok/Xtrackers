@@ -8,18 +8,18 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$40.25",
-  "navValue": 40.25,
-  "aum": "$277,298,953",
-  "aumValue": 277298953,
-  "asOfDate": "2026-12-02",
+  "nav": "$40.27",
+  "navValue": 40.27,
+  "aum": "$277,454,813",
+  "aumValue": 277454813,
+  "asOfDate": "2026-12-03",
   "inceptionDate": "2022-11-09",
   "exchange": "Cboe",
-  "closePrice": "$40.20",
-  "closePriceAsOfDate": "2026-12-03",
-  "premiumDiscount": "0.10%",
-  "premiumDiscountValue": 0.0994,
-  "premiumDiscountAsOfDate": "2026-12-02",
+  "closePrice": "$40.05",
+  "closePriceAsOfDate": "2026-12-04",
+  "premiumDiscount": "0.02%",
+  "premiumDiscountValue": 0.0248,
+  "premiumDiscountAsOfDate": "2026-12-03",
   "cusip": "23306X407",
   "isin": "US23306X4079",
   "distributions": {
@@ -32,10 +32,6 @@
       "Amount"
     ],
     "rows": [
-      [
-        "2024-06-21",
-        "0.16636"
-      ],
       [
         "2024-09-20",
         "0.1629"
@@ -79,6 +75,10 @@
       [
         "2026-09-18",
         "0.15596"
+      ],
+      [
+        "2026-12-04",
+        "0"
       ]
     ]
   },
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 79,
-    "asOfDate": "2026-12-02",
+    "asOfDate": "2026-12-03",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/XOEX/Securities"
   },
   "history": {
@@ -135,11 +135,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1021,
-    "asOfDate": "2026-12-03",
+    "totalRows": 1022,
+    "asOfDate": "2026-12-04",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XOEX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XOEX"
   },
-  "generatedAt": "2026-12-03T16:51:55.643Z",
+  "generatedAt": "2026-12-04T22:11:15.118Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -307,6 +307,13 @@
       "amount": 0.15596,
       "recordDate": "2026-09-18",
       "payDate": "2026-09-25"
+    },
+    {
+      "exDate": "2026-12-04",
+      "epoch": 1796342400,
+      "amount": 0,
+      "recordDate": "2026-12-04",
+      "payDate": "2026-12-11"
     }
   ]
 }

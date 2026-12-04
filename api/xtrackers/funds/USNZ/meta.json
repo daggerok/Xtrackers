@@ -8,18 +8,18 @@
   "terValue": 0.1,
   "terGross": "0.10%",
   "terGrossValue": 0.1,
-  "nav": "$46.44",
-  "navValue": 46.44,
-  "aum": "$285,621,246",
-  "aumValue": 285621246,
-  "asOfDate": "2026-12-02",
+  "nav": "$46.45",
+  "navValue": 46.45,
+  "aum": "$285,662,830",
+  "aumValue": 285662830,
+  "asOfDate": "2026-12-03",
   "inceptionDate": "2022-06-28",
   "exchange": "NYSE",
-  "closePrice": "$46.49",
+  "closePrice": "$46.43",
   "closePriceAsOfDate": "2026-12-03",
-  "premiumDiscount": "0.11%",
-  "premiumDiscountValue": 0.112,
-  "premiumDiscountAsOfDate": "2026-12-02",
+  "premiumDiscount": "-0.05%",
+  "premiumDiscountValue": -0.0452,
+  "premiumDiscountAsOfDate": "2026-12-03",
   "cusip": "23306X209",
   "isin": "US23306X2099",
   "distributions": {
@@ -32,10 +32,6 @@
       "Amount"
     ],
     "rows": [
-      [
-        "2024-06-21",
-        "0.10381"
-      ],
       [
         "2024-09-20",
         "0.10643"
@@ -79,6 +75,10 @@
       [
         "2026-09-18",
         "0.10274"
+      ],
+      [
+        "2026-12-04",
+        "0"
       ]
     ]
   },
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 299,
-    "asOfDate": "2026-12-02",
+    "asOfDate": "2026-12-03",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/USNZ/Securities"
   },
   "history": {
@@ -140,7 +140,7 @@
     "asOfDate": "2026-12-03",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USNZ/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USNZ"
   },
-  "generatedAt": "2026-12-03T16:51:39.832Z",
+  "generatedAt": "2026-12-04T22:10:57.502Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -315,6 +315,13 @@
       "amount": 0.10274,
       "recordDate": "2026-09-18",
       "payDate": "2026-09-25"
+    },
+    {
+      "exDate": "2026-12-04",
+      "epoch": 1796342400,
+      "amount": 0,
+      "recordDate": "2026-12-04",
+      "payDate": "2026-12-11"
     }
   ]
 }

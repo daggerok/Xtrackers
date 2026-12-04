@@ -2,7 +2,7 @@
   "ticker": "ASHR",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3289,
+  "totalRows": 3290,
   "headers": [
     "Date",
     "NAV",
@@ -1740,8 +1740,14 @@
     },
     {
       "Date": "2026-12-03",
+      "NAV": "30.58",
+      "Market Price": "30.629999",
+      "Premium/Discount": "0.1635"
+    },
+    {
+      "Date": "2026-12-04",
       "NAV": "",
-      "Market Price": "30.559999",
+      "Market Price": "30.24",
       "Premium/Discount": ""
     }
   ]

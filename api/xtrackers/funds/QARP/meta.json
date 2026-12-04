@@ -8,18 +8,18 @@
   "terValue": 0.19,
   "terGross": "0.19%",
   "terGrossValue": 0.19,
-  "nav": "$68.28",
-  "navValue": 68.28,
-  "aum": "$76,809,601",
-  "aumValue": 76809601,
-  "asOfDate": "2026-12-02",
+  "nav": "$68.14",
+  "navValue": 68.14,
+  "aum": "$78,356,607",
+  "aumValue": 78356607,
+  "asOfDate": "2026-12-03",
   "inceptionDate": "2018-04-05",
   "exchange": "NYSE",
-  "closePrice": "$68.11",
-  "closePriceAsOfDate": "2026-12-03",
-  "premiumDiscount": "0.03%",
-  "premiumDiscountValue": 0.0293,
-  "premiumDiscountAsOfDate": "2026-12-02",
+  "closePrice": "$68.01",
+  "closePriceAsOfDate": "2026-12-04",
+  "premiumDiscount": "-0.04%",
+  "premiumDiscountValue": -0.0382,
+  "premiumDiscountAsOfDate": "2026-12-03",
   "cusip": "233051242",
   "isin": "US2330512425",
   "distributions": {
@@ -32,10 +32,6 @@
       "Amount"
     ],
     "rows": [
-      [
-        "2024-06-21",
-        "0.16981"
-      ],
       [
         "2024-09-20",
         "0.17266"
@@ -79,6 +75,10 @@
       [
         "2026-09-18",
         "0.17671"
+      ],
+      [
+        "2026-12-04",
+        "0"
       ]
     ]
   },
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 415,
-    "asOfDate": "2026-12-02",
+    "asOfDate": "2026-12-03",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/QARP/Securities"
   },
   "history": {
@@ -137,11 +137,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2180,
-    "asOfDate": "2026-12-03",
+    "totalRows": 2181,
+    "asOfDate": "2026-12-04",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/QARP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/QARP"
   },
-  "generatedAt": "2026-12-04T02:01:03.335Z",
+  "generatedAt": "2026-12-04T22:10:20.030Z",
   "netTerValue": 0.19,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -463,6 +463,13 @@
       "amount": 0.17671,
       "recordDate": "2026-09-18",
       "payDate": "2026-09-25"
+    },
+    {
+      "exDate": "2026-12-04",
+      "epoch": 1796342400,
+      "amount": 0,
+      "recordDate": "2026-12-04",
+      "payDate": "2026-12-11"
     }
   ]
 }

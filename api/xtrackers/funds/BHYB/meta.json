@@ -8,18 +8,18 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$52.03",
-  "navValue": 52.03,
-  "aum": "$2,848,469,502",
-  "aumValue": 2848469502,
-  "asOfDate": "2026-12-02",
+  "nav": "$52.00",
+  "navValue": 52,
+  "aum": "$2,847,174,632",
+  "aumValue": 2847174632,
+  "asOfDate": "2026-12-03",
   "inceptionDate": "2023-10-27",
   "exchange": "Cboe",
-  "closePrice": "$52.02",
-  "closePriceAsOfDate": "2026-12-03",
-  "premiumDiscount": "-0.02%",
-  "premiumDiscountValue": -0.0192,
-  "premiumDiscountAsOfDate": "2026-12-02",
+  "closePrice": "$52.10",
+  "closePriceAsOfDate": "2026-12-04",
+  "premiumDiscount": "0.14%",
+  "premiumDiscountValue": 0.1442,
+  "premiumDiscountAsOfDate": "2026-12-03",
   "cusip": "23306X878",
   "isin": "US23306X8781",
   "distributions": {
@@ -32,10 +32,6 @@
       "Amount"
     ],
     "rows": [
-      [
-        "2025-12-22",
-        "0.29241"
-      ],
       [
         "2026-02-02",
         "0.2766"
@@ -79,6 +75,10 @@
       [
         "2026-12-01",
         "0.30499"
+      ],
+      [
+        "2026-12-04",
+        "0"
       ]
     ]
   },
@@ -112,11 +112,11 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 8.11,
-    "dividendYield": 7.03,
-    "dividendYieldText": "7.03%",
+    "dividendYield": 7.04,
+    "dividendYieldText": "7.04%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 7.23,
-    "secYieldText": "7.23%",
+    "secYield": 7.27,
+    "secYieldText": "7.27%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -130,8 +130,8 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1460,
-    "asOfDate": "2026-12-02",
+    "totalRows": 1464,
+    "asOfDate": "2026-12-03",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/BHYB/Securities"
   },
   "history": {
@@ -139,11 +139,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 779,
-    "asOfDate": "2026-12-03",
+    "totalRows": 780,
+    "asOfDate": "2026-12-04",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/BHYB/Performance + https://query1.finance.yahoo.com/v8/finance/chart/BHYB"
   },
-  "generatedAt": "2026-12-03T16:49:28.503Z",
+  "generatedAt": "2026-12-04T22:08:47.341Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -163,12 +163,12 @@
     "indexTicker": "H4CC"
   },
   "yields": {
-    "dividendYield": 7.03,
-    "dividendYieldText": "7.03%",
+    "dividendYield": 7.04,
+    "dividendYieldText": "7.04%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 7.03,
-    "secYield": 7.23,
-    "secYieldText": "7.23%",
+    "distributionRate": 7.04,
+    "secYield": 7.27,
+    "secYieldText": "7.27%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
@@ -451,6 +451,13 @@
       "amount": 0.30499,
       "recordDate": "2026-12-01",
       "payDate": "2026-12-08"
+    },
+    {
+      "exDate": "2026-12-04",
+      "epoch": 1796342400,
+      "amount": 0,
+      "recordDate": "2026-12-04",
+      "payDate": "2026-12-11"
     }
   ]
 }
