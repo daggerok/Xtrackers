@@ -2,7 +2,7 @@
   "ticker": "EMCR",
   "page": 7,
   "pageSize": 250,
-  "totalRows": 1535,
+  "totalRows": 1536,
   "headers": [
     "Name",
     "Ticker",
@@ -14,20 +14,11 @@
   ],
   "rows": [
     {
-      "Name": "Polycab India Ltd",
-      "Ticker": "POLYCAB",
-      "Identifier": "Y6S83Q102",
-      "Weight": "0.00280184",
-      "Market Value": "1535.33",
-      "Shares Held": "19",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Selcuk Ecza Deposu Ticaret ve Sanayi AS",
       "Ticker": "SELEC",
       "Identifier": "M8272M101",
-      "Weight": "0.00276206",
-      "Market Value": "1513.53",
+      "Weight": "0.00279308",
+      "Market Value": "1497.92",
       "Shares Held": "970",
       "Asset Category": "Equity"
     },
@@ -35,17 +26,26 @@
       "Name": "Zhuzhou Kibing Group Co Ltd",
       "Ticker": "601636",
       "Identifier": "Y98959102",
-      "Weight": "0.0027541",
-      "Market Value": "1509.17",
+      "Weight": "0.00272628",
+      "Market Value": "1462.1",
       "Shares Held": "2200",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "ZHEJIANG JUHUA CO-A",
+      "Ticker": "600160",
+      "Identifier": "Y9890M108",
+      "Weight": "0.0026183",
+      "Market Value": "1404.19",
+      "Shares Held": "400",
       "Asset Category": "Equity"
     },
     {
       "Name": "MRF Ltd",
       "Ticker": "MRF",
       "Identifier": "Y6145L117",
-      "Weight": "0.00254035",
-      "Market Value": "1392.04",
+      "Weight": "0.0025828",
+      "Market Value": "1385.15",
       "Shares Held": "1",
       "Asset Category": "Equity"
     },
@@ -53,8 +53,8 @@
       "Name": "Kiler Holding A.S.",
       "Ticker": "KLRHO",
       "Identifier": "M6320M123",
-      "Weight": "0.002327",
-      "Market Value": "1275.13",
+      "Weight": "0.00230999",
+      "Market Value": "1238.84",
       "Shares Held": "6581",
       "Asset Category": "Equity"
     },
@@ -62,35 +62,35 @@
       "Name": "Destek Finans Faktoring As",
       "Ticker": "DSTKF",
       "Identifier": "M2784A101",
-      "Weight": "0.00177659",
-      "Market Value": "973.52",
+      "Weight": "0.00163042",
+      "Market Value": "874.39",
       "Shares Held": "490",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Peker Gayrimenkul Yatirim Ortakligi AS",
-      "Ticker": "PEKGY",
-      "Identifier": "M78651102",
-      "Weight": "0.0014112",
-      "Market Value": "773.3",
-      "Shares Held": "36776",
       "Asset Category": "Equity"
     },
     {
       "Name": "Hektas Ticaret TAS",
       "Ticker": "HEKTS",
       "Identifier": "M5297Q109",
-      "Weight": "0.00132373",
-      "Market Value": "725.37",
+      "Weight": "0.00134964",
+      "Market Value": "723.81",
       "Shares Held": "25456",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Peker Gayrimenkul Yatirim Ortakligi AS",
+      "Ticker": "PEKGY",
+      "Identifier": "M78651102",
+      "Weight": "0.00130435",
+      "Market Value": "699.52",
+      "Shares Held": "36776",
       "Asset Category": "Equity"
     },
     {
       "Name": "Infosys Ltd-SP ADR",
       "Ticker": "INFY",
       "Identifier": "456788108",
-      "Weight": "0.00121846",
-      "Market Value": "667.68",
+      "Weight": "0.00125565",
+      "Market Value": "673.4",
       "Shares Held": "52",
       "Asset Category": "Equity"
     },
@@ -98,17 +98,26 @@
       "Name": "Nio Inc",
       "Ticker": "NIO",
       "Identifier": "62914V106",
-      "Weight": "0.00111776",
-      "Market Value": "612.5",
+      "Weight": "0.00109641",
+      "Market Value": "588",
       "Shares Held": "245",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Himile Mechanical Science and Technology Shandong Co Ltd",
+      "Ticker": "002595",
+      "Identifier": "Y767AC109",
+      "Weight": "0.00089795",
+      "Market Value": "481.57",
+      "Shares Held": "75",
       "Asset Category": "Equity"
     },
     {
       "Name": "Pera Yatir Try1",
       "Ticker": "PEHOL",
       "Identifier": "M7864Y101",
-      "Weight": "0.00095631",
-      "Market Value": "524.03",
+      "Weight": "0.00087897",
+      "Market Value": "471.39",
       "Shares Held": "13136",
       "Asset Category": "Equity"
     },
@@ -116,26 +125,26 @@
       "Name": "Metemteks Tekstil As",
       "Ticker": "IEYHO",
       "Identifier": "M6996P103",
-      "Weight": "0.00094706",
-      "Market Value": "518.96",
+      "Weight": "0.00086952",
+      "Market Value": "466.32",
       "Shares Held": "2681",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Himile Mechanical Science and Technology Shandong Co Ltd",
-      "Ticker": "002595",
-      "Identifier": "Y767AC109",
-      "Weight": "0.00086618",
-      "Market Value": "474.64",
-      "Shares Held": "75",
-      "Asset Category": "Equity"
+      "Name": "ACCTON TECHNOLOGY CORP-RTS",
+      "Ticker": "-",
+      "Identifier": "RT6005214",
+      "Weight": "0.00084425",
+      "Market Value": "452.77",
+      "Shares Held": "43",
+      "Asset Category": "Right"
     },
     {
       "Name": "Lydia Holding As Try 1.0",
       "Ticker": "LYDHO",
       "Identifier": "M7022Q107",
-      "Weight": "0.0008576",
-      "Market Value": "469.94",
+      "Weight": "0.00081656",
+      "Market Value": "437.92",
       "Shares Held": "1861",
       "Asset Category": "Equity"
     },
@@ -143,8 +152,8 @@
       "Name": "LDR Turizm AS",
       "Ticker": "LIDER",
       "Identifier": "M6678Q106",
-      "Weight": "0.00084183",
-      "Market Value": "461.3",
+      "Weight": "0.00079655",
+      "Market Value": "427.19",
       "Shares Held": "4331",
       "Asset Category": "Equity"
     },
@@ -152,8 +161,8 @@
       "Name": "Yuexiu Real Estate Investment",
       "Ticker": "405",
       "Identifier": "Y9865D109",
-      "Weight": "0.00028859",
-      "Market Value": "158.14",
+      "Weight": "0.00028971",
+      "Market Value": "155.37",
       "Shares Held": "2117",
       "Asset Category": "Equity"
     },
@@ -161,8 +170,8 @@
       "Name": "Lens Technology (H)",
       "Ticker": "6613",
       "Identifier": "Y5227A114",
-      "Weight": "0.00020081",
-      "Market Value": "110.04",
+      "Weight": "0.00019523",
+      "Market Value": "104.7",
       "Shares Held": "65",
       "Asset Category": "Equity"
     },
@@ -170,8 +179,8 @@
       "Name": "Energy Absolute PCL",
       "Ticker": "EA-R1",
       "Identifier": "TH35450582R4",
-      "Weight": "0.00015537",
-      "Market Value": "85.14",
+      "Weight": "0.00015465",
+      "Market Value": "82.94",
       "Shares Held": "5767",
       "Asset Category": "Equity"
     },
@@ -179,8 +188,8 @@
       "Name": "KLABIN SA-PREF",
       "Ticker": "KLBN4 BS",
       "Identifier": "P60933101",
-      "Weight": "0.00000518",
-      "Market Value": "2.84",
+      "Weight": "0.00000513",
+      "Market Value": "2.75",
       "Shares Held": "5",
       "Asset Category": "Equity"
     },
@@ -189,7 +198,7 @@
       "Ticker": "BFREN",
       "Identifier": "M20258105",
       "Weight": "7.8e-7",
-      "Market Value": "0.43",
+      "Market Value": "0.42",
       "Shares Held": "0",
       "Asset Category": "Equity"
     },
