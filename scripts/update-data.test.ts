@@ -638,6 +638,10 @@ describe('pipeline', () => {
     // the mock gives SPY and QQQ the same 300 bars as every fund: the fund equals both benchmarks, under a year of calendar history (horizons null), beta and correlation 1
     expect([ashr.perf1y, ashr.vsSpy1y, ashr.beta1ySpy, ashr.corr1yQqq, ashr.relStrength3mSpy, ashr.stressReturnSpy, typeof ashr.benchmarkAsOf]).toEqual([null, null, 1, 1, 0, null, 'string']);
     expect([ashr.athBasis, ashr.athPrice, ashr.high60d, ashr.volatility1y]).toEqual(['daily closes since 2025-11-30', 52.99, 52.99, expect.any(Number)]);
+    // 2026-09-25 is the last mocked bar (300 bars from 2025-11-30): 1W to 6M are covered, 1Y and longer are null; the highest close of every covered window is the last one
+    const ranges = await Bun.file(join(root, 'ranges.json')).json();
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['ASHR', 'DBEF', 'HYLB']]);
+    expect(ranges.ranges.ASHR).toEqual({ asOf: '2026-09-25', close: 52.99, since: '2025-11-30', low: [52.92, 52.68, 52.07, 51.15, null, null, null, null, null], high: [52.99, 52.99, 52.99, 52.99, null, null, null, null, null] });
     const selected = new Set(result.selected);
     for (const row of beforeIndex.funds) if (!selected.has(row.ticker)) expect(rangeless(afterIndex.funds.find((fund: JsonRecord) => fund.ticker === row.ticker))).toEqual(rangeless(row));
     expect(await Bun.file(join(root, 'funds', 'CHPS', 'untouched.json')).text()).toBe('{"sentinel":true}\n');
