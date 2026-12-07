@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-04",
   "inceptionDate": "2016-12-07",
   "exchange": "NYSE",
-  "closePrice": "$34.76",
-  "closePriceAsOfDate": "2026-12-04",
+  "closePrice": "$34.68",
+  "closePriceAsOfDate": "2026-12-07",
   "premiumDiscount": "-0.06%",
   "premiumDiscountValue": -0.0575,
   "premiumDiscountAsOfDate": "2026-12-04",
@@ -141,11 +141,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2513,
-    "asOfDate": "2026-12-04",
+    "totalRows": 2514,
+    "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYLB/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYLB"
   },
-  "generatedAt": "2026-12-05T09:02:00.802Z",
+  "generatedAt": "2026-12-07T20:42:16.724Z",
   "netTerValue": 0.05,
   "source": {
     "provider": "Xtrackers (DWS)",

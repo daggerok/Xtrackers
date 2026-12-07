@@ -2,7 +2,7 @@
   "ticker": "SNPE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1873,
+  "totalRows": 1874,
   "headers": [
     "Date",
     "NAV",
@@ -5247,6 +5247,12 @@
       "NAV": "64.71",
       "Market Price": "64.709999",
       "Premium/Discount": "0"
+    },
+    {
+      "Date": "2026-12-07",
+      "NAV": "",
+      "Market Price": "63.970001",
+      "Premium/Discount": ""
     }
   ]
 }

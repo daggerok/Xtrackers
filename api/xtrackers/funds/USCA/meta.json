@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-04",
   "inceptionDate": "2023-04-04",
   "exchange": "NYSE",
-  "closePrice": "$43.22",
-  "closePriceAsOfDate": "2026-12-04",
+  "closePrice": "$42.67",
+  "closePriceAsOfDate": "2026-12-07",
   "premiumDiscount": "0.05%",
   "premiumDiscountValue": 0.0509,
   "premiumDiscountAsOfDate": "2026-12-04",
@@ -135,11 +135,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 923,
-    "asOfDate": "2026-12-04",
+    "totalRows": 924,
+    "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USCA/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USCA"
   },
-  "generatedAt": "2026-12-05T09:03:00.148Z",
+  "generatedAt": "2026-12-07T20:43:15.330Z",
   "netTerValue": 0.07,
   "source": {
     "provider": "Xtrackers (DWS)",

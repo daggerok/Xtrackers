@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-04",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
-  "closePrice": "$38.62",
-  "closePriceAsOfDate": "2026-12-04",
+  "closePrice": "$38.52",
+  "closePriceAsOfDate": "2026-12-07",
   "premiumDiscount": "0.03%",
   "premiumDiscountValue": 0.0259,
   "premiumDiscountAsOfDate": "2026-12-04",
@@ -138,11 +138,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2238,
-    "asOfDate": "2026-12-04",
+    "totalRows": 2239,
+    "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYUP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYUP"
   },
-  "generatedAt": "2026-12-05T09:02:03.163Z",
+  "generatedAt": "2026-12-07T20:42:15.215Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

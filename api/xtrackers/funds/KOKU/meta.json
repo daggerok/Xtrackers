@@ -16,7 +16,7 @@
   "inceptionDate": "2020-04-08",
   "exchange": "NYSE",
   "closePrice": "$127.30",
-  "closePriceAsOfDate": "2026-12-04",
+  "closePriceAsOfDate": "2026-12-07",
   "premiumDiscount": "-0.12%",
   "premiumDiscountValue": -0.1153,
   "premiumDiscountAsOfDate": "2026-12-04",
@@ -139,11 +139,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1675,
-    "asOfDate": "2026-12-04",
+    "totalRows": 1676,
+    "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/KOKU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/KOKU"
   },
-  "generatedAt": "2026-12-05T09:02:11.292Z",
+  "generatedAt": "2026-12-07T20:42:24.222Z",
   "netTerValue": 0.09,
   "source": {
     "provider": "Xtrackers (DWS)",
