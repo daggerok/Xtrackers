@@ -14,11 +14,20 @@
   ],
   "rows": [
     {
+      "Name": "Datadog Inc",
+      "Ticker": "DDOG",
+      "Identifier": "23804L103",
+      "Weight": "0.00446462",
+      "Market Value": "349.28",
+      "Shares Held": "2",
+      "Asset Category": "Equity"
+    },
+    {
       "Name": "Incyte",
       "Ticker": "INCY",
       "Identifier": "45337C102",
-      "Weight": "0.00152791",
-      "Market Value": "120.37",
+      "Weight": "0.00153529",
+      "Market Value": "120.11",
       "Shares Held": "1",
       "Asset Category": "Equity"
     },
@@ -26,7 +35,7 @@
       "Name": "TPG Inc. - Contingent Value Right",
       "Ticker": "-",
       "Identifier": "436CVR021",
-      "Weight": "0.00000317",
+      "Weight": "0.0000032",
       "Market Value": "0.25",
       "Shares Held": "25",
       "Asset Category": "Equity"
@@ -39,15 +48,6 @@
       "Market Value": "0",
       "Shares Held": "1",
       "Asset Category": "Future"
-    },
-    {
-      "Name": "AES Corp",
-      "Ticker": "AES",
-      "Identifier": "00130H105",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
     }
   ]
 }

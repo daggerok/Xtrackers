@@ -8,18 +8,18 @@
   "terValue": 0.19,
   "terGross": "0.19%",
   "terGrossValue": 0.19,
-  "nav": "$68.00",
-  "navValue": 68,
-  "aum": "$79,903,963",
-  "aumValue": 79903963,
-  "asOfDate": "2026-12-04",
+  "nav": "$67.74",
+  "navValue": 67.74,
+  "aum": "$79,593,580",
+  "aumValue": 79593580,
+  "asOfDate": "2026-12-07",
   "inceptionDate": "2018-04-05",
   "exchange": "NYSE",
   "closePrice": "$67.68",
-  "closePriceAsOfDate": "2026-12-07",
-  "premiumDiscount": "0.02%",
-  "premiumDiscountValue": 0.0221,
-  "premiumDiscountAsOfDate": "2026-12-04",
+  "closePriceAsOfDate": "2026-12-08",
+  "premiumDiscount": "-0.08%",
+  "premiumDiscountValue": -0.0827,
+  "premiumDiscountAsOfDate": "2026-12-07",
   "cusip": "233051242",
   "isin": "US2330512425",
   "distributions": {
@@ -126,8 +126,8 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 415,
-    "asOfDate": "2026-12-04",
+    "totalRows": 416,
+    "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/QARP/Securities"
   },
   "history": {
@@ -137,11 +137,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2182,
-    "asOfDate": "2026-12-07",
+    "totalRows": 2183,
+    "asOfDate": "2026-12-08",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/QARP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/QARP"
   },
-  "generatedAt": "2026-12-08T03:11:55.606Z",
+  "generatedAt": "2026-12-08T14:55:41.989Z",
   "netTerValue": 0.19,
   "source": {
     "provider": "Xtrackers (DWS)",

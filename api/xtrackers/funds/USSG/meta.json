@@ -8,18 +8,18 @@
   "terValue": 0.09,
   "terGross": "0.09%",
   "terGrossValue": 0.09,
-  "nav": "$66.39",
-  "navValue": 66.39,
-  "aum": "$423,241,132",
-  "aumValue": 423241132,
-  "asOfDate": "2026-12-04",
+  "nav": "$65.50",
+  "navValue": 65.5,
+  "aum": "$417,590,994",
+  "aumValue": 417590994,
+  "asOfDate": "2026-12-07",
   "inceptionDate": "2019-03-07",
   "exchange": "NYSE",
-  "closePrice": "$65.49",
-  "closePriceAsOfDate": "2026-12-07",
-  "premiumDiscount": "0.06%",
-  "premiumDiscountValue": 0.0572,
-  "premiumDiscountAsOfDate": "2026-12-04",
+  "closePrice": "$65.52",
+  "closePriceAsOfDate": "2026-12-08",
+  "premiumDiscount": "-0.02%",
+  "premiumDiscountValue": -0.0153,
+  "premiumDiscountAsOfDate": "2026-12-07",
   "cusip": "233051150",
   "isin": "US2330511500",
   "distributions": {
@@ -112,11 +112,11 @@
     "tr5y": 67.98,
     "tr10y": null,
     "siAnn": 15.18,
-    "dividendYield": 1.04,
-    "dividendYieldText": "1.04%",
+    "dividendYield": 1.05,
+    "dividendYieldText": "1.05%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 1.09,
-    "secYieldText": "1.09%",
+    "secYield": 1.11,
+    "secYieldText": "1.11%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -125,8 +125,8 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 248,
-    "asOfDate": "2026-12-04",
+    "totalRows": 249,
+    "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/USSG/Securities"
   },
   "history": {
@@ -135,11 +135,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1951,
-    "asOfDate": "2026-12-07",
+    "totalRows": 1952,
+    "asOfDate": "2026-12-08",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USSG/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USSG"
   },
-  "generatedAt": "2026-12-08T03:12:36.080Z",
+  "generatedAt": "2026-12-08T14:56:21.802Z",
   "netTerValue": 0.09,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -159,12 +159,12 @@
     "indexTicker": "TUSSLMU"
   },
   "yields": {
-    "dividendYield": 1.04,
-    "dividendYieldText": "1.04%",
+    "dividendYield": 1.05,
+    "dividendYieldText": "1.05%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 1.09,
-    "secYieldText": "1.09%",
+    "secYield": 1.11,
+    "secYieldText": "1.11%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

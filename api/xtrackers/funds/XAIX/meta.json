@@ -8,18 +8,18 @@
   "terValue": 0.35,
   "terGross": "0.35%",
   "terGrossValue": 0.35,
-  "nav": "$48.41",
-  "navValue": 48.41,
-  "aum": "$134,096,432",
-  "aumValue": 134096432,
-  "asOfDate": "2026-12-04",
+  "nav": "$47.79",
+  "navValue": 47.79,
+  "aum": "$132,391,050",
+  "aumValue": 132391050,
+  "asOfDate": "2026-12-07",
   "inceptionDate": "2024-08-02",
   "exchange": "NASDAQ",
   "closePrice": "$47.71",
   "closePriceAsOfDate": "2026-12-07",
-  "premiumDiscount": "0.04%",
-  "premiumDiscountValue": 0.0413,
-  "premiumDiscountAsOfDate": "2026-12-04",
+  "premiumDiscount": "-0.17%",
+  "premiumDiscountValue": -0.1737,
+  "premiumDiscountAsOfDate": "2026-12-07",
   "cusip": "23306X829",
   "isin": "US23306X8294",
   "distributions": {
@@ -92,11 +92,11 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 26.05,
-    "dividendYield": 12.45,
-    "dividendYieldText": "12.45%",
+    "dividendYield": 12.61,
+    "dividendYieldText": "12.61%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 0.55,
-    "secYieldText": "0.55%",
+    "secYield": 0.57,
+    "secYieldText": "0.57%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -106,7 +106,7 @@
     ],
     "pageSize": 250,
     "totalRows": 105,
-    "asOfDate": "2026-12-04",
+    "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/XAIX/Securities"
   },
   "history": {
@@ -118,7 +118,7 @@
     "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XAIX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XAIX"
   },
-  "generatedAt": "2026-12-08T03:12:40.516Z",
+  "generatedAt": "2026-12-08T14:56:26.972Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -138,12 +138,12 @@
     "indexTicker": "NYGBIGN"
   },
   "yields": {
-    "dividendYield": 12.45,
-    "dividendYieldText": "12.45%",
+    "dividendYield": 12.61,
+    "dividendYieldText": "12.61%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 12.45,
-    "secYield": 0.55,
-    "secYieldText": "0.55%",
+    "distributionRate": 12.61,
+    "secYield": 0.57,
+    "secYieldText": "0.57%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
