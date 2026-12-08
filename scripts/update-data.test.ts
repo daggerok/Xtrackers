@@ -642,6 +642,10 @@ describe('pipeline', () => {
     const ranges = await Bun.file(join(root, 'ranges.json')).json();
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['ASHR', 'DBEF', 'HYLB']]);
     expect(ranges.ranges.ASHR).toEqual({ asOf: '2026-09-25', close: 52.99, since: '2025-11-30', low: [52.92, 52.68, 52.07, 51.15, null, null, null, null, null], high: [52.99, 52.99, 52.99, 52.99, null, null, null, null, null] });
+    const candles = await Bun.file(join(root, 'candles.json')).json();
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['ASHR', 'DBEF', 'HYLB']]);
+    // the 300 mocked closes rise 0.01 a day from 50 on 2025-11-30 to 52.99 on Friday 2026-09-25: D is the last three bars, W starts on Mondays, M, Q, Y on first days, the year before 2025 has no bars, ath = the highest close before August and before September
+    expect(candles.candles.ASHR).toEqual({ asOf: '2026-09-25', close: 52.99, since: '2025-11-30', D: [['2026-09-23', 52.97, 52.97, 52.97], ['2026-09-24', 52.98, 52.98, 52.98], ['2026-09-25', 52.99, 52.99, 52.99]], W: [['2026-09-07', 52.81, 52.87, 52.87], ['2026-09-14', 52.88, 52.94, 52.94], ['2026-09-21', 52.95, 52.99, 52.99]], M: [['2026-07-01', 52.13, 52.43, 52.43], ['2026-08-01', 52.44, 52.74, 52.74], ['2026-09-01', 52.75, 52.99, 52.99]], Q: [['2026-01-01', 50.32, 51.21, 51.21], ['2026-04-01', 51.22, 52.12, 52.12], ['2026-07-01', 52.13, 52.99, 52.99]], Y: [null, ['2025-01-01', 50, 50.31, 50.31], ['2026-01-01', 50.32, 52.99, 52.99]], ath: [[52.43, '2026-07-31'], [52.74, '2026-08-31']] });
     const selected = new Set(result.selected);
     for (const row of beforeIndex.funds) if (!selected.has(row.ticker)) expect(rangeless(afterIndex.funds.find((fund: JsonRecord) => fund.ticker === row.ticker))).toEqual(rangeless(row));
     expect(await Bun.file(join(root, 'funds', 'CHPS', 'untouched.json')).text()).toBe('{"sentinel":true}\n');
