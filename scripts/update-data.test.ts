@@ -1057,6 +1057,29 @@ describe('pipeline 6', () => {
     expect((await quietRun(root, { TICKERS: 'ASHR NEWY' }, withNew(['NEWY']))).newFunds).toEqual([]);
     expect((await quietRun(root, { TICKERS: 'ASHR NEWY' }, withNew([]))).newFunds).toEqual(['NEW FUNDS: NEWY']);
   });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const day = (daysAgo: number): number => Math.floor(Date.now() / 86_400_000 - daysAgo) * 86_400 + 48_600;
+    const bars = (timestamp: number[]): Fetcher => override(fakeFetch(['/HYLB/Performance']), url => url.includes('finance.yahoo.com') && !url.includes('includePrePost=false'), () => Response.json({ chart: { result: [{ meta: { exchangeName: 'NYSE' }, timestamp, indicators: { quote: [{ close: timestamp.map(() => 35), volume: timestamp.map(() => 100) }], adjclose: [{ adjclose: timestamp.map(() => 35) }] } }] } }));
+    const root = await seeded();
+    expect((await quietRun(root, { TICKERS: 'HYLB' }, bars([day(400), day(30), day(20)]))).failures).toBe(0);
+    const page = join(root, 'funds', 'HYLB', 'history', '001.json');
+    const published = await Bun.file(page).text();
+    const meta = await Bun.file(join(root, 'funds', 'HYLB', 'meta.json')).text();
+    // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer SEC yield changes
+    const lone = override(bars([day(7)]), url => /\/etfus\/HYLB\/pdpMetaTagsTealium/.test(url), () => Response.json(pdp('HYLB', { classes: ['Fixed Income'], sec: '1.50%' })));
+    const warned: string[] = [];
+    const watched: Fetcher = (url, init) => { if (url.includes('finance.yahoo.com')) calls.push(url); console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); }; return lone(url, init); };
+    calls.length = 0;
+    expect((await quietRun(root, { TICKERS: 'HYLB' }, watched)).failures).toBe(0);
+    expect(await Bun.file(page).text()).toBe(published);
+    expect(await Bun.file(join(root, 'funds', 'HYLB', 'meta.json')).text()).not.toBe(meta);
+    const from = day(20) - 48_600 - 10 * 86_400; // last published day minus 10 days
+    expect(calls.some(url => url.includes('finance.yahoo.com') && url.includes(`period1=${from}&`))).toBe(true);
+    const lines = warned.filter(line => line.startsWith('[ chart    ] HYLB:'));
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toContain('kept the published history');
+  });
 });
 
 describe('network', () => {
