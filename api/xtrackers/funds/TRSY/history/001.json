@@ -2,7 +2,7 @@
   "ticker": "TRSY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 543,
+  "totalRows": 544,
   "headers": [
     "Date",
     "NAV",
@@ -3264,8 +3264,14 @@
     },
     {
       "Date": "2026-12-08",
-      "NAV": "",
+      "NAV": "30.15",
       "Market Price": "30.145",
+      "Premium/Discount": "-0.0166"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "",
+      "Market Price": "30.152599",
       "Premium/Discount": ""
     }
   ]

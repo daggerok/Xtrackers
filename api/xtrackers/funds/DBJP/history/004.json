@@ -2,7 +2,7 @@
   "ticker": "DBJP",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3899,
+  "totalRows": 3900,
   "headers": [
     "Date",
     "NAV",
@@ -5403,6 +5403,12 @@
       "NAV": "110.48",
       "Market Price": "110.07",
       "Premium/Discount": "-0.3711"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "",
+      "Market Price": "111.18",
+      "Premium/Discount": ""
     }
   ]
 }

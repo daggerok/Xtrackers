@@ -14,20 +14,11 @@
   ],
   "rows": [
     {
-      "Name": "Datadog Inc",
-      "Ticker": "DDOG",
-      "Identifier": "23804L103",
-      "Weight": "0.00446462",
-      "Market Value": "349.28",
-      "Shares Held": "2",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Incyte",
       "Ticker": "INCY",
       "Identifier": "45337C102",
-      "Weight": "0.00153529",
-      "Market Value": "120.11",
+      "Weight": "0.00149199",
+      "Market Value": "116.84",
       "Shares Held": "1",
       "Asset Category": "Equity"
     },
@@ -35,7 +26,7 @@
       "Name": "TPG Inc. - Contingent Value Right",
       "Ticker": "-",
       "Identifier": "436CVR021",
-      "Weight": "0.0000032",
+      "Weight": "0.00000319",
       "Market Value": "0.25",
       "Shares Held": "25",
       "Asset Category": "Equity"
@@ -48,6 +39,15 @@
       "Market Value": "0",
       "Shares Held": "1",
       "Asset Category": "Future"
+    },
+    {
+      "Name": "DS Smith plc-ADR",
+      "Ticker": "SMDS",
+      "Identifier": "23335X204",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "0",
+      "Asset Category": "Equity"
     }
   ]
 }

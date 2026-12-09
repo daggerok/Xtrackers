@@ -2,7 +2,7 @@
   "ticker": "EMCR",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2013,
+  "totalRows": 2014,
   "headers": [
     "Date",
     "NAV",
@@ -87,6 +87,12 @@
       "NAV": "38.18",
       "Market Price": "37.993",
       "Premium/Discount": "-0.4898"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "",
+      "Market Price": "38.134998",
+      "Premium/Discount": ""
     }
   ]
 }

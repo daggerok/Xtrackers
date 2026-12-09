@@ -2,7 +2,7 @@
   "ticker": "MIDE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1456,
+  "totalRows": 1457,
   "headers": [
     "Date",
     "NAV",
@@ -2745,6 +2745,12 @@
       "NAV": "36.62",
       "Market Price": "36.657001",
       "Premium/Discount": "0.101"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "",
+      "Market Price": "36.656799",
+      "Premium/Discount": ""
     }
   ]
 }

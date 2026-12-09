@@ -2,7 +2,7 @@
   "ticker": "RVNU",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3401,
+  "totalRows": 3402,
   "headers": [
     "Date",
     "NAV",
@@ -2415,6 +2415,12 @@
       "NAV": "23.83",
       "Market Price": "23.77",
       "Premium/Discount": "-0.2518"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "",
+      "Market Price": "23.705",
+      "Premium/Discount": ""
     }
   ]
 }
