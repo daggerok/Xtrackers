@@ -18,8 +18,8 @@
   "closePrice": "$110.07",
   "closePriceAsOfDate": "2026-12-08",
   "premiumDiscount": "-0.37%",
-  "premiumDiscountValue": -0.3714,
-  "premiumDiscountAsOfDate": "2026-12-07",
+  "premiumDiscountValue": -0.3711,
+  "premiumDiscountAsOfDate": "2026-12-08",
   "cusip": "233051507",
   "isin": "US2330515071",
   "distributions": {
@@ -125,7 +125,7 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 170,
+    "totalRows": 167,
     "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/DBJP/Securities"
   },
@@ -141,7 +141,7 @@
     "asOfDate": "2026-12-08",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DBJP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DBJP"
   },
-  "generatedAt": "2026-12-09T00:19:15.357Z",
+  "generatedAt": "2026-12-09T06:57:22.459Z",
   "netTerValue": 0.45,
   "source": {
     "provider": "Xtrackers (DWS)",

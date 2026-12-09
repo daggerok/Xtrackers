@@ -17,9 +17,9 @@
   "exchange": "NYSE",
   "closePrice": "$46.22",
   "closePriceAsOfDate": "2026-12-08",
-  "premiumDiscount": "0.26%",
-  "premiumDiscountValue": 0.2608,
-  "premiumDiscountAsOfDate": "2026-12-07",
+  "premiumDiscount": "0.33%",
+  "premiumDiscountValue": 0.3256,
+  "premiumDiscountAsOfDate": "2026-12-08",
   "cusip": "233051820",
   "isin": "US2330518208",
   "distributions": {
@@ -131,7 +131,7 @@
       "holdings/007.json"
     ],
     "pageSize": 250,
-    "totalRows": 1692,
+    "totalRows": 1691,
     "asOfDate": "2026-12-07",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/DBAW/Securities"
   },
@@ -147,7 +147,7 @@
     "asOfDate": "2026-12-08",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DBAW/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DBAW"
   },
-  "generatedAt": "2026-12-09T00:18:55.343Z",
+  "generatedAt": "2026-12-09T06:57:04.521Z",
   "netTerValue": 0.4,
   "source": {
     "provider": "Xtrackers (DWS)",

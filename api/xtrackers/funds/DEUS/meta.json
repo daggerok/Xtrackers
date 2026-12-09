@@ -17,9 +17,9 @@
   "exchange": "NYSE",
   "closePrice": "$67.46",
   "closePriceAsOfDate": "2026-12-08",
-  "premiumDiscount": "0.10%",
-  "premiumDiscountValue": 0.1037,
-  "premiumDiscountAsOfDate": "2026-12-07",
+  "premiumDiscount": "0.06%",
+  "premiumDiscountValue": 0.0638,
+  "premiumDiscountAsOfDate": "2026-12-08",
   "cusip": "233051481",
   "isin": "US2330514819",
   "distributions": {
@@ -115,8 +115,8 @@
     "dividendYield": 1.37,
     "dividendYieldText": "1.37%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 1.64,
-    "secYieldText": "1.64%",
+    "secYield": 1.65,
+    "secYieldText": "1.65%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -143,7 +143,7 @@
     "asOfDate": "2026-12-08",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DEUS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DEUS"
   },
-  "generatedAt": "2026-12-09T00:19:22.844Z",
+  "generatedAt": "2026-12-09T06:57:29.944Z",
   "netTerValue": 0.17,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -167,8 +167,8 @@
     "dividendYieldText": "1.37%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 1.64,
-    "secYieldText": "1.64%",
+    "secYield": 1.65,
+    "secYieldText": "1.65%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
