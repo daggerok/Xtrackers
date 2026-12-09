@@ -201,7 +201,7 @@ describe('controls', () => {
 
   test('brand env aliases: XTRACKERS_<NAME> for every control and HISTORICAL_PAGE_SIZE, plain name wins, same validation', () => {
     const file = configFile();
-    const sample: Record<string, string> = { CONCURRENCY: '7', TICKERS: 'AAA', MAX_RETRIES: '4', HISTORY_RANGE: '5y', SKIP_YAHOO: 'true', TER: '0:1', SEC_UA: 'me me@x.io' };
+    const sample: Record<string, string> = { CONCURRENCY: '7', TICKERS: 'AAA', MAX_RETRIES: '4', HISTORY_RANGE: '5y', SKIP_YAHOO: 'true', TER: '0:1', SEC_UA: 'me test@invalid.test' };
     for (const key of CONTROL_NAMES) {
       const value = sample[key] ?? file[key];
       expect([key, resolveControls(file, {}, {}, { [`XTRACKERS_${key}`]: value })[key]]).toEqual([key, value]);
@@ -246,14 +246,14 @@ describe('controls', () => {
     await expect(runtimeControls({ CONCURRENCY: '0' })).rejects.toThrow('CONCURRENCY');
     const config = readConfig(resolveControls(file));
     expect([config.tickers.size, config.maxFetches, config.requestSleepSeconds, config.concurrency, config.holdingsPageSize, config.historyPageSize, config.maxRetries, config.historyRange]).toEqual([0, 0, 1.5, 2, 250, 1000, 2, 'max']);
-    expect([config.skipYahoo, config.edgarFallback, config.verbose, config.secUa]).toEqual([false, true, false, 'daggerok ETF feed daggerok@gmail.com']);
-    expect([DEFAULT_SEC_UA, file.SEC_UA]).toEqual(['daggerok ETF feed daggerok@gmail.com', 'daggerok ETF feed daggerok@gmail.com']);
+    expect([config.skipYahoo, config.edgarFallback, config.verbose, config.secUa]).toEqual([false, true, false, '']);
+    expect([DEFAULT_SEC_UA, file.SEC_UA]).toEqual(['', '']);
     expect(Object.entries(file).filter(([key, value]) => key !== 'SEC_UA' && /@/.test(value))).toEqual([]);
     expect(resolveControls(file, { SEC_UA: 'adv' }, { SEC_UA: 'in' }, { SEC_UA: 'protected' }).SEC_UA).toBe('protected');
     expect(resolveControls(file, { SEC_UA: 'adv' }, { SEC_UA: 'in' }, {}).SEC_UA).toBe('in');
     const entries = outputConfigEntries(readConfig({}));
     expect(entries.map(([key]) => key).sort()).toEqual([...CONTROL_NAMES].sort());
-    const command = Bun.spawn([process.execPath, join(scriptsDir, 'update-data.ts'), '--help'], { cwd: tmpdir(), stdout: 'pipe', env: { PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' } });
+    const command = Bun.spawn([process.execPath, join(scriptsDir, 'update-data.ts'), '--help'], { cwd: tmpdir(), stdout: 'pipe', env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' } });
     const help = await new Response(command.stdout).text();
     expect(await command.exited).toBe(0);
     for (const name of CONTROL_NAMES) expect(help).toContain(`${name}=`);
@@ -269,7 +269,7 @@ describe('controls', () => {
     await Bun.write(file, JSON.stringify({ ...configFile(), REQUEST_SLEEP: '2.5', CONCURRENCY: '3', TICKERS: 'HYLB', HISTORY_RANGE: '5y' }));
     const evaluate = async (env: Record<string, string | undefined>) => {
       const code = `const m=await import(${JSON.stringify(script)});const c=m.readConfig(await m.runtimeControls());console.log(JSON.stringify({sleep:c.requestSleepSeconds,lanes:c.concurrency,tickers:[...c.tickers],range:c.historyRange}));`;
-      const child = Bun.spawn([process.execPath, '-e', code], { cwd: tmpdir(), env: { PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '', ...env } as Record<string, string>, stdout: 'pipe', stderr: 'pipe' });
+      const child = Bun.spawn([process.execPath, '-e', code], { cwd: tmpdir(), env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '', ...env } as Record<string, string>, stdout: 'pipe', stderr: 'pipe' });
       const text = await new Response(child.stdout).text(), error = await new Response(child.stderr).text();
       return { text, error, status: await child.exited };
     };
@@ -921,7 +921,7 @@ describe('pipeline 4', () => {
     await writeSummary(config, result, path);
     const text = await Bun.file(path).text();
     for (const part of ['## Xtrackers updater', `| Catalog funds | ${SITEMAP_TICKERS.length + 1} |`, '| Fund update attempts | 3 |', '| Failed | 1 |', '### Failures', '**HYLB**', 'REQUEST_SLEEP=0', 'SEC_UA=<redacted>']) expect(text).toContain(part);
-    expect(text).not.toContain('daggerok@gmail.com');
+    expect(text).not.toContain('test@invalid.test');
     for (const key of CONTROL_NAMES) expect(text).toContain(key + '=');
     await writeSummary(config, result, path);
     expect(await Bun.file(path).text()).toBe(text + text);
