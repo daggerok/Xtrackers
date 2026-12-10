@@ -2,7 +2,7 @@
   "ticker": "XEML",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 242,
+  "totalRows": 243,
   "headers": [
     "Date",
     "NAV",
@@ -1461,6 +1461,12 @@
       "NAV": "25.2",
       "Market Price": "25.311001",
       "Premium/Discount": "0.4405"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "",
+      "Market Price": "25.283001",
+      "Premium/Discount": ""
     }
   ]
 }
