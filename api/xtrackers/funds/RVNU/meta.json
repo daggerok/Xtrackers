@@ -8,18 +8,18 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$23.83",
-  "navValue": 23.83,
-  "aum": "$128,678,969",
-  "aumValue": 128678969,
-  "asOfDate": "2026-12-08",
+  "nav": "$23.80",
+  "navValue": 23.8,
+  "aum": "$128,539,715",
+  "aumValue": 128539715,
+  "asOfDate": "2026-12-09",
   "inceptionDate": "2013-06-04",
   "exchange": "NYSE",
-  "closePrice": "$23.69",
-  "closePriceAsOfDate": "2026-12-09",
-  "premiumDiscount": "-0.25%",
-  "premiumDiscountValue": -0.2518,
-  "premiumDiscountAsOfDate": "2026-12-08",
+  "closePrice": "$23.71",
+  "closePriceAsOfDate": "2026-12-10",
+  "premiumDiscount": "-0.46%",
+  "premiumDiscountValue": -0.4622,
+  "premiumDiscountAsOfDate": "2026-12-09",
   "cusip": "233051705",
   "isin": "US2330517051",
   "distributions": {
@@ -112,11 +112,11 @@
     "tr5y": -4.37,
     "tr10y": 24.8,
     "siAnn": 2.61,
-    "dividendYield": 3.82,
-    "dividendYieldText": "3.82%",
+    "dividendYield": 3.83,
+    "dividendYieldText": "3.83%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 3.96,
-    "secYieldText": "3.96%",
+    "secYield": 3.97,
+    "secYieldText": "3.97%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -125,8 +125,8 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 200,
-    "asOfDate": "2026-12-08",
+    "totalRows": 198,
+    "asOfDate": "2026-12-09",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/RVNU/Securities"
   },
   "history": {
@@ -137,11 +137,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3402,
-    "asOfDate": "2026-12-09",
+    "totalRows": 3403,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/RVNU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/RVNU"
   },
-  "generatedAt": "2026-12-10T04:34:24.631Z",
+  "generatedAt": "2026-12-10T14:52:30.432Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -161,12 +161,12 @@
     "indexTicker": null
   },
   "yields": {
-    "dividendYield": 3.82,
-    "dividendYieldText": "3.82%",
+    "dividendYield": 3.83,
+    "dividendYieldText": "3.83%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 3.96,
-    "secYieldText": "3.96%",
+    "secYield": 3.97,
+    "secYieldText": "3.97%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

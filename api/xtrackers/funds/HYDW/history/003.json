@@ -2,7 +2,7 @@
   "ticker": "HYDW",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2241,
+  "totalRows": 2242,
   "headers": [
     "Date",
     "NAV",
@@ -1452,6 +1452,12 @@
     },
     {
       "Date": "2026-12-09",
+      "NAV": "45.75",
+      "Market Price": "45.779999",
+      "Premium/Discount": "0.0656"
+    },
+    {
+      "Date": "2026-12-10",
       "NAV": "",
       "Market Price": "45.779999",
       "Premium/Discount": ""

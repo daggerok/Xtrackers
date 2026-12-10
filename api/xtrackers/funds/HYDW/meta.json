@@ -8,18 +8,18 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$45.73",
-  "navValue": 45.73,
-  "aum": "$68,593,055",
-  "aumValue": 68593055,
-  "asOfDate": "2026-12-08",
+  "nav": "$45.75",
+  "navValue": 45.75,
+  "aum": "$68,630,368",
+  "aumValue": 68630368,
+  "asOfDate": "2026-12-09",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
   "closePrice": "$45.78",
-  "closePriceAsOfDate": "2026-12-09",
-  "premiumDiscount": "0.08%",
-  "premiumDiscountValue": 0.0809,
-  "premiumDiscountAsOfDate": "2026-12-08",
+  "closePriceAsOfDate": "2026-12-10",
+  "premiumDiscount": "0.07%",
+  "premiumDiscountValue": 0.0656,
+  "premiumDiscountAsOfDate": "2026-12-09",
   "cusip": "233051267",
   "isin": "US2330512672",
   "distributions": {
@@ -115,8 +115,8 @@
     "dividendYield": 5.61,
     "dividendYieldText": "5.61%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 6.16,
-    "secYieldText": "6.16%",
+    "secYield": 6.13,
+    "secYieldText": "6.13%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -128,7 +128,7 @@
     ],
     "pageSize": 250,
     "totalRows": 555,
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-09",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYDW/Securities"
   },
   "history": {
@@ -138,11 +138,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2241,
-    "asOfDate": "2026-12-09",
+    "totalRows": 2242,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYDW/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYDW"
   },
-  "generatedAt": "2026-12-10T04:33:54.522Z",
+  "generatedAt": "2026-12-10T14:51:56.591Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -166,8 +166,8 @@
     "dividendYieldText": "5.61%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 6.16,
-    "secYieldText": "6.16%",
+    "secYield": 6.13,
+    "secYieldText": "6.13%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

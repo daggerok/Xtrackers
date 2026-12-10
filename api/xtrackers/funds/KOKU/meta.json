@@ -8,18 +8,18 @@
   "terValue": 0.09,
   "terGross": "0.09%",
   "terGrossValue": 0.09,
-  "nav": "$126.84",
-  "navValue": 126.84,
-  "aum": "$761,035,991",
-  "aumValue": 761035991,
-  "asOfDate": "2026-12-08",
+  "nav": "$126.97",
+  "navValue": 126.97,
+  "aum": "$761,797,658",
+  "aumValue": 761797658,
+  "asOfDate": "2026-12-09",
   "inceptionDate": "2020-04-08",
   "exchange": "NYSE",
   "closePrice": "$126.57",
-  "closePriceAsOfDate": "2026-12-09",
-  "premiumDiscount": "-0.07%",
-  "premiumDiscountValue": -0.0717,
-  "premiumDiscountAsOfDate": "2026-12-08",
+  "closePriceAsOfDate": "2026-12-10",
+  "premiumDiscount": "-0.32%",
+  "premiumDiscountValue": -0.3158,
+  "premiumDiscountAsOfDate": "2026-12-09",
   "cusip": "233051135",
   "isin": "US2330511351",
   "distributions": {
@@ -129,8 +129,8 @@
       "holdings/005.json"
     ],
     "pageSize": 250,
-    "totalRows": 1059,
-    "asOfDate": "2026-12-08",
+    "totalRows": 1058,
+    "asOfDate": "2026-12-09",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/KOKU/Securities"
   },
   "history": {
@@ -139,11 +139,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1678,
-    "asOfDate": "2026-12-09",
+    "totalRows": 1679,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/KOKU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/KOKU"
   },
-  "generatedAt": "2026-12-10T04:34:08.862Z",
+  "generatedAt": "2026-12-10T14:52:11.719Z",
   "netTerValue": 0.09,
   "source": {
     "provider": "Xtrackers (DWS)",

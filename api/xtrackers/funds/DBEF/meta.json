@@ -10,16 +10,16 @@
   "terGrossValue": 0.35,
   "nav": "$55.25",
   "navValue": 55.25,
-  "aum": "$9,578,045,296",
-  "aumValue": 9578045296,
-  "asOfDate": "2026-12-08",
+  "aum": "$9,577,021,234",
+  "aumValue": 9577021234,
+  "asOfDate": "2026-12-09",
   "inceptionDate": "2011-06-09",
   "exchange": "NYSE",
-  "closePrice": "$55.51",
-  "closePriceAsOfDate": "2026-12-09",
-  "premiumDiscount": "0.36%",
-  "premiumDiscountValue": 0.362,
-  "premiumDiscountAsOfDate": "2026-12-08",
+  "closePrice": "$55.19",
+  "closePriceAsOfDate": "2026-12-10",
+  "premiumDiscount": "0.47%",
+  "premiumDiscountValue": 0.4706,
+  "premiumDiscountAsOfDate": "2026-12-09",
   "cusip": "233051200",
   "isin": "US2330512003",
   "distributions": {
@@ -128,7 +128,7 @@
     ],
     "pageSize": 250,
     "totalRows": 655,
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-09",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/DBEF/Securities"
   },
   "history": {
@@ -139,11 +139,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3900,
-    "asOfDate": "2026-12-09",
+    "totalRows": 3901,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DBEF/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DBEF"
   },
-  "generatedAt": "2026-12-10T04:33:02.335Z",
+  "generatedAt": "2026-12-10T14:51:09.429Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
