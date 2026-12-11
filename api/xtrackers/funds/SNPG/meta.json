@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2022-11-09",
   "exchange": "Cboe",
-  "closePrice": "$51.45",
-  "closePriceAsOfDate": "2026-12-10",
+  "closePrice": "$51.81",
+  "closePriceAsOfDate": "2026-12-11",
   "premiumDiscount": "0.03%",
   "premiumDiscountValue": 0.0272,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -135,11 +135,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1026,
-    "asOfDate": "2026-12-10",
+    "totalRows": 1027,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SNPG/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SNPG"
   },
-  "generatedAt": "2026-12-11T07:18:38.903Z",
+  "generatedAt": "2026-12-11T15:46:43.237Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

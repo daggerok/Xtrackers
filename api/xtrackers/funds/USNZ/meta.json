@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2022-06-28",
   "exchange": "NYSE",
-  "closePrice": "$44.05",
-  "closePriceAsOfDate": "2026-12-10",
+  "closePrice": "$44.11",
+  "closePriceAsOfDate": "2026-12-11",
   "premiumDiscount": "-0.11%",
   "premiumDiscountValue": -0.1134,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -136,11 +136,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1120,
-    "asOfDate": "2026-12-10",
+    "totalRows": 1121,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USNZ/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USNZ"
   },
-  "generatedAt": "2026-12-11T07:18:59.312Z",
+  "generatedAt": "2026-12-11T15:46:59.769Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",

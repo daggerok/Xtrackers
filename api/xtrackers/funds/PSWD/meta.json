@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2023-07-13",
   "exchange": "NASDAQ",
-  "closePrice": "$51.80",
-  "closePriceAsOfDate": "2026-12-10",
+  "closePrice": "$51.16",
+  "closePriceAsOfDate": "2026-12-11",
   "premiumDiscount": "0.36%",
   "premiumDiscountValue": 0.3584,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -134,11 +134,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 859,
-    "asOfDate": "2026-12-10",
+    "totalRows": 860,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/PSWD/Performance + https://query1.finance.yahoo.com/v8/finance/chart/PSWD"
   },
-  "generatedAt": "2026-12-11T07:18:16.381Z",
+  "generatedAt": "2026-12-11T15:46:20.756Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

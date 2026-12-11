@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2023-11-16",
   "exchange": "NYSE",
-  "closePrice": "$38.04",
-  "closePriceAsOfDate": "2026-12-10",
+  "closePrice": "$37.99",
+  "closePriceAsOfDate": "2026-12-11",
   "premiumDiscount": "0.26%",
   "premiumDiscountValue": 0.2636,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -134,11 +134,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 770,
-    "asOfDate": "2026-12-10",
+    "totalRows": 771,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/CRTC/Performance + https://query1.finance.yahoo.com/v8/finance/chart/CRTC"
   },
-  "generatedAt": "2026-12-11T07:16:56.248Z",
+  "generatedAt": "2026-12-11T15:44:55.773Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",

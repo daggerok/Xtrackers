@@ -2,7 +2,7 @@
   "ticker": "PSWD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 859,
+  "totalRows": 860,
   "headers": [
     "Date",
     "NAV",
@@ -5163,6 +5163,12 @@
       "NAV": "51.62",
       "Market Price": "51.805",
       "Premium/Discount": "0.3584"
+    },
+    {
+      "Date": "2026-12-11",
+      "NAV": "",
+      "Market Price": "51.16",
+      "Premium/Discount": ""
     }
   ]
 }

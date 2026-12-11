@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2013-10-01",
   "exchange": "NYSE",
-  "closePrice": "$21.01",
-  "closePriceAsOfDate": "2026-12-10",
+  "closePrice": "$21.27",
+  "closePriceAsOfDate": "2026-12-11",
   "premiumDiscount": "-1.04%",
   "premiumDiscountValue": -1.0363,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -138,11 +138,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3320,
-    "asOfDate": "2026-12-10",
+    "totalRows": 3321,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HAUZ/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HAUZ"
   },
-  "generatedAt": "2026-12-11T07:17:46.446Z",
+  "generatedAt": "2026-12-11T15:45:45.584Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",

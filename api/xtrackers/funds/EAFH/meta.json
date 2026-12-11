@@ -16,7 +16,7 @@
   "inceptionDate": "2026-10-01",
   "exchange": "Cboe",
   "closePrice": "$24.07",
-  "closePriceAsOfDate": "2026-12-10",
+  "closePriceAsOfDate": "2026-12-11",
   "premiumDiscount": "-1.31%",
   "premiumDiscountValue": -1.312,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -92,11 +92,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 51,
-    "asOfDate": "2026-12-10",
+    "totalRows": 52,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EAFH/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EAFH"
   },
-  "generatedAt": "2026-12-11T07:17:32.184Z",
+  "generatedAt": "2026-12-11T15:45:32.899Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

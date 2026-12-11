@@ -16,7 +16,7 @@
   "inceptionDate": "2015-11-24",
   "exchange": "NYSE",
   "closePrice": "$38.37",
-  "closePriceAsOfDate": "2026-12-10",
+  "closePriceAsOfDate": "2026-12-11",
   "premiumDiscount": "-1.30%",
   "premiumDiscountValue": -1.2992,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -140,11 +140,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2778,
-    "asOfDate": "2026-12-10",
+    "totalRows": 2779,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DEEF/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DEEF"
   },
-  "generatedAt": "2026-12-11T07:17:20.880Z",
+  "generatedAt": "2026-12-11T15:45:23.553Z",
   "netTerValue": 0.24,
   "source": {
     "provider": "Xtrackers (DWS)",

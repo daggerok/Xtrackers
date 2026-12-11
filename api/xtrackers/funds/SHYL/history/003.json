@@ -2,7 +2,7 @@
   "ticker": "SHYL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2243,
+  "totalRows": 2244,
   "headers": [
     "Date",
     "NAV",
@@ -1467,6 +1467,12 @@
       "NAV": "42.21",
       "Market Price": "42.09",
       "Premium/Discount": "-0.2843"
+    },
+    {
+      "Date": "2026-12-11",
+      "NAV": "",
+      "Market Price": "42.16",
+      "Premium/Discount": ""
     }
   ]
 }
