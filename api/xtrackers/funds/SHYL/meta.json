@@ -8,11 +8,11 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$42.28",
-  "navValue": 42.28,
-  "aum": "$249,448,211",
-  "aumValue": 249448211,
-  "asOfDate": "2026-12-09",
+  "nav": "$42.21",
+  "navValue": 42.21,
+  "aum": "$249,056,157",
+  "aumValue": 249056157,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2018-01-10",
   "exchange": "NYSE",
   "closePrice": "$42.09",
@@ -112,8 +112,8 @@
     "tr5y": 25.58,
     "tr10y": null,
     "siAnn": 4.39,
-    "dividendYield": 7.15,
-    "dividendYieldText": "7.15%",
+    "dividendYield": 7.16,
+    "dividendYieldText": "7.16%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 8.81,
     "secYieldText": "8.81%",
@@ -129,7 +129,7 @@
     ],
     "pageSize": 250,
     "totalRows": 836,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/SHYL/Securities"
   },
   "history": {
@@ -143,7 +143,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SHYL/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SHYL"
   },
-  "generatedAt": "2026-12-11T06:49:56.827Z",
+  "generatedAt": "2026-12-11T07:18:29.300Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -163,8 +163,8 @@
     "indexTicker": "SOLHYCST"
   },
   "yields": {
-    "dividendYield": 7.15,
-    "dividendYieldText": "7.15%",
+    "dividendYield": 7.16,
+    "dividendYieldText": "7.16%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 8.81,

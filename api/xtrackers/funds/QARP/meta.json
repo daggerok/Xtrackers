@@ -8,11 +8,11 @@
   "terValue": 0.19,
   "terGross": "0.19%",
   "terGrossValue": 0.19,
-  "nav": "$67.91",
-  "navValue": 67.91,
-  "aum": "$79,796,745",
-  "aumValue": 79796745,
-  "asOfDate": "2026-12-09",
+  "nav": "$66.23",
+  "navValue": 66.23,
+  "aum": "$77,824,862",
+  "aumValue": 77824862,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2018-04-05",
   "exchange": "NYSE",
   "closePrice": "$66.33",
@@ -112,8 +112,8 @@
     "tr5y": 74.51,
     "tr10y": null,
     "siAnn": 14,
-    "dividendYield": 1.01,
-    "dividendYieldText": "1.01%",
+    "dividendYield": 1.03,
+    "dividendYieldText": "1.03%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 1.17,
     "secYieldText": "1.17%",
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 416,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/QARP/Securities"
   },
   "history": {
@@ -141,7 +141,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/QARP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/QARP"
   },
-  "generatedAt": "2026-12-11T06:49:49.328Z",
+  "generatedAt": "2026-12-11T07:18:21.869Z",
   "netTerValue": 0.19,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -161,8 +161,8 @@
     "indexTicker": "R1VQQFTR"
   },
   "yields": {
-    "dividendYield": 1.01,
-    "dividendYieldText": "1.01%",
+    "dividendYield": 1.03,
+    "dividendYieldText": "1.03%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 1.17,

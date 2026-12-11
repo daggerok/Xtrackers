@@ -8,11 +8,11 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$53.07",
-  "navValue": 53.07,
-  "aum": "$7,164,229",
-  "aumValue": 7164229,
-  "asOfDate": "2026-12-09",
+  "nav": "$51.62",
+  "navValue": 51.62,
+  "aum": "$6,969,154",
+  "aumValue": 6969154,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2023-07-13",
   "exchange": "NASDAQ",
   "closePrice": "$51.80",
@@ -112,8 +112,8 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 22.36,
-    "dividendYield": 0.21,
-    "dividendYieldText": "0.21%",
+    "dividendYield": 0.22,
+    "dividendYieldText": "0.22%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": -0.03,
     "secYieldText": "-0.03%",
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 52,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/PSWD/Securities"
   },
   "history": {
@@ -138,7 +138,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/PSWD/Performance + https://query1.finance.yahoo.com/v8/finance/chart/PSWD"
   },
-  "generatedAt": "2026-12-11T06:49:46.727Z",
+  "generatedAt": "2026-12-11T07:18:16.381Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -158,8 +158,8 @@
     "indexTicker": "SOCYBSSN"
   },
   "yields": {
-    "dividendYield": 0.21,
-    "dividendYieldText": "0.21%",
+    "dividendYield": 0.22,
+    "dividendYieldText": "0.22%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": -0.03,

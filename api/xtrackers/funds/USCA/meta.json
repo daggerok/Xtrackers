@@ -8,11 +8,11 @@
   "terValue": 0.07,
   "terGross": "0.07%",
   "terGrossValue": 0.07,
-  "nav": "$42.97",
-  "navValue": 42.97,
-  "aum": "$3,082,109,101",
-  "aumValue": 3082109101,
-  "asOfDate": "2026-12-09",
+  "nav": "$41.68",
+  "navValue": 41.68,
+  "aum": "$2,989,498,969",
+  "aumValue": 2989498969,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2023-04-04",
   "exchange": "NYSE",
   "closePrice": "$41.70",
@@ -112,11 +112,11 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 17.81,
-    "dividendYield": 1.1,
-    "dividendYieldText": "1.10%",
+    "dividendYield": 1.14,
+    "dividendYieldText": "1.14%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 1.03,
-    "secYieldText": "1.03%",
+    "secYield": 1.06,
+    "secYieldText": "1.06%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 393,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/USCA/Securities"
   },
   "history": {
@@ -139,7 +139,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USCA/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USCA"
   },
-  "generatedAt": "2026-12-11T06:50:24.240Z",
+  "generatedAt": "2026-12-11T07:18:53.939Z",
   "netTerValue": 0.07,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -159,12 +159,12 @@
     "indexTicker": "MXUSCAGU"
   },
   "yields": {
-    "dividendYield": 1.1,
-    "dividendYieldText": "1.10%",
+    "dividendYield": 1.14,
+    "dividendYieldText": "1.14%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 1.03,
-    "secYieldText": "1.03%",
+    "secYield": 1.06,
+    "secYieldText": "1.06%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

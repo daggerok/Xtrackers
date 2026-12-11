@@ -8,11 +8,11 @@
   "terValue": 0.1,
   "terGross": "0.10%",
   "terGrossValue": 0.1,
-  "nav": "$64.24",
-  "navValue": 64.24,
-  "aum": "$2,524,770,643",
-  "aumValue": 2524770643,
-  "asOfDate": "2026-12-09",
+  "nav": "$62.15",
+  "navValue": 62.15,
+  "aum": "$2,445,499,334",
+  "aumValue": 2445499334,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2019-06-26",
   "exchange": "NYSE",
   "closePrice": "$62.11",
@@ -112,8 +112,8 @@
     "tr5y": 69.49,
     "tr10y": null,
     "siAnn": 15.41,
-    "dividendYield": 1.05,
-    "dividendYieldText": "1.05%",
+    "dividendYield": 1.09,
+    "dividendYieldText": "1.09%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 1.27,
     "secYieldText": "1.27%",
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 326,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/SNPE/Securities"
   },
   "history": {
@@ -140,7 +140,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SNPE/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SNPE"
   },
-  "generatedAt": "2026-12-11T06:50:04.784Z",
+  "generatedAt": "2026-12-11T07:18:36.816Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -160,8 +160,8 @@
     "indexTicker": "SPXESUT"
   },
   "yields": {
-    "dividendYield": 1.05,
-    "dividendYieldText": "1.05%",
+    "dividendYield": 1.09,
+    "dividendYieldText": "1.09%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 1.27,

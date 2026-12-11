@@ -8,11 +8,11 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$31.22",
-  "navValue": 31.22,
-  "aum": "$3,746,017",
-  "aumValue": 3746017,
-  "asOfDate": "2026-12-09",
+  "nav": "$30.46",
+  "navValue": 30.46,
+  "aum": "$3,654,921",
+  "aumValue": 3654921,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2022-11-09",
   "exchange": "Cboe",
   "closePrice": "$30.47",
@@ -112,8 +112,8 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 8.85,
-    "dividendYield": 3.09,
-    "dividendYieldText": "3.09%",
+    "dividendYield": 3.17,
+    "dividendYieldText": "3.17%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 3.15,
     "secYieldText": "3.15%",
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 107,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/SNPD/Securities"
   },
   "history": {
@@ -139,7 +139,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SNPD/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SNPD"
   },
-  "generatedAt": "2026-12-11T06:50:01.275Z",
+  "generatedAt": "2026-12-11T07:18:31.401Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -159,8 +159,8 @@
     "indexTicker": "SPEHYDUT"
   },
   "yields": {
-    "dividendYield": 3.09,
-    "dividendYieldText": "3.09%",
+    "dividendYield": 3.17,
+    "dividendYieldText": "3.17%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 3.15,

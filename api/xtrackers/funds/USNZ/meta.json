@@ -8,11 +8,11 @@
   "terValue": 0.1,
   "terGross": "0.10%",
   "terGrossValue": 0.1,
-  "nav": "$45.44",
-  "navValue": 45.44,
-  "aum": "$279,468,463",
-  "aumValue": 279468463,
-  "asOfDate": "2026-12-09",
+  "nav": "$44.10",
+  "navValue": 44.1,
+  "aum": "$271,184,839",
+  "aumValue": 271184839,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2022-06-28",
   "exchange": "NYSE",
   "closePrice": "$44.05",
@@ -112,8 +112,8 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 16.2,
-    "dividendYield": 0.97,
-    "dividendYieldText": "0.97%",
+    "dividendYield": 1,
+    "dividendYieldText": "1.00%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 1.04,
     "secYieldText": "1.04%",
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 299,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/USNZ/Securities"
   },
   "history": {
@@ -140,7 +140,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USNZ/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USNZ"
   },
-  "generatedAt": "2026-12-11T06:50:26.792Z",
+  "generatedAt": "2026-12-11T07:18:59.312Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -160,8 +160,8 @@
     "indexTicker": "SOUNTZET"
   },
   "yields": {
-    "dividendYield": 0.97,
-    "dividendYieldText": "0.97%",
+    "dividendYield": 1,
+    "dividendYieldText": "1.00%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 1.04,

@@ -8,11 +8,11 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$39.90",
-  "navValue": 39.9,
-  "aum": "$275,741,830",
-  "aumValue": 275741830,
-  "asOfDate": "2026-12-09",
+  "nav": "$38.89",
+  "navValue": 38.89,
+  "aum": "$268,732,516",
+  "aumValue": 268732516,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2022-11-09",
   "exchange": "Cboe",
   "closePrice": "$38.90",
@@ -112,8 +112,8 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 14.29,
-    "dividendYield": 1.49,
-    "dividendYieldText": "1.49%",
+    "dividendYield": 1.53,
+    "dividendYieldText": "1.53%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 1.99,
     "secYieldText": "1.99%",
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 79,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/XOEX/Securities"
   },
   "history": {
@@ -139,7 +139,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XOEX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XOEX"
   },
-  "generatedAt": "2026-12-11T06:50:44.792Z",
+  "generatedAt": "2026-12-11T07:19:15.906Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -159,8 +159,8 @@
     "indexTicker": "SP1XT2UT"
   },
   "yields": {
-    "dividendYield": 1.49,
-    "dividendYieldText": "1.49%",
+    "dividendYield": 1.53,
+    "dividendYieldText": "1.53%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 1.99,

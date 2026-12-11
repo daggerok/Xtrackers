@@ -8,11 +8,11 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$36.80",
-  "navValue": 36.8,
-  "aum": "$3,680,293",
-  "aumValue": 3680293,
-  "asOfDate": "2026-12-09",
+  "nav": "$35.68",
+  "navValue": 35.68,
+  "aum": "$3,567,617",
+  "aumValue": 3567617,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2021-02-24",
   "exchange": "NYSE",
   "closePrice": "$35.71",
@@ -112,11 +112,11 @@
     "tr5y": 46.8,
     "tr10y": null,
     "siAnn": 8.35,
-    "dividendYield": 1.3,
-    "dividendYieldText": "1.30%",
+    "dividendYield": 1.34,
+    "dividendYieldText": "1.34%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 1.48,
-    "secYieldText": "1.48%",
+    "secYield": 1.52,
+    "secYieldText": "1.52%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 264,
-    "asOfDate": "2026-12-09",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/MIDE/Securities"
   },
   "history": {
@@ -140,7 +140,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/MIDE/Performance + https://query1.finance.yahoo.com/v8/finance/chart/MIDE"
   },
-  "generatedAt": "2026-12-11T06:49:39.239Z",
+  "generatedAt": "2026-12-11T07:18:08.900Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -160,12 +160,12 @@
     "indexTicker": "SPMESUT"
   },
   "yields": {
-    "dividendYield": 1.3,
-    "dividendYieldText": "1.30%",
+    "dividendYield": 1.34,
+    "dividendYieldText": "1.34%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 1.48,
-    "secYieldText": "1.48%",
+    "secYield": 1.52,
+    "secYieldText": "1.52%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
