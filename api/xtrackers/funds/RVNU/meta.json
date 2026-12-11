@@ -15,11 +15,11 @@
   "asOfDate": "2026-12-09",
   "inceptionDate": "2013-06-04",
   "exchange": "NYSE",
-  "closePrice": "$23.65",
+  "closePrice": "$23.68",
   "closePriceAsOfDate": "2026-12-10",
-  "premiumDiscount": "-0.46%",
-  "premiumDiscountValue": -0.4622,
-  "premiumDiscountAsOfDate": "2026-12-09",
+  "premiumDiscount": "-0.17%",
+  "premiumDiscountValue": -0.1686,
+  "premiumDiscountAsOfDate": "2026-12-10",
   "cusip": "233051705",
   "isin": "US2330517051",
   "distributions": {
@@ -125,7 +125,7 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 198,
+    "totalRows": 192,
     "asOfDate": "2026-12-09",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/RVNU/Securities"
   },
@@ -141,7 +141,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/RVNU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/RVNU"
   },
-  "generatedAt": "2026-12-10T18:57:37.275Z",
+  "generatedAt": "2026-12-11T06:49:54.308Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

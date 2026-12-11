@@ -15,11 +15,11 @@
   "asOfDate": "2026-12-09",
   "inceptionDate": "2023-04-04",
   "exchange": "NYSE",
-  "closePrice": "$42.93",
+  "closePrice": "$41.70",
   "closePriceAsOfDate": "2026-12-10",
-  "premiumDiscount": "-0.10%",
-  "premiumDiscountValue": -0.1024,
-  "premiumDiscountAsOfDate": "2026-12-09",
+  "premiumDiscount": "0.06%",
+  "premiumDiscountValue": 0.0576,
+  "premiumDiscountAsOfDate": "2026-12-10",
   "cusip": "23306X605",
   "isin": "US23306X6058",
   "distributions": {
@@ -126,7 +126,7 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 394,
+    "totalRows": 393,
     "asOfDate": "2026-12-09",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/USCA/Securities"
   },
@@ -139,7 +139,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USCA/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USCA"
   },
-  "generatedAt": "2026-12-10T14:53:00.394Z",
+  "generatedAt": "2026-12-11T06:50:24.240Z",
   "netTerValue": 0.07,
   "source": {
     "provider": "Xtrackers (DWS)",

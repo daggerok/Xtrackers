@@ -15,11 +15,11 @@
   "asOfDate": "2026-12-09",
   "inceptionDate": "2021-02-24",
   "exchange": "NYSE",
-  "closePrice": "$36.82",
+  "closePrice": "$35.71",
   "closePriceAsOfDate": "2026-12-10",
-  "premiumDiscount": "0.06%",
-  "premiumDiscountValue": 0.0598,
-  "premiumDiscountAsOfDate": "2026-12-09",
+  "premiumDiscount": "0.07%",
+  "premiumDiscountValue": 0.0729,
+  "premiumDiscountAsOfDate": "2026-12-10",
   "cusip": "233051127",
   "isin": "US2330511278",
   "distributions": {
@@ -140,7 +140,7 @@
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/MIDE/Performance + https://query1.finance.yahoo.com/v8/finance/chart/MIDE"
   },
-  "generatedAt": "2026-12-10T14:52:15.368Z",
+  "generatedAt": "2026-12-11T06:49:39.239Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
