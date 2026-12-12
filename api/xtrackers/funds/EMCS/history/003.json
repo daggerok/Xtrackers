@@ -2,7 +2,7 @@
   "ticker": "EMCS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2013,
+  "totalRows": 2016,
   "headers": [
     "Date",
     "NAV",
@@ -87,6 +87,24 @@
       "NAV": "39.73",
       "Market Price": "39.661999",
       "Premium/Discount": "-0.1712"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "39.45",
+      "Market Price": "40.044998",
+      "Premium/Discount": "1.5082"
+    },
+    {
+      "Date": "2026-12-10",
+      "NAV": "39.51",
+      "Market Price": "38.598999",
+      "Premium/Discount": "-2.3057"
+    },
+    {
+      "Date": "2026-12-11",
+      "NAV": "",
+      "Market Price": "38.889999",
+      "Premium/Discount": ""
     }
   ]
 }

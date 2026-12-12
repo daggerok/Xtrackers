@@ -2,7 +2,7 @@
   "ticker": "CRTC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 768,
+  "totalRows": 771,
   "headers": [
     "Date",
     "NAV",
@@ -4614,8 +4614,26 @@
     },
     {
       "Date": "2026-12-08",
-      "NAV": "",
+      "NAV": "39.04",
       "Market Price": "39.130001",
+      "Premium/Discount": "0.2305"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "39.04",
+      "Market Price": "39.080002",
+      "Premium/Discount": "0.1025"
+    },
+    {
+      "Date": "2026-12-10",
+      "NAV": "37.94",
+      "Market Price": "38.040001",
+      "Premium/Discount": "0.2636"
+    },
+    {
+      "Date": "2026-12-11",
+      "NAV": "",
+      "Market Price": "38.035999",
       "Premium/Discount": ""
     }
   ]

@@ -2,7 +2,7 @@
   "ticker": "IND",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 261,
+  "totalRows": 264,
   "headers": [
     "Date",
     "NAV",
@@ -1572,8 +1572,26 @@
     },
     {
       "Date": "2026-12-08",
-      "NAV": "",
+      "NAV": "24.52",
       "Market Price": "24.610001",
+      "Premium/Discount": "0.3671"
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": "24.53",
+      "Market Price": "24.52",
+      "Premium/Discount": "-0.0408"
+    },
+    {
+      "Date": "2026-12-10",
+      "NAV": "24.27",
+      "Market Price": "24.288",
+      "Premium/Discount": "0.0742"
+    },
+    {
+      "Date": "2026-12-11",
+      "NAV": "",
+      "Market Price": "24.662001",
       "Premium/Discount": ""
     }
   ]
