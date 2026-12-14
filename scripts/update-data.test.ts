@@ -1076,7 +1076,7 @@ describe('pipeline 6', () => {
     expect(await Bun.file(join(root, 'funds', 'HYLB', 'meta.json')).text()).not.toBe(meta);
     const from = day(20) - 48_600 - 10 * 86_400; // last published day minus 10 days
     expect(calls.some(url => url.includes('finance.yahoo.com') && url.includes(`period1=${from}&`))).toBe(true);
-    const lines = warned.filter(line => line.startsWith('[ chart    ] HYLB:'));
+    const lines = warned.filter(line => line.startsWith('[ chart     ] HYLB:'));
     expect(lines).toHaveLength(1);
     expect(lines[0]).toContain('kept the published history');
   });
