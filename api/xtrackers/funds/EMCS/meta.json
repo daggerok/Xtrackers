@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2018-12-06",
   "exchange": "NYSE",
-  "closePrice": "$38.89",
-  "closePriceAsOfDate": "2026-12-11",
+  "closePrice": "$38.19",
+  "closePriceAsOfDate": "2026-12-14",
   "premiumDiscount": "-2.31%",
   "premiumDiscountValue": -2.3057,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -112,11 +112,11 @@
     "tr5y": 45.85,
     "tr10y": null,
     "siAnn": 8.49,
-    "dividendYield": 0.31,
-    "dividendYieldText": "0.31%",
+    "dividendYield": 0.32,
+    "dividendYieldText": "0.32%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 3.03,
-    "secYieldText": "3.03%",
+    "secYield": 3.18,
+    "secYieldText": "3.18%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -136,11 +136,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2016,
-    "asOfDate": "2026-12-11",
+    "totalRows": 2017,
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EMCS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EMCS"
   },
-  "generatedAt": "2026-12-12T06:45:50.676Z",
+  "generatedAt": "2026-12-14T23:08:26.009Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -160,12 +160,12 @@
     "indexTicker": "NU758215"
   },
   "yields": {
-    "dividendYield": 0.31,
-    "dividendYieldText": "0.31%",
+    "dividendYield": 0.32,
+    "dividendYieldText": "0.32%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 0.31,
-    "secYield": 3.03,
-    "secYieldText": "3.03%",
+    "distributionRate": 0.32,
+    "secYield": 3.18,
+    "secYieldText": "3.18%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

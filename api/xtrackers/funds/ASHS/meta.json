@@ -8,15 +8,15 @@
   "terValue": 0.65,
   "terGross": "0.65%",
   "terGrossValue": 0.65,
-  "nav": "$36.08",
-  "navValue": 36.08,
-  "aum": "$21,647,162",
-  "aumValue": 21647162,
-  "asOfDate": "2026-12-10",
+  "nav": "$35.67",
+  "navValue": 35.67,
+  "aum": "$21,404,705",
+  "aumValue": 21404705,
+  "asOfDate": "2026-12-11",
   "inceptionDate": "2014-05-21",
   "exchange": "NYSE",
-  "closePrice": "$35.74",
-  "closePriceAsOfDate": "2026-12-11",
+  "closePrice": "$35.31",
+  "closePriceAsOfDate": "2026-12-14",
   "premiumDiscount": "-1.27%",
   "premiumDiscountValue": -1.2749,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -123,10 +123,11 @@
   "holdings": {
     "pages": [
       "holdings/001.json",
-      "holdings/002.json"
+      "holdings/002.json",
+      "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 495,
+    "totalRows": 545,
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/ASHS/Securities"
   },
@@ -138,11 +139,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3161,
-    "asOfDate": "2026-12-11",
+    "totalRows": 3162,
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/ASHS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/ASHS"
   },
-  "generatedAt": "2026-12-12T06:44:51.275Z",
+  "generatedAt": "2026-12-14T23:07:27.544Z",
   "netTerValue": 0.65,
   "source": {
     "provider": "Xtrackers (DWS)",

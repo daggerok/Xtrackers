@@ -2,7 +2,7 @@
   "ticker": "QARP",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2186,
+  "totalRows": 2187,
   "headers": [
     "Date",
     "NAV",
@@ -1124,6 +1124,12 @@
       "Date": "2026-12-11",
       "NAV": "",
       "Market Price": "66.158997",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "2026-12-14",
+      "NAV": "",
+      "Market Price": "65.379997",
       "Premium/Discount": ""
     }
   ]

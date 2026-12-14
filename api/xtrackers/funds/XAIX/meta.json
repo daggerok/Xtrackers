@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2024-08-02",
   "exchange": "NASDAQ",
-  "closePrice": "$47.13",
-  "closePriceAsOfDate": "2026-12-11",
+  "closePrice": "$46.45",
+  "closePriceAsOfDate": "2026-12-14",
   "premiumDiscount": "-0.48%",
   "premiumDiscountValue": -0.4812,
   "premiumDiscountAsOfDate": "2026-12-10",
@@ -92,8 +92,8 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 26.05,
-    "dividendYield": 12.78,
-    "dividendYieldText": "12.78%",
+    "dividendYield": 12.81,
+    "dividendYieldText": "12.81%",
     "dividendYieldBasis": "official-distribution-rate",
     "secYield": 0.59,
     "secYieldText": "0.59%",
@@ -114,11 +114,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 594,
-    "asOfDate": "2026-12-11",
+    "totalRows": 595,
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XAIX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XAIX"
   },
-  "generatedAt": "2026-12-12T06:47:15.776Z",
+  "generatedAt": "2026-12-14T23:09:50.966Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -138,10 +138,10 @@
     "indexTicker": "NYGBIGN"
   },
   "yields": {
-    "dividendYield": 12.78,
-    "dividendYieldText": "12.78%",
+    "dividendYield": 12.81,
+    "dividendYieldText": "12.81%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 12.78,
+    "distributionRate": 12.81,
     "secYield": 0.59,
     "secYieldText": "0.59%",
     "secYieldKind": "official DWS 30-day SEC yield"
