@@ -8,18 +8,18 @@
   "terValue": 0.35,
   "terGross": "0.35%",
   "terGrossValue": 0.35,
-  "nav": "$54.16",
-  "navValue": 54.16,
-  "aum": "$9,421,389,903",
-  "aumValue": 9421389903,
-  "asOfDate": "2026-12-14",
+  "nav": "$54.86",
+  "navValue": 54.86,
+  "aum": "$9,510,005,562",
+  "aumValue": 9510005562,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2011-06-09",
   "exchange": "NYSE",
   "closePrice": "$53.87",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "-1.04%",
-  "premiumDiscountValue": -1.039,
-  "premiumDiscountAsOfDate": "2026-12-10",
+  "premiumDiscount": "-0.54%",
+  "premiumDiscountValue": -0.5355,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "233051200",
   "isin": "US2330512003",
   "distributions": {
@@ -112,8 +112,8 @@
     "tr5y": 88.44,
     "tr10y": 202.91,
     "siAnn": 10.13,
-    "dividendYield": 2.31,
-    "dividendYieldText": "2.31%",
+    "dividendYield": 2.28,
+    "dividendYieldText": "2.28%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 2.18,
     "secYieldText": "2.18%",
@@ -127,8 +127,8 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 654,
-    "asOfDate": "2026-12-11",
+    "totalRows": 658,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/DBEF/Securities"
   },
   "history": {
@@ -143,7 +143,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DBEF/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DBEF"
   },
-  "generatedAt": "2026-12-15T07:14:08.023Z",
+  "generatedAt": "2026-12-15T10:59:11.465Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -163,8 +163,8 @@
     "indexTicker": "M0EFHUSD"
   },
   "yields": {
-    "dividendYield": 2.31,
-    "dividendYieldText": "2.31%",
+    "dividendYield": 2.28,
+    "dividendYieldText": "2.28%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 2.18,

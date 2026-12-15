@@ -17,9 +17,9 @@
   "exchange": "NYSE",
   "closePrice": "$42.17",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "-0.28%",
-  "premiumDiscountValue": -0.2843,
-  "premiumDiscountAsOfDate": "2026-12-10",
+  "premiumDiscount": "-0.17%",
+  "premiumDiscountValue": -0.1657,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "233051283",
   "isin": "US2330512839",
   "distributions": {
@@ -128,8 +128,8 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 836,
-    "asOfDate": "2026-12-11",
+    "totalRows": 834,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/SHYL/Securities"
   },
   "history": {
@@ -143,7 +143,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SHYL/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SHYL"
   },
-  "generatedAt": "2026-12-15T07:15:31.382Z",
+  "generatedAt": "2026-12-15T11:00:37.728Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

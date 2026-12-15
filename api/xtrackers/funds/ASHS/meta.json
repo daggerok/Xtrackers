@@ -17,9 +17,9 @@
   "exchange": "NYSE",
   "closePrice": "$35.31",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "-1.27%",
-  "premiumDiscountValue": -1.2749,
-  "premiumDiscountAsOfDate": "2026-12-10",
+  "premiumDiscount": "-1.45%",
+  "premiumDiscountValue": -1.4513,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "233051754",
   "isin": "US2330517549",
   "distributions": {
@@ -115,20 +115,19 @@
     "dividendYield": 0,
     "dividendYieldText": "0.00%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 0.61,
-    "secYieldText": "0.61%",
+    "secYield": 0.63,
+    "secYieldText": "0.63%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
   "holdings": {
     "pages": [
       "holdings/001.json",
-      "holdings/002.json",
-      "holdings/003.json"
+      "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 545,
-    "asOfDate": "2026-12-11",
+    "totalRows": 496,
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/ASHS/Securities"
   },
   "history": {
@@ -143,7 +142,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/ASHS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/ASHS"
   },
-  "generatedAt": "2026-12-15T07:13:46.091Z",
+  "generatedAt": "2026-12-15T10:58:52.471Z",
   "netTerValue": 0.65,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -167,8 +166,8 @@
     "dividendYieldText": "0.00%",
     "dividendYieldKind": "official distribution rate 0.00% (no distributions in the last 12 months)",
     "distributionRate": 0,
-    "secYield": 0.61,
-    "secYieldText": "0.61%",
+    "secYield": 0.63,
+    "secYieldText": "0.63%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

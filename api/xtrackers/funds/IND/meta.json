@@ -17,9 +17,9 @@
   "exchange": "NASDAQ",
   "closePrice": "$24.71",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "0.62%",
-  "premiumDiscountValue": 0.6202,
-  "premiumDiscountAsOfDate": "2026-12-11",
+  "premiumDiscount": "0.63%",
+  "premiumDiscountValue": 0.6311,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "23306X787",
   "isin": "US23306X7874",
   "distributions": {
@@ -91,12 +91,11 @@
   "holdings": {
     "pages": [
       "holdings/001.json",
-      "holdings/002.json",
-      "holdings/003.json"
+      "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 501,
-    "asOfDate": "2026-12-11",
+    "totalRows": 500,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/IND/Securities"
   },
   "history": {
@@ -108,7 +107,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/IND/Performance + https://query1.finance.yahoo.com/v8/finance/chart/IND"
   },
-  "generatedAt": "2026-12-15T07:15:07.876Z",
+  "generatedAt": "2026-12-15T11:00:13.650Z",
   "netTerValue": 0.19,
   "source": {
     "provider": "Xtrackers (DWS)",

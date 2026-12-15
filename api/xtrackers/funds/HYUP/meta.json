@@ -17,9 +17,9 @@
   "exchange": "NYSE",
   "closePrice": "$38.42",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "-0.35%",
-  "premiumDiscountValue": -0.3534,
-  "premiumDiscountAsOfDate": "2026-12-10",
+  "premiumDiscount": "-0.18%",
+  "premiumDiscountValue": -0.1819,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "233051259",
   "isin": "US2330512599",
   "distributions": {
@@ -127,8 +127,8 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 723,
-    "asOfDate": "2026-12-11",
+    "totalRows": 720,
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYUP/Securities"
   },
   "history": {
@@ -142,7 +142,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYUP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYUP"
   },
-  "generatedAt": "2026-12-15T07:15:01.164Z",
+  "generatedAt": "2026-12-15T11:00:07.018Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

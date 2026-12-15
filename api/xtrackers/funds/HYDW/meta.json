@@ -8,18 +8,18 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$45.73",
-  "navValue": 45.73,
-  "aum": "$68,600,021",
-  "aumValue": 68600021,
-  "asOfDate": "2026-12-14",
+  "nav": "$45.70",
+  "navValue": 45.7,
+  "aum": "$68,552,761",
+  "aumValue": 68552761,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
   "closePrice": "$45.73",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "-0.08%",
-  "premiumDiscountValue": -0.0832,
-  "premiumDiscountAsOfDate": "2026-12-10",
+  "premiumDiscount": "0.00%",
+  "premiumDiscountValue": 0,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "233051267",
   "isin": "US2330512672",
   "distributions": {
@@ -112,8 +112,8 @@
     "tr5y": 19.75,
     "tr10y": null,
     "siAnn": 3.95,
-    "dividendYield": 5.61,
-    "dividendYieldText": "5.61%",
+    "dividendYield": 5.62,
+    "dividendYieldText": "5.62%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 6.17,
     "secYieldText": "6.17%",
@@ -127,8 +127,8 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 555,
-    "asOfDate": "2026-12-11",
+    "totalRows": 554,
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYDW/Securities"
   },
   "history": {
@@ -142,7 +142,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYDW/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYDW"
   },
-  "generatedAt": "2026-12-15T07:14:53.700Z",
+  "generatedAt": "2026-12-15T11:00:00.984Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -162,8 +162,8 @@
     "indexTicker": "SOLHYCLB"
   },
   "yields": {
-    "dividendYield": 5.61,
-    "dividendYieldText": "5.61%",
+    "dividendYield": 5.62,
+    "dividendYieldText": "5.62%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 6.17,

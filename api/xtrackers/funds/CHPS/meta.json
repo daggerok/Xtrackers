@@ -17,9 +17,9 @@
   "exchange": "NASDAQ",
   "closePrice": "$61.54",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "-1.44%",
-  "premiumDiscountValue": -1.44,
-  "premiumDiscountAsOfDate": "2026-12-10",
+  "premiumDiscount": "-0.79%",
+  "premiumDiscountValue": -0.7899,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "23306X886",
   "isin": "US23306X8864",
   "distributions": {
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 55,
-    "asOfDate": "2026-12-11",
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/CHPS/Securities"
   },
   "history": {
@@ -138,7 +138,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/CHPS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/CHPS"
   },
-  "generatedAt": "2026-12-15T07:13:53.659Z",
+  "generatedAt": "2026-12-15T10:58:59.905Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",

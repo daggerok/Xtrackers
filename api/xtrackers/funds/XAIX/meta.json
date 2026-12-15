@@ -17,9 +17,9 @@
   "exchange": "NASDAQ",
   "closePrice": "$46.45",
   "closePriceAsOfDate": "2026-12-14",
-  "premiumDiscount": "-0.48%",
-  "premiumDiscountValue": -0.4812,
-  "premiumDiscountAsOfDate": "2026-12-10",
+  "premiumDiscount": "-0.13%",
+  "premiumDiscountValue": -0.129,
+  "premiumDiscountAsOfDate": "2026-12-14",
   "cusip": "23306X829",
   "isin": "US23306X8294",
   "distributions": {
@@ -92,11 +92,11 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 26.05,
-    "dividendYield": 12.78,
-    "dividendYieldText": "12.78%",
+    "dividendYield": 12.96,
+    "dividendYieldText": "12.96%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 0.59,
-    "secYieldText": "0.59%",
+    "secYield": 0.6,
+    "secYieldText": "0.60%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -106,7 +106,7 @@
     ],
     "pageSize": 250,
     "totalRows": 104,
-    "asOfDate": "2026-12-11",
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/XAIX/Securities"
   },
   "history": {
@@ -118,7 +118,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XAIX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XAIX"
   },
-  "generatedAt": "2026-12-15T07:16:08.691Z",
+  "generatedAt": "2026-12-15T11:01:15.199Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -138,12 +138,12 @@
     "indexTicker": "NYGBIGN"
   },
   "yields": {
-    "dividendYield": 12.78,
-    "dividendYieldText": "12.78%",
+    "dividendYield": 12.96,
+    "dividendYieldText": "12.96%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 12.78,
-    "secYield": 0.59,
-    "secYieldText": "0.59%",
+    "distributionRate": 12.96,
+    "secYield": 0.6,
+    "secYieldText": "0.60%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
