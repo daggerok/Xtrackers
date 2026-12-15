@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-14",
   "inceptionDate": "2023-07-13",
   "exchange": "NASDAQ",
-  "closePrice": "$19.41",
-  "closePriceAsOfDate": "2026-12-14",
+  "closePrice": "$19.27",
+  "closePriceAsOfDate": "2026-12-15",
   "premiumDiscount": "0.10%",
   "premiumDiscountValue": 0.098,
   "premiumDiscountAsOfDate": "2026-12-14",
@@ -134,11 +134,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 861,
-    "asOfDate": "2026-12-14",
+    "totalRows": 862,
+    "asOfDate": "2026-12-15",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/UPGR/Performance + https://query1.finance.yahoo.com/v8/finance/chart/UPGR"
   },
-  "generatedAt": "2026-12-15T19:52:46.691Z",
+  "generatedAt": "2026-12-15T23:51:18.986Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
