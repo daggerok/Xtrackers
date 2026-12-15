@@ -8,11 +8,11 @@
   "terValue": 0.19,
   "terGross": "0.19%",
   "terGrossValue": 0.19,
-  "nav": "$24.27",
-  "navValue": 24.27,
-  "aum": "$4,854,019",
-  "aumValue": 4854019,
-  "asOfDate": "2026-12-10",
+  "nav": "$24.51",
+  "navValue": 24.51,
+  "aum": "$4,902,540",
+  "aumValue": 4902540,
+  "asOfDate": "2026-12-11",
   "inceptionDate": "2025-11-25",
   "exchange": "NASDAQ",
   "closePrice": "$24.71",
@@ -96,7 +96,7 @@
     ],
     "pageSize": 250,
     "totalRows": 501,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/IND/Securities"
   },
   "history": {
@@ -108,7 +108,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/IND/Performance + https://query1.finance.yahoo.com/v8/finance/chart/IND"
   },
-  "generatedAt": "2026-12-14T23:08:48.493Z",
+  "generatedAt": "2026-12-15T06:20:26.332Z",
   "netTerValue": 0.19,
   "source": {
     "provider": "Xtrackers (DWS)",

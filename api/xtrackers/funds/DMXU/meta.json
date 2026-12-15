@@ -8,11 +8,11 @@
   "terValue": 0.03,
   "terGross": "0.03%",
   "terGrossValue": 0.03,
-  "nav": "$35.79",
-  "navValue": 35.79,
-  "aum": "$51,893,598",
-  "aumValue": 51893598,
-  "asOfDate": "2026-12-10",
+  "nav": "$35.22",
+  "navValue": 35.22,
+  "aum": "$51,068,192",
+  "aumValue": 51068192,
+  "asOfDate": "2026-12-11",
   "inceptionDate": "2018-09-06",
   "exchange": "NYSE",
   "closePrice": "$34.70",
@@ -112,8 +112,8 @@
     "tr5y": 38.24,
     "tr10y": null,
     "siAnn": 7.36,
-    "dividendYield": 4.12,
-    "dividendYieldText": "4.12%",
+    "dividendYield": 4.19,
+    "dividendYieldText": "4.19%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 2.15,
     "secYieldText": "2.15%",
@@ -128,7 +128,7 @@
     ],
     "pageSize": 250,
     "totalRows": 637,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/DMXU/Securities"
   },
   "history": {
@@ -142,7 +142,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DMXU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DMXU"
   },
-  "generatedAt": "2026-12-14T23:08:15.536Z",
+  "generatedAt": "2026-12-15T06:19:50.308Z",
   "netTerValue": 0.03,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -162,8 +162,8 @@
     "indexTicker": "DMXUSN"
   },
   "yields": {
-    "dividendYield": 4.12,
-    "dividendYieldText": "4.12%",
+    "dividendYield": 4.19,
+    "dividendYieldText": "4.19%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 2.15,

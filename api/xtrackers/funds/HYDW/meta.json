@@ -8,11 +8,11 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$45.70",
-  "navValue": 45.7,
-  "aum": "$68,552,761",
-  "aumValue": 68552761,
-  "asOfDate": "2026-12-10",
+  "nav": "$45.73",
+  "navValue": 45.73,
+  "aum": "$68,600,099",
+  "aumValue": 68600099,
+  "asOfDate": "2026-12-11",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
   "closePrice": "$45.73",
@@ -112,8 +112,8 @@
     "tr5y": 19.75,
     "tr10y": null,
     "siAnn": 3.95,
-    "dividendYield": 5.62,
-    "dividendYieldText": "5.62%",
+    "dividendYield": 5.61,
+    "dividendYieldText": "5.61%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 6.19,
     "secYieldText": "6.19%",
@@ -127,8 +127,8 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 554,
-    "asOfDate": "2026-12-10",
+    "totalRows": 555,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYDW/Securities"
   },
   "history": {
@@ -142,7 +142,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYDW/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYDW"
   },
-  "generatedAt": "2026-12-14T23:08:37.431Z",
+  "generatedAt": "2026-12-15T06:20:12.856Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -162,8 +162,8 @@
     "indexTicker": "SOLHYCLB"
   },
   "yields": {
-    "dividendYield": 5.62,
-    "dividendYieldText": "5.62%",
+    "dividendYield": 5.61,
+    "dividendYieldText": "5.61%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 6.19,

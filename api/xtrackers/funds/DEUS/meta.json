@@ -8,11 +8,11 @@
   "terValue": 0.17,
   "terGross": "0.17%",
   "terGrossValue": 0.17,
-  "nav": "$65.83",
-  "navValue": 65.83,
-  "aum": "$319,298,237",
-  "aumValue": 319298237,
-  "asOfDate": "2026-12-10",
+  "nav": "$65.52",
+  "navValue": 65.52,
+  "aum": "$317,755,174",
+  "aumValue": 317755174,
+  "asOfDate": "2026-12-11",
   "inceptionDate": "2015-11-24",
   "exchange": "NYSE",
   "closePrice": "$65.07",
@@ -128,8 +128,8 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 894,
-    "asOfDate": "2026-12-10",
+    "totalRows": 861,
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/DEUS/Securities"
   },
   "history": {
@@ -143,7 +143,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DEUS/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DEUS"
   },
-  "generatedAt": "2026-12-14T23:08:11.004Z",
+  "generatedAt": "2026-12-15T06:19:48.830Z",
   "netTerValue": 0.17,
   "source": {
     "provider": "Xtrackers (DWS)",

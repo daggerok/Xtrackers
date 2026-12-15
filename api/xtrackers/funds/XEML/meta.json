@@ -8,11 +8,11 @@
   "terValue": 0.35,
   "terGross": "0.35%",
   "terGrossValue": 0.35,
-  "nav": "$24.69",
-  "navValue": 24.69,
-  "aum": "$4,938,303",
-  "aumValue": 4938303,
-  "asOfDate": "2026-12-10",
+  "nav": "$24.72",
+  "navValue": 24.72,
+  "aum": "$4,943,700",
+  "aumValue": 4943700,
+  "asOfDate": "2026-12-11",
   "inceptionDate": "2025-12-23",
   "exchange": "Cboe",
   "closePrice": "$24.43",
@@ -94,7 +94,7 @@
     ],
     "pageSize": 250,
     "totalRows": 40,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/XEML/Securities"
   },
   "history": {
@@ -106,7 +106,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XEML/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XEML"
   },
-  "generatedAt": "2026-12-14T23:09:58.516Z",
+  "generatedAt": "2026-12-15T06:21:35.431Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",

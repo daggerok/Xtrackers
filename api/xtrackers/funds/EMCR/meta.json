@@ -8,11 +8,11 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$38.06",
-  "navValue": 38.06,
-  "aum": "$53,282,114",
-  "aumValue": 53282114,
-  "asOfDate": "2026-12-10",
+  "nav": "$37.20",
+  "navValue": 37.2,
+  "aum": "$52,080,347",
+  "aumValue": 52080347,
+  "asOfDate": "2026-12-11",
   "inceptionDate": "2018-12-06",
   "exchange": "NYSE",
   "closePrice": "$37.04",
@@ -112,8 +112,8 @@
     "tr5y": 40.85,
     "tr10y": null,
     "siAnn": 8.65,
-    "dividendYield": 1.69,
-    "dividendYieldText": "1.69%",
+    "dividendYield": 1.73,
+    "dividendYieldText": "1.73%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 2.08,
     "secYieldText": "2.08%",
@@ -132,7 +132,7 @@
     ],
     "pageSize": 250,
     "totalRows": 1536,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-11",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/EMCR/Securities"
   },
   "history": {
@@ -146,7 +146,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EMCR/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EMCR"
   },
-  "generatedAt": "2026-12-14T23:08:22.404Z",
+  "generatedAt": "2026-12-15T06:19:57.892Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -166,8 +166,8 @@
     "indexTicker": "SEMCRCIN"
   },
   "yields": {
-    "dividendYield": 1.69,
-    "dividendYieldText": "1.69%",
+    "dividendYield": 1.73,
+    "dividendYieldText": "1.73%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 2.08,

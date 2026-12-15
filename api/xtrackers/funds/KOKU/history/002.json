@@ -2,7 +2,7 @@
   "ticker": "KOKU",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1680,
+  "totalRows": 1681,
   "headers": [
     "Date",
     "NAV",
@@ -4088,6 +4088,12 @@
       "Date": "2026-12-11",
       "NAV": "",
       "Market Price": "123.247002",
+      "Premium/Discount": ""
+    },
+    {
+      "Date": "2026-12-14",
+      "NAV": "",
+      "Market Price": "121.995003",
       "Premium/Discount": ""
     }
   ]
