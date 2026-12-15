@@ -20,6 +20,7 @@ import {
   deriveReturns, historySheet, pageManifest, exportUrl, detailsUrl, yahooSourceUrl, record, array,
   isCertError, installSystemCa, deriveCatalogMetrics, dividendYieldBasisCode, expenseFields, previousExpenses, latestSamePair, trailingYearYield,
   type Dividend, type ChartDay, type Fetcher, type FundDetails, type JsonRecord,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -235,7 +236,9 @@ describe('controls', () => {
     const config = readConfig({ MAX_RETRIES: '1', REQUEST_SLEEP: '0', VERBOSE: 'yes', SKIP_YAHOO: 'on', EDGAR_FALLBACK: 'off', HISTORY_RANGE: '5Y' });
     expect([config.verbose, config.skipYahoo, config.edgarFallback, config.historyRange, parseHistoryRange('max')]).toEqual([true, true, false, '5y', 'max']);
   });
+});
 
+describe('controls 3', () => {
   test('config file: keys equal CONTROL_NAMES and --help, values are strings, the scheduled path equals the defaults, SEC_UA defaults', async () => {
     const file = configFile();
     expect(Object.keys(file).sort()).toEqual([...CONTROL_NAMES].sort());
@@ -286,6 +289,7 @@ describe('controls', () => {
     await Bun.write(file, '{"UNKNOWN":"1"}');
     expect((await evaluate({})).status).not.toBe(0);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
