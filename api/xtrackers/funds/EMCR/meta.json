@@ -8,14 +8,14 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$38.06",
-  "navValue": 38.06,
-  "aum": "$53,282,114",
-  "aumValue": 53282114,
-  "asOfDate": "2026-12-10",
+  "nav": "$37.39",
+  "navValue": 37.39,
+  "aum": "$52,343,260",
+  "aumValue": 52343260,
+  "asOfDate": "2026-12-14",
   "inceptionDate": "2018-12-06",
   "exchange": "NYSE",
-  "closePrice": "$36.60",
+  "closePrice": "$36.57",
   "closePriceAsOfDate": "2026-12-15",
   "premiumDiscount": "-0.93%",
   "premiumDiscountValue": -0.9334,
@@ -112,11 +112,11 @@
     "tr5y": 40.85,
     "tr10y": null,
     "siAnn": 8.65,
-    "dividendYield": 1.69,
-    "dividendYieldText": "1.69%",
+    "dividendYield": 1.72,
+    "dividendYieldText": "1.72%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 2.08,
-    "secYieldText": "2.08%",
+    "secYield": 2.11,
+    "secYieldText": "2.11%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -132,7 +132,7 @@
     ],
     "pageSize": 250,
     "totalRows": 1536,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/EMCR/Securities"
   },
   "history": {
@@ -146,7 +146,7 @@
     "asOfDate": "2026-12-15",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EMCR/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EMCR"
   },
-  "generatedAt": "2026-12-15T15:45:08.336Z",
+  "generatedAt": "2026-12-15T19:51:30.687Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -166,12 +166,12 @@
     "indexTicker": "SEMCRCIN"
   },
   "yields": {
-    "dividendYield": 1.69,
-    "dividendYieldText": "1.69%",
+    "dividendYield": 1.72,
+    "dividendYieldText": "1.72%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 2.08,
-    "secYieldText": "2.08%",
+    "secYield": 2.11,
+    "secYieldText": "2.11%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
