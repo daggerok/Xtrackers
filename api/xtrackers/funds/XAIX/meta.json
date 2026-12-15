@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2024-08-02",
   "exchange": "NASDAQ",
-  "closePrice": "$46.45",
-  "closePriceAsOfDate": "2026-12-14",
+  "closePrice": "$46.65",
+  "closePriceAsOfDate": "2026-12-15",
   "premiumDiscount": "-0.13%",
   "premiumDiscountValue": -0.129,
   "premiumDiscountAsOfDate": "2026-12-14",
@@ -92,11 +92,11 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 26.05,
-    "dividendYield": 12.96,
-    "dividendYieldText": "12.96%",
+    "dividendYield": 12.78,
+    "dividendYieldText": "12.78%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 0.6,
-    "secYieldText": "0.60%",
+    "secYield": 0.59,
+    "secYieldText": "0.59%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -106,7 +106,7 @@
     ],
     "pageSize": 250,
     "totalRows": 104,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/XAIX/Securities"
   },
   "history": {
@@ -114,11 +114,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 595,
-    "asOfDate": "2026-12-14",
+    "totalRows": 596,
+    "asOfDate": "2026-12-15",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XAIX/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XAIX"
   },
-  "generatedAt": "2026-12-15T11:01:15.199Z",
+  "generatedAt": "2026-12-15T15:46:38.352Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -138,12 +138,12 @@
     "indexTicker": "NYGBIGN"
   },
   "yields": {
-    "dividendYield": 12.96,
-    "dividendYieldText": "12.96%",
+    "dividendYield": 12.78,
+    "dividendYieldText": "12.78%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 12.96,
-    "secYield": 0.6,
-    "secYieldText": "0.60%",
+    "distributionRate": 12.78,
+    "secYield": 0.59,
+    "secYieldText": "0.59%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

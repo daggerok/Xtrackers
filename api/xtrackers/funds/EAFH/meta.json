@@ -71,8 +71,8 @@
     "dividendYield": 0,
     "dividendYieldText": "0.00%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 2.33,
-    "secYieldText": "2.33%",
+    "secYield": 2.3,
+    "secYieldText": "2.30%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": null
   },
@@ -84,7 +84,7 @@
     ],
     "pageSize": 250,
     "totalRows": 634,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/EAFH/Securities"
   },
   "history": {
@@ -96,7 +96,7 @@
     "asOfDate": "2026-12-15",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EAFH/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EAFH"
   },
-  "generatedAt": "2026-12-15T14:47:30.348Z",
+  "generatedAt": "2026-12-15T15:45:06.738Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -120,8 +120,8 @@
     "dividendYieldText": "0.00%",
     "dividendYieldKind": "official distribution rate 0.00% (no distributions in the last 12 months)",
     "distributionRate": 0,
-    "secYield": 2.33,
-    "secYieldText": "2.33%",
+    "secYield": 2.3,
+    "secYieldText": "2.30%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

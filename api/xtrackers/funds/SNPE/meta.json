@@ -15,7 +15,7 @@
   "asOfDate": "2026-12-10",
   "inceptionDate": "2019-06-26",
   "exchange": "NYSE",
-  "closePrice": "$61.51",
+  "closePrice": "$60.97",
   "closePriceAsOfDate": "2026-12-15",
   "premiumDiscount": "-0.03%",
   "premiumDiscountValue": -0.0326,
@@ -115,8 +115,8 @@
     "dividendYield": 1.09,
     "dividendYieldText": "1.09%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 1.29,
-    "secYieldText": "1.29%",
+    "secYield": 1.27,
+    "secYieldText": "1.27%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -127,7 +127,7 @@
     ],
     "pageSize": 250,
     "totalRows": 326,
-    "asOfDate": "2026-12-10",
+    "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/SNPE/Securities"
   },
   "history": {
@@ -140,7 +140,7 @@
     "asOfDate": "2026-12-15",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SNPE/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SNPE"
   },
-  "generatedAt": "2026-12-15T14:48:32.562Z",
+  "generatedAt": "2026-12-15T15:46:09.873Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -164,8 +164,8 @@
     "dividendYieldText": "1.09%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 1.29,
-    "secYieldText": "1.29%",
+    "secYield": 1.27,
+    "secYieldText": "1.27%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

@@ -2,7 +2,7 @@
   "ticker": "XAIX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 595,
+  "totalRows": 596,
   "headers": [
     "Date",
     "NAV",
@@ -3579,6 +3579,12 @@
       "NAV": "46.51",
       "Market Price": "46.450001",
       "Premium/Discount": "-0.129"
+    },
+    {
+      "Date": "2026-12-15",
+      "NAV": "",
+      "Market Price": "46.6497",
+      "Premium/Discount": ""
     }
   ]
 }
