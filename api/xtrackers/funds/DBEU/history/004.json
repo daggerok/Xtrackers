@@ -2,7 +2,7 @@
   "ticker": "DBEU",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3322,
+  "totalRows": 3323,
   "headers": [
     "Date",
     "NAV",
@@ -1941,6 +1941,12 @@
       "NAV": "54.16",
       "Market Price": "53.98",
       "Premium/Discount": "-0.3323"
+    },
+    {
+      "Date": "2026-12-15",
+      "NAV": "",
+      "Market Price": "53.980301",
+      "Premium/Discount": ""
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "USCA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 929,
+  "totalRows": 930,
   "headers": [
     "Date",
     "NAV",
@@ -5583,6 +5583,12 @@
       "NAV": "41.35",
       "Market Price": "41.423",
       "Premium/Discount": "0.1765"
+    },
+    {
+      "Date": "2026-12-15",
+      "NAV": "",
+      "Market Price": "41.423",
+      "Premium/Discount": ""
     }
   ]
 }

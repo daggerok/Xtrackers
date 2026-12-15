@@ -8,15 +8,15 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$38.49",
-  "navValue": 38.49,
-  "aum": "$38,486,513",
-  "aumValue": 38486513,
-  "asOfDate": "2026-12-14",
+  "nav": "$38.48",
+  "navValue": 38.48,
+  "aum": "$38,479,270",
+  "aumValue": 38479270,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
-  "closePrice": "$38.42",
-  "closePriceAsOfDate": "2026-12-14",
+  "closePrice": "$38.43",
+  "closePriceAsOfDate": "2026-12-15",
   "premiumDiscount": "-0.18%",
   "premiumDiscountValue": -0.1819,
   "premiumDiscountAsOfDate": "2026-12-14",
@@ -127,8 +127,8 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 720,
-    "asOfDate": "2026-12-14",
+    "totalRows": 723,
+    "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYUP/Securities"
   },
   "history": {
@@ -138,11 +138,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2244,
-    "asOfDate": "2026-12-14",
+    "totalRows": 2245,
+    "asOfDate": "2026-12-15",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYUP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYUP"
   },
-  "generatedAt": "2026-12-15T11:00:07.018Z",
+  "generatedAt": "2026-12-15T14:47:55.926Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

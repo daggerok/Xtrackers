@@ -2,7 +2,7 @@
   "ticker": "USSG",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1956,
+  "totalRows": 1957,
   "headers": [
     "Date",
     "NAV",
@@ -5745,6 +5745,12 @@
       "NAV": "62.65",
       "Market Price": "62.766998",
       "Premium/Discount": "0.1867"
+    },
+    {
+      "Date": "2026-12-15",
+      "NAV": "",
+      "Market Price": "62.767101",
+      "Premium/Discount": ""
     }
   ]
 }

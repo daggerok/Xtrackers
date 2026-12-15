@@ -8,11 +8,11 @@
   "terValue": 0.45,
   "terGross": "0.45%",
   "terGrossValue": 0.45,
-  "nav": "$29.11",
-  "navValue": 29.11,
-  "aum": "$30,424,824",
-  "aumValue": 30424824,
-  "asOfDate": "2026-12-14",
+  "nav": "$30.12",
+  "navValue": 30.12,
+  "aum": "$31,475,384",
+  "aumValue": 31475384,
+  "asOfDate": "2026-12-10",
   "inceptionDate": "2024-02-27",
   "exchange": "NASDAQ",
   "closePrice": "$29.05",
@@ -125,7 +125,7 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 55,
+    "totalRows": 56,
     "asOfDate": "2026-12-10",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/NRES/Securities"
   },
@@ -138,7 +138,7 @@
     "asOfDate": "2026-12-14",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/NRES/Performance + https://query1.finance.yahoo.com/v8/finance/chart/NRES"
   },
-  "generatedAt": "2026-12-15T11:00:21.969Z",
+  "generatedAt": "2026-12-15T14:48:10.885Z",
   "netTerValue": 0.45,
   "source": {
     "provider": "Xtrackers (DWS)",
