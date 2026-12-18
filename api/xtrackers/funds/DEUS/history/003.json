@@ -2,7 +2,7 @@
   "ticker": "DEUS",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2781,
+  "totalRows": 2783,
   "headers": [
     "Date",
     "NAV",
@@ -4692,8 +4692,20 @@
     },
     {
       "Date": "2026-12-15",
+      "NAV": "64.02",
+      "Market Price": "64.064003",
+      "Premium/Discount": "0.0687"
+    },
+    {
+      "Date": "2026-12-16",
+      "NAV": "64.33",
+      "Market Price": "64.260002",
+      "Premium/Discount": "-0.1088"
+    },
+    {
+      "Date": "2026-12-17",
       "NAV": "",
-      "Market Price": "64.064201",
+      "Market Price": "64.948303",
       "Premium/Discount": ""
     }
   ]

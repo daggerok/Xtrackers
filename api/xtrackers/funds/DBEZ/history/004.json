@@ -2,7 +2,7 @@
   "ticker": "DBEZ",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3022,
+  "totalRows": 3024,
   "headers": [
     "Date",
     "NAV",
@@ -138,8 +138,20 @@
     },
     {
       "Date": "2026-12-15",
-      "NAV": "",
+      "NAV": "60.35",
       "Market Price": "60.282001",
+      "Premium/Discount": "-0.1127"
+    },
+    {
+      "Date": "2026-12-16",
+      "NAV": "59.87",
+      "Market Price": "60.605",
+      "Premium/Discount": "1.2277"
+    },
+    {
+      "Date": "2026-12-17",
+      "NAV": "",
+      "Market Price": "61.1115",
       "Premium/Discount": ""
     }
   ]
