@@ -2,7 +2,7 @@
   "ticker": "HYLB",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 1289,
+  "totalRows": 1288,
   "headers": [
     "Name",
     "Ticker",
@@ -14,29 +14,47 @@
   ],
   "rows": [
     {
+      "Name": "Venture Global Calcasieu Pass LLC 3.875 11/01/2033",
+      "Ticker": "-",
+      "Identifier": "92328MAC7",
+      "Weight": "0.09686289",
+      "Market Value": "3159459.35",
+      "Shares Held": "3662000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Alcoa Nederland Holding BV 6.875 09/30/2036",
+      "Ticker": "-",
+      "Identifier": "013822AJ0",
+      "Weight": "0.096747",
+      "Market Value": "3155679.39",
+      "Shares Held": "3223000",
+      "Asset Category": "Fixed Income"
+    },
+    {
       "Name": "Scih Salt Holdings Inc 6.625 08/15/2031",
       "Ticker": "-",
       "Identifier": "78433BAF5",
-      "Weight": "0.09663004",
-      "Market Value": "3134175.37",
+      "Weight": "0.09673959",
+      "Market Value": "3155437.67",
       "Shares Held": "3222000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Virgin Media Secured Finance Plc 5.50 05/15/2029",
+      "Name": "Albertsons Cos Inc 5.625 03/31/2032",
       "Ticker": "-",
-      "Identifier": "92769XAP0",
-      "Weight": "0.09660192",
-      "Market Value": "3133263.15",
-      "Shares Held": "4148000",
+      "Identifier": "01309QAE8",
+      "Weight": "0.09663699",
+      "Market Value": "3152091.02",
+      "Shares Held": "3482000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Venture Global LNG Inc. 6.375 12/15/2034",
       "Ticker": "-",
       "Identifier": "92332YAG6",
-      "Weight": "0.09645088",
-      "Market Value": "3128364.12",
+      "Weight": "0.09645208",
+      "Market Value": "3146059.79",
       "Shares Held": "3296000",
       "Asset Category": "Fixed Income"
     },
@@ -44,26 +62,17 @@
       "Name": "Venture Global LNG Inc. 6.625 06/15/2036",
       "Ticker": "-",
       "Identifier": "92332YAH4",
-      "Weight": "0.09644621",
-      "Market Value": "3128212.79",
+      "Weight": "0.09618513",
+      "Market Value": "3137352.37",
       "Shares Held": "3292000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Standard Building Solutions Inc 6.25 08/01/2033",
-      "Ticker": "-",
-      "Identifier": "853191AC8",
-      "Weight": "0.09628343",
-      "Market Value": "3122933.01",
-      "Shares Held": "3242000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Rr Donnelley & Sons Co 9.5 8/1/2029",
       "Ticker": "-",
       "Identifier": "257867BJ9",
-      "Weight": "0.09620587",
-      "Market Value": "3120417.44",
+      "Weight": "0.09594744",
+      "Market Value": "3129599.3",
       "Shares Held": "3076000",
       "Asset Category": "Fixed Income"
     },
@@ -71,116 +80,143 @@
       "Name": "Midas OpCo Holdings LLC 5.625 15/08/2029",
       "Ticker": "-",
       "Identifier": "59565JAA9",
-      "Weight": "0.09596209",
-      "Market Value": "3112510.41",
+      "Weight": "0.09584445",
+      "Market Value": "3126240.19",
       "Shares Held": "3222000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Standard Building Solutions Inc 6.25 08/01/2033",
+      "Ticker": "-",
+      "Identifier": "853191AC8",
+      "Weight": "0.09534013",
+      "Market Value": "3109790.27",
+      "Shares Held": "3242000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Civitas Resources Inc 8.625 11/1/2030",
       "Ticker": "-",
       "Identifier": "17888HAC7",
-      "Weight": "0.09584969",
-      "Market Value": "3108864.81",
+      "Weight": "0.09532981",
+      "Market Value": "3109453.59",
       "Shares Held": "3002000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Csc Holdings Llc 11.75 01/31/2029",
-      "Ticker": "-",
-      "Identifier": "126307BN6",
-      "Weight": "0.09536454",
-      "Market Value": "3093129.01",
-      "Shares Held": "5998000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "ARC Falcon I Inc. 9.75 3/1/2033",
-      "Ticker": "-",
-      "Identifier": "03881HAA8",
-      "Weight": "0.09504533",
-      "Market Value": "3082775.6",
-      "Shares Held": "3141000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Viacomcbs Inc 4.95 01/15/2031",
-      "Ticker": "-",
-      "Identifier": "92556HAB3",
-      "Weight": "0.09481573",
-      "Market Value": "3075328.56",
-      "Shares Held": "3662000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "CHS/Community Health Systems, Inc. 10.25 1/15/2035",
-      "Ticker": "-",
-      "Identifier": "12543DBR0",
-      "Weight": "0.09481121",
-      "Market Value": "3075182",
-      "Shares Held": "4400000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "CCO Holdings LLC 4.75 02/01/2032",
-      "Ticker": "-",
-      "Identifier": "1248EPCQ4",
-      "Weight": "0.09460633",
-      "Market Value": "3068536.68",
-      "Shares Held": "3497000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Endo Finco Inc 8.5 04/15/2031",
-      "Ticker": "-",
-      "Identifier": "29281RAA7",
-      "Weight": "0.09429105",
-      "Market Value": "3058310.56",
-      "Shares Held": "2932000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Olympus Water Us Holding Corp 6.75 08/01/2032",
-      "Ticker": "-",
-      "Identifier": "46150DAA0",
-      "Weight": "0.09414491",
-      "Market Value": "3053570.49",
-      "Shares Held": "3221000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Celanese Us Holdings Llc 7.7 11/15/2033",
-      "Ticker": "-",
-      "Identifier": "15089QAY0",
-      "Weight": "0.09399915",
-      "Market Value": "3048842.96",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Star Parent Inc 9 10/01/2030",
-      "Ticker": "-",
-      "Identifier": "855170AA4",
-      "Weight": "0.09393865",
-      "Market Value": "3046880.53",
-      "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Allied Universal 6.875 6/15/2030",
       "Ticker": "-",
       "Identifier": "019576AF4",
-      "Weight": "0.0935846",
-      "Market Value": "3035397.11",
-      "Shares Held": "3076000",
+      "Weight": "0.09505342",
+      "Market Value": "3100438.39",
+      "Shares Held": "3126000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Viacomcbs Inc 4.95 01/15/2031",
+      "Ticker": "-",
+      "Identifier": "92556HAB3",
+      "Weight": "0.0946675",
+      "Market Value": "3087850.4",
+      "Shares Held": "3662000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Olympus Water Us Holding Corp 6.75 08/01/2032",
+      "Ticker": "-",
+      "Identifier": "46150DAA0",
+      "Weight": "0.09442837",
+      "Market Value": "3080050.65",
+      "Shares Held": "3221000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "CCO Holdings LLC 4.75 02/01/2032",
+      "Ticker": "-",
+      "Identifier": "1248EPCQ4",
+      "Weight": "0.09440486",
+      "Market Value": "3079283.7",
+      "Shares Held": "3497000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "ARC Falcon I Inc. 9.75 3/1/2033",
+      "Ticker": "-",
+      "Identifier": "03881HAA8",
+      "Weight": "0.09438385",
+      "Market Value": "3078598.38",
+      "Shares Held": "3141000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Endo Finco Inc 8.5 04/15/2031",
+      "Ticker": "-",
+      "Identifier": "29281RAA7",
+      "Weight": "0.09398892",
+      "Market Value": "3065716.79",
+      "Shares Held": "2932000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Melco Resorts Finance Ltd 5.375 12/04/2029",
+      "Ticker": "-",
+      "Identifier": "58547DAD1",
+      "Weight": "0.0937658",
+      "Market Value": "3058438.92",
+      "Shares Held": "3408000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Iron Mountain Inc 4.50 02/15/2031",
+      "Ticker": "-",
+      "Identifier": "46284VAN1",
+      "Weight": "0.09360595",
+      "Market Value": "3053224.99",
+      "Shares Held": "3292000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "WR Grace Holdings LLC 5.625 15/08/2029",
+      "Ticker": "-",
+      "Identifier": "92943GAA9",
+      "Weight": "0.09350058",
+      "Market Value": "3049787.99",
+      "Shares Held": "3414000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Star Parent Inc 9 10/01/2030",
+      "Ticker": "-",
+      "Identifier": "855170AA4",
+      "Weight": "0.09348211",
+      "Market Value": "3049185.66",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Celanese Us Holdings Llc 7.7 11/15/2033",
+      "Ticker": "-",
+      "Identifier": "15089QAY0",
+      "Weight": "0.09347317",
+      "Market Value": "3048894.1",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "TKO Worldwide Holdings 6.5 11/15/2031",
+      "Ticker": "-",
+      "Identifier": "888923AA7",
+      "Weight": "0.09270112",
+      "Market Value": "3023711.36",
+      "Shares Held": "2979000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "SERVICE PROPERTIES TRUST 8.625 11/15/2031",
       "Ticker": "-",
       "Identifier": "81761LAC6",
-      "Weight": "0.09310846",
-      "Market Value": "3019953.58",
+      "Weight": "0.09268048",
+      "Market Value": "3023038.26",
       "Shares Held": "2935000",
       "Asset Category": "Fixed Income"
     },
@@ -188,89 +224,80 @@
       "Name": "Celanese Us Holdings Llc 7.55 11/15/2030",
       "Ticker": "-",
       "Identifier": "15089QAX2",
-      "Weight": "0.09282095",
-      "Market Value": "3010628.3",
+      "Weight": "0.09252056",
+      "Market Value": "3017821.93",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Yum! Brands Inc 4.625 01/31/2032",
+      "Name": "Versant Media Group Inc 7.25 1/30/2031",
       "Ticker": "-",
-      "Identifier": "988498AP6",
-      "Weight": "0.09273253",
-      "Market Value": "3007760.2",
-      "Shares Held": "3222000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Melco Resorts Finance Ltd 5.375 12/04/2029",
-      "Ticker": "-",
-      "Identifier": "58547DAD1",
-      "Weight": "0.09265435",
-      "Market Value": "3005224.5",
-      "Shares Held": "3358000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "WR Grace Holdings LLC 5.625 15/08/2029",
-      "Ticker": "-",
-      "Identifier": "92943GAA9",
-      "Weight": "0.09263207",
-      "Market Value": "3004502.04",
-      "Shares Held": "3364000",
+      "Identifier": "925283AA1",
+      "Weight": "0.09224416",
+      "Market Value": "3008806.5",
+      "Shares Held": "2979000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Madison LLC 4.125 30/06/2028",
       "Ticker": "-",
       "Identifier": "55760LAB3",
-      "Weight": "0.09262271",
-      "Market Value": "3004198.41",
+      "Weight": "0.09214331",
+      "Market Value": "3005516.69",
       "Shares Held": "3032000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Iron Mountain Inc 4.50 02/15/2031",
+      "Name": "Yum! Brands Inc 4.625 01/31/2032",
       "Ticker": "-",
-      "Identifier": "46284VAN1",
-      "Weight": "0.09259105",
-      "Market Value": "3003171.59",
-      "Shares Held": "3242000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Transdigm Inc 7.125 12/01/2031",
-      "Ticker": "-",
-      "Identifier": "893647BT3",
-      "Weight": "0.09219889",
-      "Market Value": "2990451.8",
-      "Shares Held": "2942000",
+      "Identifier": "988498AP6",
+      "Weight": "0.09211903",
+      "Market Value": "3004724.75",
+      "Shares Held": "3222000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Apex Escrow Issuer 8.875 10/15/2033",
       "Ticker": "-",
       "Identifier": "03755GAA3",
-      "Weight": "0.09210767",
-      "Market Value": "2987493",
+      "Weight": "0.09199482",
+      "Market Value": "3000673.35",
       "Shares Held": "2875000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "TKO Worldwide Holdings 6.5 11/15/2031",
+      "Name": "Transdigm Inc 7.125 12/01/2031",
       "Ticker": "-",
-      "Identifier": "888923AA7",
-      "Weight": "0.0916806",
-      "Market Value": "2973641.18",
-      "Shares Held": "2929000",
+      "Identifier": "893647BT3",
+      "Weight": "0.09172196",
+      "Market Value": "2991773.43",
+      "Shares Held": "2942000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Vz Secured Financing Bv 7.5 01/15/2033",
+      "Ticker": "-",
+      "Identifier": "91845AAB1",
+      "Weight": "0.09126168",
+      "Market Value": "2976759.8",
+      "Shares Held": "3369000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Softbank Group Corp 8.625 4/1/2030",
+      "Ticker": "-",
+      "Identifier": "83408KAA7",
+      "Weight": "0.09105762",
+      "Market Value": "2970104.06",
+      "Shares Held": "3006000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Aethon United Br Lp 7.5 10/01/2029",
       "Ticker": "-",
       "Identifier": "00810GAD6",
-      "Weight": "0.09158559",
-      "Market Value": "2970559.58",
+      "Weight": "0.09104539",
+      "Market Value": "2969705.05",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
@@ -278,134 +305,125 @@
       "Name": "WYNN RESORTS FINANCE LLC 7.125 2/15/2031",
       "Ticker": "-",
       "Identifier": "983133AC3",
-      "Weight": "0.09156631",
-      "Market Value": "2969934.16",
+      "Weight": "0.09103749",
+      "Market Value": "2969447.29",
       "Shares Held": "2898000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Vz Secured Financing Bv 7.5 01/15/2033",
-      "Ticker": "-",
-      "Identifier": "91845AAB1",
-      "Weight": "0.09147816",
-      "Market Value": "2967075.27",
-      "Shares Held": "3369000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Ryman Hospitality Properties 6.5 04/01/2032",
-      "Ticker": "-",
-      "Identifier": "749571AK1",
-      "Weight": "0.09144981",
-      "Market Value": "2966155.69",
-      "Shares Held": "2962000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Equipmentshare.com Inc 9 05/15/2028",
       "Ticker": "-",
       "Identifier": "29450YAA7",
-      "Weight": "0.09140206",
-      "Market Value": "2964606.98",
+      "Weight": "0.0910256",
+      "Market Value": "2969059.4",
       "Shares Held": "3019000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Performance Food Group Inc 5.625 03/01/2034",
-      "Ticker": "-",
-      "Identifier": "71376LAH3",
-      "Weight": "0.09138184",
-      "Market Value": "2963950.99",
-      "Shares Held": "3101000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Celanese Us Holdings Llc 6.629 7/15/2032",
       "Ticker": "-",
       "Identifier": "15089QAP9",
-      "Weight": "0.09114195",
-      "Market Value": "2956170.1",
+      "Weight": "0.09100386",
+      "Market Value": "2968350.36",
       "Shares Held": "2900000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Versant Media Group Inc 7.25 1/30/2031",
+      "Name": "Ryman Hospitality Properties 6.5 04/01/2032",
       "Ticker": "-",
-      "Identifier": "925283AA1",
-      "Weight": "0.09106207",
-      "Market Value": "2953579.23",
-      "Shares Held": "2929000",
+      "Identifier": "749571AK1",
+      "Weight": "0.09100096",
+      "Market Value": "2968255.74",
+      "Shares Held": "2962000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Usa Compression Partners Lp 7.125 03/15/2029",
+      "Name": "Uniti Group LP 6.50 02/15/2029",
       "Ticker": "-",
-      "Identifier": "91740PAG3",
-      "Weight": "0.09101545",
-      "Market Value": "2952067.34",
-      "Shares Held": "2932000",
+      "Identifier": "91327BAA8",
+      "Weight": "0.09098932",
+      "Market Value": "2967876.01",
+      "Shares Held": "3252000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "GFL Environmental Inc 6.75 01/15/2031",
+      "Name": "Performance Food Group Inc 5.625 03/01/2034",
       "Ticker": "-",
-      "Identifier": "36168QAQ7",
-      "Weight": "0.09093937",
-      "Market Value": "2949599.66",
-      "Shares Held": "2929000",
+      "Identifier": "71376LAH3",
+      "Weight": "0.09087112",
+      "Market Value": "2964020.83",
+      "Shares Held": "3101000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Osaic Holdings Inc 6.75 08/01/2032",
+      "Ticker": "-",
+      "Identifier": "00791GAB3",
+      "Weight": "0.09081382",
+      "Market Value": "2962151.77",
+      "Shares Held": "3038000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "NCL Corporation Ltd 8.75 10/15/2031",
+      "Ticker": "-",
+      "Identifier": "62886HCA7",
+      "Weight": "0.09074109",
+      "Market Value": "2959779.58",
+      "Shares Held": "2833000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Amentum Escrow Corp 7.25 8/1/2032",
       "Ticker": "-",
       "Identifier": "02352BAA3",
-      "Weight": "0.09088584",
-      "Market Value": "2947863.21",
+      "Weight": "0.09062761",
+      "Market Value": "2956078.1",
       "Shares Held": "2902000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Iron Mountain Inc 7 02/15/2029",
+      "Name": "Usa Compression Partners Lp 7.125 03/15/2029",
       "Ticker": "-",
-      "Identifier": "46284VAP6",
-      "Weight": "0.09087598",
-      "Market Value": "2947543.5",
-      "Shares Held": "2929000",
+      "Identifier": "91740PAG3",
+      "Weight": "0.09055713",
+      "Market Value": "2953778.9",
+      "Shares Held": "2932000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Global Medical Response 7.375 10/1/2032",
       "Ticker": "-",
       "Identifier": "37960BAD7",
-      "Weight": "0.09076798",
-      "Market Value": "2944040.42",
+      "Weight": "0.09055256",
+      "Market Value": "2953629.96",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Hilton Domestic Operating Company Inc 4.00 05/01/2031",
+      "Name": "GFL Environmental Inc 6.75 01/15/2031",
       "Ticker": "-",
-      "Identifier": "432833AL5",
-      "Weight": "0.09067532",
-      "Market Value": "2941035.06",
-      "Shares Held": "3192000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Davita Inc 6.875 9/1/2032",
-      "Ticker": "-",
-      "Identifier": "23918KAW8",
-      "Weight": "0.0906467",
-      "Market Value": "2940106.77",
+      "Identifier": "36168QAQ7",
+      "Weight": "0.09049886",
+      "Market Value": "2951878.42",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Ball Corporation 6 06/15/2029",
+      "Name": "California Buyer/Atlanti 6.375 02/15/2032",
       "Ticker": "-",
-      "Identifier": "058498AZ9",
-      "Weight": "0.09059057",
-      "Market Value": "2938286.25",
+      "Identifier": "13005HAA8",
+      "Weight": "0.0904402",
+      "Market Value": "2949964.97",
+      "Shares Held": "3089000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Iron Mountain Inc 7 02/15/2029",
+      "Ticker": "-",
+      "Identifier": "46284VAP6",
+      "Weight": "0.09023693",
+      "Market Value": "2943334.79",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
@@ -413,278 +431,260 @@
       "Name": "Genmab A/S/Genmab Fin 7.25 12/15/2033",
       "Ticker": "-",
       "Identifier": "37230JAB8",
-      "Weight": "0.09058462",
-      "Market Value": "2938093.32",
+      "Weight": "0.09020328",
+      "Market Value": "2942237.28",
       "Shares Held": "2852000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "California Buyer/Atlanti 6.375 02/15/2032",
+      "Name": "Davita Inc 6.875 9/1/2032",
       "Ticker": "-",
-      "Identifier": "13005HAA8",
-      "Weight": "0.09047242",
-      "Market Value": "2934454.24",
-      "Shares Held": "3089000",
+      "Identifier": "23918KAW8",
+      "Weight": "0.0901843",
+      "Market Value": "2941618.13",
+      "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Nrg Energy Inc 5.875 05/15/2034",
+      "Name": "Hilton Domestic Operating Company Inc 4.00 05/01/2031",
       "Ticker": "-",
-      "Identifier": "629377DF6",
-      "Weight": "0.09042977",
-      "Market Value": "2933070.89",
-      "Shares Held": "3076000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Nrg Energy Inc 6.125 05/15/2036",
-      "Ticker": "-",
-      "Identifier": "629377DG4",
-      "Weight": "0.09038739",
-      "Market Value": "2931696.07",
-      "Shares Held": "3076000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Uniti Group LP 6.50 02/15/2029",
-      "Ticker": "-",
-      "Identifier": "91327BAA8",
-      "Weight": "0.09034212",
-      "Market Value": "2930227.93",
-      "Shares Held": "3252000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Clarios Global Lp 6.75 02/15/2030",
-      "Ticker": "-",
-      "Identifier": "18060TAD7",
-      "Weight": "0.09033836",
-      "Market Value": "2930105.87",
-      "Shares Held": "2902000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Boyd Gaming Corp 4.75 12/01/2027",
-      "Ticker": "-",
-      "Identifier": "103304BU4",
-      "Weight": "0.09027325",
-      "Market Value": "2927994.22",
-      "Shares Held": "2940000",
+      "Identifier": "432833AL5",
+      "Weight": "0.09007104",
+      "Market Value": "2937923.79",
+      "Shares Held": "3192000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Garda World Security Corp 8.375 11/15/2032",
       "Ticker": "-",
       "Identifier": "36485MAP4",
-      "Weight": "0.09014211",
-      "Market Value": "2923740.69",
+      "Weight": "0.0900479",
+      "Market Value": "2937168.98",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Axon Enterprise Inc 6.125 03/15/2030",
+      "Name": "Ball Corporation 6 06/15/2029",
       "Ticker": "-",
-      "Identifier": "05464CAC5",
-      "Weight": "0.08998849",
-      "Market Value": "2918757.87",
+      "Identifier": "058498AZ9",
+      "Weight": "0.090032",
+      "Market Value": "2936650.55",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Ardagh Metal Packaging Finance Usa Llc 4.00 09/01/2029",
+      "Name": "Clarios Global Lp 6.75 02/15/2030",
       "Ticker": "-",
-      "Identifier": "03969YAB4",
-      "Weight": "0.08997534",
-      "Market Value": "2918331.31",
+      "Identifier": "18060TAD7",
+      "Weight": "0.08994301",
+      "Market Value": "2933747.88",
+      "Shares Held": "2902000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Nrg Energy Inc 5.875 05/15/2034",
+      "Ticker": "-",
+      "Identifier": "629377DF6",
+      "Weight": "0.08991049",
+      "Market Value": "2932687.01",
       "Shares Held": "3076000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Venture Global Calcasieu Pass LLC 6.25 1/15/2030",
-      "Ticker": "-",
-      "Identifier": "92328MAE3",
-      "Weight": "0.08993637",
-      "Market Value": "2917067.55",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "FMC Corp 8.0 06/01/2031",
-      "Ticker": "-",
-      "Identifier": "302491BA2",
-      "Weight": "0.08991932",
-      "Market Value": "2916514.31",
-      "Shares Held": "3515000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Studio City Finance Ltd 5 01/15/2029",
-      "Ticker": "-",
-      "Identifier": "86389QAG7",
-      "Weight": "0.08981395",
-      "Market Value": "2913096.84",
-      "Shares Held": "3222000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Davita Inc 6.75 07/15/2033",
-      "Ticker": "-",
-      "Identifier": "23918KAY4",
-      "Weight": "0.0897832",
-      "Market Value": "2912099.38",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Darling Ingredients Inc 6.00 06/15/2030",
-      "Ticker": "-",
-      "Identifier": "237266AJ0",
-      "Weight": "0.08968688",
-      "Market Value": "2908975.31",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Osaic Holdings Inc 6.75 08/01/2032",
-      "Ticker": "-",
-      "Identifier": "00791GAB3",
-      "Weight": "0.08964019",
-      "Market Value": "2907461.03",
-      "Shares Held": "2988000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Howden UK Refinance Plc 7.25 2/15/2031",
-      "Ticker": "-",
-      "Identifier": "44287GAA4",
-      "Weight": "0.08949458",
-      "Market Value": "2902738.07",
-      "Shares Held": "2927000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "NCL Corporation Ltd 8.75 10/15/2031",
-      "Ticker": "-",
-      "Identifier": "62886HCA7",
-      "Weight": "0.08941154",
-      "Market Value": "2900044.63",
-      "Shares Held": "2783000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Standard Building Soluti 6.5 08/15/2032",
-      "Ticker": "-",
-      "Identifier": "853191AA2",
-      "Weight": "0.08939976",
-      "Market Value": "2899662.52",
-      "Shares Held": "2952000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Vital Energy Inc 7.875 04/15/2032",
-      "Ticker": "-",
-      "Identifier": "516806AK2",
-      "Weight": "0.08919979",
-      "Market Value": "2893176.66",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Post Holdings Inc 6.25 02/15/2032",
-      "Ticker": "-",
-      "Identifier": "737446AU8",
-      "Weight": "0.08908389",
-      "Market Value": "2889417.49",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "AAR Corp 7.375 11/15/2034",
-      "Ticker": "-",
-      "Identifier": "000361AU9",
-      "Weight": "0.08908206",
-      "Market Value": "2889358.12",
-      "Shares Held": "2812000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Kennedy-Wilson Inc 7.25 06/01/2033",
       "Ticker": "-",
       "Identifier": "489399AS4",
-      "Weight": "0.08879259",
-      "Market Value": "2879969.34",
-      "Shares Held": "2935000",
+      "Weight": "0.08982142",
+      "Market Value": "2929781.68",
+      "Shares Held": "2985000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Ardagh Metal Packaging Finance Usa Llc 4.00 09/01/2029",
+      "Ticker": "-",
+      "Identifier": "03969YAB4",
+      "Weight": "0.08974931",
+      "Market Value": "2927429.82",
+      "Shares Held": "3076000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "PG&E Corp 5.00 07/01/2028",
       "Ticker": "-",
       "Identifier": "69331CAH1",
-      "Weight": "0.08863332",
-      "Market Value": "2874803.42",
-      "Shares Held": "2932000",
+      "Weight": "0.08974895",
+      "Market Value": "2927418.07",
+      "Shares Held": "2982000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Alliant Holdings Intermediate Llc 6.5 10/01/2031",
+      "Name": "Nrg Energy Inc 6.125 05/15/2036",
       "Ticker": "-",
-      "Identifier": "01883LAG8",
-      "Weight": "0.08858473",
-      "Market Value": "2873227.15",
+      "Identifier": "629377DG4",
+      "Weight": "0.08972837",
+      "Market Value": "2926746.64",
+      "Shares Held": "3076000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Vital Energy Inc 7.875 04/15/2032",
+      "Ticker": "-",
+      "Identifier": "516806AK2",
+      "Weight": "0.08972463",
+      "Market Value": "2926624.58",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Performance Food Group Inc 6.125 09/15/2032",
+      "Name": "Boyd Gaming Corp 4.75 12/01/2027",
       "Ticker": "-",
-      "Identifier": "71376LAF7",
-      "Weight": "0.08853411",
-      "Market Value": "2871585.53",
-      "Shares Held": "2905000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Iliad Holding SAS 8.5 4/15/2031",
-      "Ticker": "-",
-      "Identifier": "449691AF1",
-      "Weight": "0.08849997",
-      "Market Value": "2870478.04",
-      "Shares Held": "2783000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Hilton Domestic Operating Company Inc 5.875 03/15/2033",
-      "Ticker": "-",
-      "Identifier": "432833AR2",
-      "Weight": "0.08842956",
-      "Market Value": "2868194.25",
-      "Shares Held": "2929000",
+      "Identifier": "103304BU4",
+      "Weight": "0.08966066",
+      "Market Value": "2924538.25",
+      "Shares Held": "2940000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "DISH DBS Corp 7.375 07/01/2028",
       "Ticker": "-",
       "Identifier": "25470XBB0",
-      "Weight": "0.08836646",
-      "Market Value": "2866147.67",
+      "Weight": "0.08958649",
+      "Market Value": "2922119.01",
+      "Shares Held": "2977000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Venture Global Calcasieu Pass LLC 6.25 1/15/2030",
+      "Ticker": "-",
+      "Identifier": "92328MAE3",
+      "Weight": "0.08957619",
+      "Market Value": "2921782.83",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Davita Inc 6.75 07/15/2033",
+      "Ticker": "-",
+      "Identifier": "23918KAY4",
+      "Weight": "0.08956852",
+      "Market Value": "2921532.81",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Studio City Finance Ltd 5 01/15/2029",
+      "Ticker": "-",
+      "Identifier": "86389QAG7",
+      "Weight": "0.0894378",
+      "Market Value": "2917268.94",
+      "Shares Held": "3222000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "FMC Corp 8.0 06/01/2031",
+      "Ticker": "-",
+      "Identifier": "302491BA2",
+      "Weight": "0.08941204",
+      "Market Value": "2916428.54",
+      "Shares Held": "3515000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Darling Ingredients Inc 6.00 06/15/2030",
+      "Ticker": "-",
+      "Identifier": "237266AJ0",
+      "Weight": "0.08934568",
+      "Market Value": "2914264.2",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Hilton Domestic Operating Company Inc 5.875 03/15/2033",
+      "Ticker": "-",
+      "Identifier": "432833AR2",
+      "Weight": "0.08924844",
+      "Market Value": "2911092.5",
+      "Shares Held": "2979000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Howden UK Refinance Plc 7.25 2/15/2031",
+      "Ticker": "-",
+      "Identifier": "44287GAA4",
+      "Weight": "0.08912868",
+      "Market Value": "2907185.97",
       "Shares Held": "2927000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "AAR Corp 7.125 11/15/2031",
+      "Name": "ESAB Corp. 5.625 04/01/2031",
       "Ticker": "-",
-      "Identifier": "000361AT2",
-      "Weight": "0.088329",
-      "Market Value": "2864932.86",
-      "Shares Held": "2798000",
+      "Identifier": "29605JAB2",
+      "Weight": "0.08905167",
+      "Market Value": "2904674.25",
+      "Shares Held": "2979000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Sunoco Lp 6.25 07/01/2033",
+      "Name": "Advance Auto Parts Inc 7.00 08/01/2030",
       "Ticker": "-",
-      "Identifier": "86765KAD1",
-      "Weight": "0.08821391",
-      "Market Value": "2861199.8",
+      "Identifier": "00751YAK2",
+      "Weight": "0.08897893",
+      "Market Value": "2902301.53",
+      "Shares Held": "2906000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "AAR Corp 7.375 11/15/2034",
+      "Ticker": "-",
+      "Identifier": "000361AU9",
+      "Weight": "0.08885833",
+      "Market Value": "2898367.77",
+      "Shares Held": "2812000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Performance Food Group Inc 6.125 09/15/2032",
+      "Ticker": "-",
+      "Identifier": "71376LAF7",
+      "Weight": "0.08867891",
+      "Market Value": "2892515.54",
+      "Shares Held": "2925000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Post Holdings Inc 6.25 02/15/2032",
+      "Ticker": "-",
+      "Identifier": "737446AU8",
+      "Weight": "0.08863115",
+      "Market Value": "2890957.56",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Standard Building Soluti 6.5 08/15/2032",
+      "Ticker": "-",
+      "Identifier": "853191AA2",
+      "Weight": "0.08861324",
+      "Market Value": "2890373.58",
+      "Shares Held": "2952000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Kodiak Gas Services Llc 5.875 4/1/2031",
+      "Ticker": "-",
+      "Identifier": "50012LAF1",
+      "Weight": "0.08824917",
+      "Market Value": "2878498.37",
+      "Shares Held": "2979000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Alliant Holdings Intermediate Llc 6.5 10/01/2031",
+      "Ticker": "-",
+      "Identifier": "01883LAG8",
+      "Weight": "0.08821016",
+      "Market Value": "2877226.06",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
@@ -692,8 +692,80 @@
       "Name": "Alpha Generation Llc 6.75 10/15/2032",
       "Ticker": "-",
       "Identifier": "02073LAA9",
-      "Weight": "0.08818",
-      "Market Value": "2860099.96",
+      "Weight": "0.08809171",
+      "Market Value": "2873362.47",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Iliad Holding SAS 8.5 4/15/2031",
+      "Ticker": "-",
+      "Identifier": "449691AF1",
+      "Weight": "0.08808997",
+      "Market Value": "2873305.57",
+      "Shares Held": "2783000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Coreweave Inc 9.625 07/15/2032",
+      "Ticker": "-",
+      "Identifier": "21873SAK4",
+      "Weight": "0.08808959",
+      "Market Value": "2873293.16",
+      "Shares Held": "3662000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "TRANSOCEAN INC 8.5 5/15/2031",
+      "Ticker": "-",
+      "Identifier": "893830BZ1",
+      "Weight": "0.08803985",
+      "Market Value": "2871670.86",
+      "Shares Held": "2820000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "AAR Corp 7.125 11/15/2031",
+      "Ticker": "-",
+      "Identifier": "000361AT2",
+      "Weight": "0.08796704",
+      "Market Value": "2869295.84",
+      "Shares Held": "2798000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "SM Energy Co. 6.625 04/15/2034",
+      "Ticker": "-",
+      "Identifier": "78454LAZ3",
+      "Weight": "0.08787013",
+      "Market Value": "2866134.88",
+      "Shares Held": "2967000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Hilcorp Energy I Lp 7.25 02/15/2035",
+      "Ticker": "-",
+      "Identifier": "431318BG8",
+      "Weight": "0.08784274",
+      "Market Value": "2865241.61",
+      "Shares Held": "2952000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Sunoco Lp 6.25 07/01/2033",
+      "Ticker": "-",
+      "Identifier": "86765KAD1",
+      "Weight": "0.08783055",
+      "Market Value": "2864843.77",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Crescent Energy Finance 7.375 1/15/2033",
+      "Ticker": "-",
+      "Identifier": "45344LAE3",
+      "Weight": "0.08765622",
+      "Market Value": "2859157.7",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
@@ -701,152 +773,26 @@
       "Name": "Hilton Domestic Operating Co. Inc. 5.5 9/15/2031",
       "Ticker": "-",
       "Identifier": "432833AU5",
-      "Weight": "0.08804425",
-      "Market Value": "2855697.09",
+      "Weight": "0.08746414",
+      "Market Value": "2852892.51",
       "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "SM Energy Co. 6.625 04/15/2034",
-      "Ticker": "-",
-      "Identifier": "78454LAZ3",
-      "Weight": "0.08790518",
-      "Market Value": "2851186.39",
-      "Shares Held": "2967000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Standard Industries Inc 3.375 01/15/2031",
-      "Ticker": "-",
-      "Identifier": "853496AH0",
-      "Weight": "0.08790476",
-      "Market Value": "2851172.61",
-      "Shares Held": "3222000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "ESAB Corp. 5.625 04/01/2031",
-      "Ticker": "-",
-      "Identifier": "29605JAB2",
-      "Weight": "0.08789009",
-      "Market Value": "2850696.7",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Hilton Domestic Operating Co Inc 4.875 01/15/2030",
-      "Ticker": "-",
-      "Identifier": "432833AF8",
-      "Weight": "0.08782817",
-      "Market Value": "2848688.59",
-      "Shares Held": "2942000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "TRANSOCEAN INC 8.5 5/15/2031",
-      "Ticker": "-",
-      "Identifier": "893830BZ1",
-      "Weight": "0.08774043",
-      "Market Value": "2845842.48",
-      "Shares Held": "2820000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Crescent Energy Finance 7.375 1/15/2033",
-      "Ticker": "-",
-      "Identifier": "45344LAE3",
-      "Weight": "0.08770401",
-      "Market Value": "2844661.5",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Focus Financial Partners Llc 6.75 09/15/2031",
-      "Ticker": "-",
-      "Identifier": "34417VAA5",
-      "Weight": "0.08769758",
-      "Market Value": "2844452.89",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Advance Auto Parts Inc 7.00 08/01/2030",
-      "Ticker": "-",
-      "Identifier": "00751YAK2",
-      "Weight": "0.08766997",
-      "Market Value": "2843557.26",
-      "Shares Held": "2856000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Qnity Electronics Inc 5.75 08/15/2032",
       "Ticker": "-",
       "Identifier": "74743LAA8",
-      "Weight": "0.08766274",
-      "Market Value": "2843322.65",
+      "Weight": "0.08740703",
+      "Market Value": "2851029.43",
       "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "United Airlines Holdings 5.375 03/01/2031",
-      "Ticker": "-",
-      "Identifier": "910047AL3",
-      "Weight": "0.08765818",
-      "Market Value": "2843174.73",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Hilcorp Energy I Lp 7.25 02/15/2035",
-      "Ticker": "-",
-      "Identifier": "431318BG8",
-      "Weight": "0.08765454",
-      "Market Value": "2843056.74",
-      "Shares Held": "2952000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Softbank Group Corp 8.625 4/1/2030",
-      "Ticker": "-",
-      "Identifier": "83408KAA7",
-      "Weight": "0.08763485",
-      "Market Value": "2842418.29",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "First Quantum Minerals Ltd 8 03/01/2033",
-      "Ticker": "-",
-      "Identifier": "335934AW5",
-      "Weight": "0.08759222",
-      "Market Value": "2841035.47",
-      "Shares Held": "2851000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Harvest Midstream I Lp 6.75 05/15/2034",
-      "Ticker": "-",
-      "Identifier": "417558AD5",
-      "Weight": "0.08754266",
-      "Market Value": "2839427.96",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Nationstar Mortgage Holdings 7.125 02/01/2032",
-      "Ticker": "-",
-      "Identifier": "77311WAD3",
-      "Weight": "0.08736345",
-      "Market Value": "2833615.23",
-      "Shares Held": "2799000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Gaia Purchaser Inc 7.625 07/15/2033",
       "Ticker": "-",
       "Identifier": "36276MAA0",
-      "Weight": "0.0872346",
-      "Market Value": "2829436.19",
+      "Weight": "0.08734015",
+      "Market Value": "2848848.13",
       "Shares Held": "2902000",
       "Asset Category": "Fixed Income"
     },
@@ -854,44 +800,71 @@
       "Name": "Nexstar Broadcasting Inc 4.75 11/01/2028",
       "Ticker": "-",
       "Identifier": "65336YAN3",
-      "Weight": "0.08721126",
-      "Market Value": "2828678.94",
-      "Shares Held": "2902000",
+      "Weight": "0.08733476",
+      "Market Value": "2848672.41",
+      "Shares Held": "2922000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Light & Wonder Intl Inc 6.25 10/01/2033",
+      "Name": "Hilton Domestic Operating Co Inc 4.875 01/15/2030",
       "Ticker": "-",
-      "Identifier": "531968AB1",
-      "Weight": "0.08719253",
-      "Market Value": "2828071.64",
+      "Identifier": "432833AF8",
+      "Weight": "0.0873223",
+      "Market Value": "2848265.82",
+      "Shares Held": "2942000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Focus Financial Partners Llc 6.75 09/15/2031",
+      "Ticker": "-",
+      "Identifier": "34417VAA5",
+      "Weight": "0.08720537",
+      "Market Value": "2844451.78",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Cox Asset Mexico, S.A. de C.V. 7.125 01/08/2032",
+      "Name": "Harvest Midstream I Lp 6.75 05/15/2034",
       "Ticker": "-",
-      "Identifier": "22389AAA0",
-      "Weight": "0.087133",
-      "Market Value": "2826140.68",
-      "Shares Held": "2902000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Kodiak Gas Services Llc 5.875 4/1/2031",
-      "Ticker": "-",
-      "Identifier": "50012LAF1",
-      "Weight": "0.08704884",
-      "Market Value": "2823411.01",
+      "Identifier": "417558AD5",
+      "Weight": "0.08716791",
+      "Market Value": "2843230.03",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Iron Mountain Inc 4.875 09/15/2029",
+      "Name": "First Quantum Minerals Ltd 8 03/01/2033",
       "Ticker": "-",
-      "Identifier": "46284VAF8",
-      "Weight": "0.08699945",
-      "Market Value": "2821809.14",
+      "Identifier": "335934AW5",
+      "Weight": "0.08716029",
+      "Market Value": "2842981.56",
+      "Shares Held": "2851000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Standard Industries Inc 3.375 01/15/2031",
+      "Ticker": "-",
+      "Identifier": "853496AH0",
+      "Weight": "0.08708469",
+      "Market Value": "2840515.52",
+      "Shares Held": "3222000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Sunoco Lp 5.625 3/15/2031",
+      "Ticker": "-",
+      "Identifier": "86765KAF6",
+      "Weight": "0.08706384",
+      "Market Value": "2839835.41",
+      "Shares Held": "2922000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "United Airlines Holdings 5.375 03/01/2031",
+      "Ticker": "-",
+      "Identifier": "910047AL3",
+      "Weight": "0.08704303",
+      "Market Value": "2839156.73",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
@@ -899,8 +872,71 @@
       "Name": "Nissan Motor Co Ltd 7.50 07/17/2030",
       "Ticker": "-",
       "Identifier": "654922AB9",
-      "Weight": "0.08697436",
-      "Market Value": "2820995.41",
+      "Weight": "0.08694788",
+      "Market Value": "2836053.21",
+      "Shares Held": "2949000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Sesi Llc 7.875 9/30/2030",
+      "Ticker": "-",
+      "Identifier": "78412FAX2",
+      "Weight": "0.0868999",
+      "Market Value": "2834487.95",
+      "Shares Held": "2856000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Light & Wonder Intl Inc 6.25 10/01/2033",
+      "Ticker": "-",
+      "Identifier": "531968AB1",
+      "Weight": "0.08682228",
+      "Market Value": "2831956.2",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Nationstar Mortgage Holdings 7.125 02/01/2032",
+      "Ticker": "-",
+      "Identifier": "77311WAD3",
+      "Weight": "0.08680947",
+      "Market Value": "2831538.38",
+      "Shares Held": "2799000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "PG&E Corp 5.25 07/01/2030",
+      "Ticker": "-",
+      "Identifier": "69331CAJ7",
+      "Weight": "0.08667118",
+      "Market Value": "2827027.74",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Solstice Advanced Materi 5.625 9/30/2033",
+      "Ticker": "-",
+      "Identifier": "83443QAA1",
+      "Weight": "0.08664273",
+      "Market Value": "2826099.76",
+      "Shares Held": "2935000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Cox Asset Mexico, S.A. de C.V. 7.125 01/08/2032",
+      "Ticker": "-",
+      "Identifier": "22389AAA0",
+      "Weight": "0.08663779",
+      "Market Value": "2825938.7",
+      "Shares Held": "2902000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Iron Mountain Inc 4.875 09/15/2029",
+      "Ticker": "-",
+      "Identifier": "46284VAF8",
+      "Weight": "0.08660333",
+      "Market Value": "2824814.59",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
@@ -908,143 +944,98 @@
       "Name": "Block Inc 6.00 08/15/2033",
       "Ticker": "-",
       "Identifier": "852234AU7",
-      "Weight": "0.08696131",
-      "Market Value": "2820571.93",
+      "Weight": "0.08651639",
+      "Market Value": "2821978.79",
       "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "PG&E Corp 5.25 07/01/2030",
-      "Ticker": "-",
-      "Identifier": "69331CAJ7",
-      "Weight": "0.08695658",
-      "Market Value": "2820418.75",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sesi Llc 7.875 9/30/2030",
-      "Ticker": "-",
-      "Identifier": "78412FAX2",
-      "Weight": "0.08691357",
-      "Market Value": "2819023.74",
-      "Shares Held": "2856000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Solstice Advanced Materi 5.625 9/30/2033",
-      "Ticker": "-",
-      "Identifier": "83443QAA1",
-      "Weight": "0.08687161",
-      "Market Value": "2817662.6",
-      "Shares Held": "2935000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Coreweave Inc 9.625 07/15/2032",
-      "Ticker": "-",
-      "Identifier": "21873SAK4",
-      "Weight": "0.08680777",
-      "Market Value": "2815592.05",
-      "Shares Held": "3662000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sunoco Lp 5.625 3/15/2031",
-      "Ticker": "-",
-      "Identifier": "86765KAF6",
-      "Weight": "0.08678308",
-      "Market Value": "2814791.13",
-      "Shares Held": "2902000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "FTAI Aviation Investors 7.125 11/15/2034",
       "Ticker": "-",
       "Identifier": "30347LAA0",
-      "Weight": "0.08672902",
-      "Market Value": "2813037.74",
+      "Weight": "0.08635582",
+      "Market Value": "2816741.39",
       "Shares Held": "2791000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Hilton Domestic Operating Company Inc 5.75 09/15/2033",
-      "Ticker": "-",
-      "Identifier": "432833AS0",
-      "Weight": "0.08668337",
-      "Market Value": "2811557.05",
-      "Shares Held": "2902000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "LCM Investments Holdings II LLC 4.875 05/01/2029",
-      "Ticker": "-",
-      "Identifier": "50190EAA2",
-      "Weight": "0.08667362",
-      "Market Value": "2811240.73",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "GFL Environmental Hol 5.5 02/01/2034",
-      "Ticker": "-",
-      "Identifier": "36273TAA8",
-      "Weight": "0.08655675",
-      "Market Value": "2807450.09",
-      "Shares Held": "3006000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "First Quantum Minerals Ltd 7.25 02/15/2034",
-      "Ticker": "-",
-      "Identifier": "335934AX3",
-      "Weight": "0.08651839",
-      "Market Value": "2806205.85",
-      "Shares Held": "2902000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Advance Auto Parts Inc 7.38 08/01/2033",
       "Ticker": "-",
       "Identifier": "00751YAL0",
-      "Weight": "0.08646255",
-      "Market Value": "2804394.94",
+      "Weight": "0.08635285",
+      "Market Value": "2816644.32",
       "Shares Held": "2856000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Commercial Metals Co 5.75 11/15/2033",
+      "Name": "LCM Investments Holdings II LLC 4.875 05/01/2029",
       "Ticker": "-",
-      "Identifier": "201723AS2",
-      "Weight": "0.08642007",
-      "Market Value": "2803016.91",
+      "Identifier": "50190EAA2",
+      "Weight": "0.08630612",
+      "Market Value": "2815120.07",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Commercial Metals Co 6.0 12/15/2035",
+      "Name": "First Quantum Minerals Ltd 7.25 02/15/2034",
       "Ticker": "-",
-      "Identifier": "201723AV5",
-      "Weight": "0.08635971",
-      "Market Value": "2801059.2",
-      "Shares Held": "2929000",
+      "Identifier": "335934AX3",
+      "Weight": "0.08616517",
+      "Market Value": "2810522.87",
+      "Shares Held": "2902000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Hilton Domestic Operating Company Inc 5.75 09/15/2033",
+      "Ticker": "-",
+      "Identifier": "432833AS0",
+      "Weight": "0.08616239",
+      "Market Value": "2810432.09",
+      "Shares Held": "2902000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "GFL Environmental Hol 5.5 02/01/2034",
+      "Ticker": "-",
+      "Identifier": "36273TAA8",
+      "Weight": "0.08605718",
+      "Market Value": "2807000.34",
+      "Shares Held": "3006000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Arches Buyer Inc 9.00 08/15/2031",
       "Ticker": "-",
       "Identifier": "039524AF0",
-      "Weight": "0.08634228",
-      "Market Value": "2800493.94",
+      "Weight": "0.08602041",
+      "Market Value": "2805801.12",
       "Shares Held": "2783000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Commercial Metals Co 6.0 12/15/2035",
+      "Ticker": "-",
+      "Identifier": "201723AV5",
+      "Weight": "0.08598983",
+      "Market Value": "2804803.66",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Commercial Metals Co 5.75 11/15/2033",
+      "Ticker": "-",
+      "Identifier": "201723AS2",
+      "Weight": "0.08590172",
+      "Market Value": "2801929.44",
+      "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Yum! Brands Inc 5.375 04/01/2032",
       "Ticker": "-",
       "Identifier": "988498AR2",
-      "Weight": "0.08625743",
-      "Market Value": "2797741.88",
+      "Weight": "0.08584983",
+      "Market Value": "2800237.02",
       "Shares Held": "2902000",
       "Asset Category": "Fixed Income"
     },
@@ -1052,17 +1043,26 @@
       "Name": "ADT Security Corp 4.125 08/01/2029",
       "Ticker": "-",
       "Identifier": "00109LAA1",
-      "Weight": "0.08614788",
-      "Market Value": "2794188.44",
+      "Weight": "0.08580251",
+      "Market Value": "2798693.4",
       "Shares Held": "2952000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Yum! Brands Inc 3.625 03/15/2031",
+      "Ticker": "-",
+      "Identifier": "988498AN1",
+      "Weight": "0.08571887",
+      "Market Value": "2795965.28",
+      "Shares Held": "3077000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Acrisure Llc / Fin Inc 7.5 11/6/2030",
       "Ticker": "-",
       "Identifier": "00489LAL7",
-      "Weight": "0.0860173",
-      "Market Value": "2789953.32",
+      "Weight": "0.08563049",
+      "Market Value": "2793082.53",
       "Shares Held": "3222000",
       "Asset Category": "Fixed Income"
     },
@@ -1070,116 +1070,143 @@
       "Name": "Cox Asset Mexico, S.A. de C.V. 7.75 05/08/2036",
       "Ticker": "-",
       "Identifier": "22389AAB8",
-      "Weight": "0.08589677",
-      "Market Value": "2786044.03",
+      "Weight": "0.08537021",
+      "Market Value": "2784592.91",
       "Shares Held": "2899000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Photo Holdings Llc 12 7.00/1/2031",
-      "Ticker": "-",
-      "Identifier": "71924PAA6",
-      "Weight": "0.08586741",
-      "Market Value": "2785091.66",
-      "Shares Held": "3369000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Yum! Brands Inc 3.625 03/15/2031",
-      "Ticker": "-",
-      "Identifier": "988498AN1",
-      "Weight": "0.08568085",
-      "Market Value": "2779040.44",
-      "Shares Held": "3057000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Pattern Energy Op Lp/Pat 7 9/15/2031",
       "Ticker": "-",
       "Identifier": "70339PAC3",
-      "Weight": "0.08563292",
-      "Market Value": "2777485.94",
+      "Weight": "0.08531941",
+      "Market Value": "2782935.8",
       "Shares Held": "2740000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Us Acute Care Solutions Llc 9.75 05/15/2029",
-      "Ticker": "-",
-      "Identifier": "90367UAD3",
-      "Weight": "0.08536848",
-      "Market Value": "2768908.77",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Performance Food Group Inc 4.25 01/08/2029",
-      "Ticker": "-",
-      "Identifier": "71376LAE0",
-      "Weight": "0.08520734",
-      "Market Value": "2763682.37",
-      "Shares Held": "2886000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Xplr Infrastructure Operating Partners Lp 8.625 03/15/2033",
-      "Ticker": "-",
-      "Identifier": "98380MAB1",
-      "Weight": "0.0851339",
-      "Market Value": "2761300.3",
-      "Shares Held": "2710000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sable International Finance Ltd 7.125 10/15/2032",
-      "Ticker": "-",
-      "Identifier": "785712AK6",
-      "Weight": "0.0850712",
-      "Market Value": "2759266.59",
-      "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Hilton Domestic Operatin 5.5 03/31/2034",
       "Ticker": "-",
       "Identifier": "432833AT8",
-      "Weight": "0.08506104",
-      "Market Value": "2758937.2",
-      "Shares Held": "2902000",
+      "Weight": "0.08510541",
+      "Market Value": "2775955.81",
+      "Shares Held": "2922000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "United Airlines Holdings 4.875 03/01/2029",
+      "Name": "Csc Holdings Llc 11.75 01/31/2029",
       "Ticker": "-",
-      "Identifier": "910047AM1",
-      "Weight": "0.08488906",
-      "Market Value": "2753359.05",
-      "Shares Held": "2829000",
+      "Identifier": "126307BN6",
+      "Weight": "0.08504775",
+      "Market Value": "2774075",
+      "Shares Held": "5998000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Us Acute Care Solutions Llc 9.75 05/15/2029",
+      "Ticker": "-",
+      "Identifier": "90367UAD3",
+      "Weight": "0.08482432",
+      "Market Value": "2766787",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Xplr Infrastructure Operating Partners Lp 8.625 03/15/2033",
+      "Ticker": "-",
+      "Identifier": "98380MAB1",
+      "Weight": "0.08481754",
+      "Market Value": "2766565.83",
+      "Shares Held": "2710000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Performance Food Group Inc 4.25 01/08/2029",
+      "Ticker": "-",
+      "Identifier": "71376LAE0",
+      "Weight": "0.08478414",
+      "Market Value": "2765476.6",
+      "Shares Held": "2886000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Allied Universal Holdco LLC 6.00 06/01/2029",
       "Ticker": "-",
       "Identifier": "019576AC1",
-      "Weight": "0.08488853",
-      "Market Value": "2753341.68",
+      "Weight": "0.0845254",
+      "Market Value": "2757037.1",
       "Shares Held": "2812000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "United Airlines Holdings 4.875 03/01/2029",
+      "Ticker": "-",
+      "Identifier": "910047AM1",
+      "Weight": "0.08449913",
+      "Market Value": "2756180.13",
+      "Shares Held": "2829000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Fertitta Entertainment LLC 4.625 01/15/2029",
       "Ticker": "-",
       "Identifier": "31556TAA7",
-      "Weight": "0.08475603",
-      "Market Value": "2749044.1",
+      "Weight": "0.08444661",
+      "Market Value": "2754466.85",
       "Shares Held": "2880000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "VMED O2 UK Financing 4.75 15/07/2031",
+      "Ticker": "-",
+      "Identifier": "92858RAB6",
+      "Weight": "0.08442579",
+      "Market Value": "2753787.78",
+      "Shares Held": "4141000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "US Gray Escrow II Inc 5.375 11/15/2031",
+      "Ticker": "-",
+      "Identifier": "389286AA3",
+      "Weight": "0.08441263",
+      "Market Value": "2753358.78",
+      "Shares Held": "3510000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Univision Communications Inc 4.50 05/01/2029",
+      "Ticker": "-",
+      "Identifier": "914906AV4",
+      "Weight": "0.08435647",
+      "Market Value": "2751526.79",
+      "Shares Held": "3044000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Onemain Finance Corp 6.75 09/15/2033",
+      "Ticker": "-",
+      "Identifier": "682691AN0",
+      "Weight": "0.08435107",
+      "Market Value": "2751350.58",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Altice Financing SA 5.75 15/08/2029",
+      "Ticker": "-",
+      "Identifier": "02154CAH6",
+      "Weight": "0.08434433",
+      "Market Value": "2751130.7",
+      "Shares Held": "6005000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "NRG Energy Inc 3.625 02/15/2031",
       "Ticker": "-",
       "Identifier": "629377CR1",
-      "Weight": "0.08463785",
-      "Market Value": "2745211.18",
+      "Weight": "0.08428197",
+      "Market Value": "2749096.85",
       "Shares Held": "3023000",
       "Asset Category": "Fixed Income"
     },
@@ -1187,80 +1214,71 @@
       "Name": "Bausch Health Cos Inc 11.00 9/30/2028",
       "Ticker": "-",
       "Identifier": "071734AQ0",
-      "Weight": "0.08457957",
-      "Market Value": "2743320.78",
+      "Weight": "0.08422157",
+      "Market Value": "2747126.65",
       "Shares Held": "2582000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Onemain Finance Corp 6.75 09/15/2033",
+      "Name": "Photo Holdings Llc 12 7.00/1/2031",
       "Ticker": "-",
-      "Identifier": "682691AN0",
-      "Weight": "0.08445731",
-      "Market Value": "2739355.45",
+      "Identifier": "71924PAA6",
+      "Weight": "0.08417322",
+      "Market Value": "2745549.71",
+      "Shares Held": "3369000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Sable International Finance Ltd 7.125 10/15/2032",
+      "Ticker": "-",
+      "Identifier": "785712AK6",
+      "Weight": "0.08393566",
+      "Market Value": "2737801.03",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "VMED O2 UK Financing 4.75 15/07/2031",
+      "Name": "FMG Resources August 2006 Pty Ltd 4.375 04/01/2031",
       "Ticker": "-",
-      "Identifier": "92858RAB6",
-      "Weight": "0.08431418",
-      "Market Value": "2734712.89",
-      "Shares Held": "4101000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Univision Communications Inc 4.50 05/01/2029",
-      "Ticker": "-",
-      "Identifier": "914906AV4",
-      "Weight": "0.08422421",
-      "Market Value": "2731794.88",
-      "Shares Held": "3044000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "US Gray Escrow II Inc 5.375 11/15/2031",
-      "Ticker": "-",
-      "Identifier": "389286AA3",
-      "Weight": "0.0840528",
-      "Market Value": "2726235.25",
-      "Shares Held": "3510000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Altice Financing SA 5.75 15/08/2029",
-      "Ticker": "-",
-      "Identifier": "02154CAH6",
-      "Weight": "0.08386226",
-      "Market Value": "2720054.83",
-      "Shares Held": "6005000",
+      "Identifier": "30251GBC0",
+      "Weight": "0.08376942",
+      "Market Value": "2732378.49",
+      "Shares Held": "3002000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Albertsons Companies Inc 4.875 02/15/2030",
       "Ticker": "-",
       "Identifier": "013092AE1",
-      "Weight": "0.08376247",
-      "Market Value": "2716818.16",
+      "Weight": "0.08316042",
+      "Market Value": "2712514.2",
       "Shares Held": "2902000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "SE Cosmos LLC 8.875 5/1/2031",
+      "Ticker": "-",
+      "Identifier": "78438PAA0",
+      "Weight": "0.08309829",
+      "Market Value": "2710487.76",
+      "Shares Held": "2927000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Builders Firstsource Inc 6.375 03/01/2034",
       "Ticker": "-",
       "Identifier": "12008RAS6",
-      "Weight": "0.08347919",
-      "Market Value": "2707630.05",
-      "Shares Held": "2899000",
+      "Weight": "0.08307888",
+      "Market Value": "2709854.68",
+      "Shares Held": "2949000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Gen Digital Inc 6.25 01/02/1900",
       "Ticker": "-",
       "Identifier": "668771AM0",
-      "Weight": "0.08331574",
-      "Market Value": "2702328.62",
+      "Weight": "0.08292441",
+      "Market Value": "2704816.18",
       "Shares Held": "2783000",
       "Asset Category": "Fixed Income"
     },
@@ -1268,323 +1286,332 @@
       "Name": "Nrg Energy Inc 6.25 11/01/2034",
       "Ticker": "-",
       "Identifier": "629377CX8",
-      "Weight": "0.08326353",
-      "Market Value": "2700635.45",
+      "Weight": "0.08281427",
+      "Market Value": "2701223.66",
       "Shares Held": "2783000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Lamb Weston Holdings Inc 4.125 01/31/2030",
-      "Ticker": "-",
-      "Identifier": "513272AD6",
-      "Weight": "0.08285488",
-      "Market Value": "2687380.71",
-      "Shares Held": "2842000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Jefferies Finance LLC 5.00 15/08/2028",
-      "Ticker": "-",
-      "Identifier": "47232MAF9",
-      "Weight": "0.08255791",
-      "Market Value": "2677748.51",
-      "Shares Held": "2797000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Clear Channel Outdoor Holdings Inc 7.50 03/15/2033",
-      "Ticker": "-",
-      "Identifier": "18453HAH9",
-      "Weight": "0.08254704",
-      "Market Value": "2677396.2",
-      "Shares Held": "2637000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Coinbase Global Inc 3.375 10/1/2028",
       "Ticker": "-",
       "Identifier": "19260QAC1",
-      "Weight": "0.08239201",
-      "Market Value": "2672367.67",
+      "Weight": "0.08251116",
+      "Market Value": "2691336.84",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Arches Buyer Inc 4.25 06/01/2028",
+      "Name": "Clear Channel Outdoor Holdings Inc 7.50 03/15/2033",
       "Ticker": "-",
-      "Identifier": "039524AA1",
-      "Weight": "0.0823265",
-      "Market Value": "2670243.05",
-      "Shares Held": "2763000",
+      "Identifier": "18453HAH9",
+      "Weight": "0.08227173",
+      "Market Value": "2683527.23",
+      "Shares Held": "2637000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Lamb Weston Holdings Inc 4.125 01/31/2030",
+      "Ticker": "-",
+      "Identifier": "513272AD6",
+      "Weight": "0.08227103",
+      "Market Value": "2683504.27",
+      "Shares Held": "2842000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "NGL ENERGY PARTNERS LP 8.125 2/15/2029",
       "Ticker": "-",
       "Identifier": "62922LAC2",
-      "Weight": "0.08224249",
-      "Market Value": "2667518",
+      "Weight": "0.08217141",
+      "Market Value": "2680254.71",
       "Shares Held": "2637000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Fair Isaac Corporation 6.25 09/15/2034",
+      "Name": "Jefferies Finance LLC 5.00 15/08/2028",
       "Ticker": "-",
-      "Identifier": "303250AJ3",
-      "Weight": "0.08204329",
-      "Market Value": "2661057.22",
-      "Shares Held": "2929000",
+      "Identifier": "47232MAF9",
+      "Weight": "0.08213823",
+      "Market Value": "2679172.74",
+      "Shares Held": "2797000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Allison Transmission Inc 3.75 01/30/2031",
       "Ticker": "-",
       "Identifier": "019736AG2",
-      "Weight": "0.08189583",
-      "Market Value": "2656274.31",
-      "Shares Held": "2902000",
+      "Weight": "0.08202093",
+      "Market Value": "2675346.68",
+      "Shares Held": "2922000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Ziggo Bv 4.875 01/15/2030",
+      "Name": "Arches Buyer Inc 4.25 06/01/2028",
       "Ticker": "-",
-      "Identifier": "98955DAA8",
-      "Weight": "0.08156417",
-      "Market Value": "2645516.96",
-      "Shares Held": "2903000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Wesco Distribution Inc 6.375 03/15/2029",
-      "Ticker": "-",
-      "Identifier": "95081QAQ7",
-      "Weight": "0.08142048",
-      "Market Value": "2640856.3",
-      "Shares Held": "2634000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "VMED O2 UK Financing I Plc 4.25 01/31/2031",
-      "Ticker": "-",
-      "Identifier": "92858RAA8",
-      "Weight": "0.08120157",
-      "Market Value": "2633756.13",
-      "Shares Held": "3947000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "FMG Resources August 2006 Pty Ltd 4.375 04/01/2031",
-      "Ticker": "-",
-      "Identifier": "30251GBC0",
-      "Weight": "0.08110298",
-      "Market Value": "2630558.41",
-      "Shares Held": "2902000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "CSC Holdings LLC 6.50 02/01/2029",
-      "Ticker": "-",
-      "Identifier": "126307AZ0",
-      "Weight": "0.08104316",
-      "Market Value": "2628618.03",
-      "Shares Held": "5127000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "SE Cosmos LLC 8.875 5/1/2031",
-      "Ticker": "-",
-      "Identifier": "78438PAA0",
-      "Weight": "0.08100575",
-      "Market Value": "2627404.57",
-      "Shares Held": "2927000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Cleveland-Cliffs Inc 6.875 11/01/2029",
-      "Ticker": "-",
-      "Identifier": "185899AQ4",
-      "Weight": "0.08090936",
-      "Market Value": "2624278.24",
-      "Shares Held": "2636000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Rocket Companies Inc 6.125 08/01/2031",
-      "Ticker": "-",
-      "Identifier": "77311WAE1",
-      "Weight": "0.08086762",
-      "Market Value": "2622924.39",
-      "Shares Held": "2636000",
+      "Identifier": "039524AA1",
+      "Weight": "0.08198052",
+      "Market Value": "2674028.36",
+      "Shares Held": "2763000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Post Holdings Inc 4.50 09/15/2031",
       "Ticker": "-",
       "Identifier": "737446AR5",
-      "Weight": "0.08074669",
-      "Market Value": "2619002.09",
-      "Shares Held": "2873000",
+      "Weight": "0.08183369",
+      "Market Value": "2669239.17",
+      "Shares Held": "2923000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Nrg Energy Inc 6 02/01/2033",
+      "Name": "Fair Isaac Corporation 6.25 09/15/2034",
       "Ticker": "-",
-      "Identifier": "629377CW0",
-      "Weight": "0.0806361",
-      "Market Value": "2615415.21",
-      "Shares Held": "2684000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Cooper-Standard Automotive Inc 9.25 03/01/2031",
-      "Ticker": "-",
-      "Identifier": "216762AK0",
-      "Weight": "0.08063247",
-      "Market Value": "2615297.4",
-      "Shares Held": "3222000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Block Inc 3.5 6/1/2031",
-      "Ticker": "-",
-      "Identifier": "852234AP8",
-      "Weight": "0.08053157",
-      "Market Value": "2612024.79",
+      "Identifier": "303250AJ3",
+      "Weight": "0.08138523",
+      "Market Value": "2654611.46",
       "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Comstock Resources Inc 5.875 15/01/2030",
+      "Name": "VMED O2 UK Financing I Plc 4.25 01/31/2031",
       "Ticker": "-",
-      "Identifier": "205768AT1",
-      "Weight": "0.08046976",
-      "Market Value": "2610019.83",
-      "Shares Held": "2827000",
+      "Identifier": "92858RAA8",
+      "Weight": "0.08129183",
+      "Market Value": "2651565.02",
+      "Shares Held": "3967000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Entegris Escrow Corp 5.95 06/15/2030",
+      "Name": "Ziggo Bv 4.875 01/15/2030",
       "Ticker": "-",
-      "Identifier": "29365BAB9",
-      "Weight": "0.0802209",
-      "Market Value": "2601948.14",
-      "Shares Held": "2627000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Adt Sec Corp 5.875 10/15/2033",
-      "Ticker": "-",
-      "Identifier": "00109LAB9",
-      "Weight": "0.08018583",
-      "Market Value": "2600810.71",
-      "Shares Held": "2902000",
+      "Identifier": "98955DAA8",
+      "Weight": "0.08120905",
+      "Market Value": "2648864.7",
+      "Shares Held": "2903000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Wynn Resorts Finance LLC 6.875 03/15/2035",
       "Ticker": "-",
       "Identifier": "983133AE9",
-      "Weight": "0.08003768",
-      "Market Value": "2596005.58",
-      "Shares Held": "2661000",
+      "Weight": "0.08117113",
+      "Market Value": "2647627.94",
+      "Shares Held": "2711000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Clear Channel Outdoor Holdings Inc 7.875 04/01/2030",
+      "Name": "Wesco Distribution Inc 6.375 03/15/2029",
       "Ticker": "-",
-      "Identifier": "18453HAF3",
-      "Weight": "0.07996232",
-      "Market Value": "2593561.19",
-      "Shares Held": "2530000",
+      "Identifier": "95081QAQ7",
+      "Weight": "0.08107061",
+      "Market Value": "2644348.99",
+      "Shares Held": "2634000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Sunoco Lp 5.875 3/15/2034",
+      "Name": "Cleveland-Cliffs Inc 6.875 11/01/2029",
       "Ticker": "-",
-      "Identifier": "86765KAG4",
-      "Weight": "0.07992292",
-      "Market Value": "2592283.37",
-      "Shares Held": "2712000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Hilton Grand Vacations Borrower Escrow Llc / Hilton Grand Vacations Borrower Esc 6.625 01/15/2032",
-      "Ticker": "-",
-      "Identifier": "43283QAC4",
-      "Weight": "0.07986534",
-      "Market Value": "2590415.76",
-      "Shares Held": "2637000",
+      "Identifier": "185899AQ4",
+      "Weight": "0.0805695",
+      "Market Value": "2628003.96",
+      "Shares Held": "2636000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Onemain Finance Corp 6.625 05/15/2029",
       "Ticker": "-",
       "Identifier": "682691AH3",
-      "Weight": "0.07981072",
-      "Market Value": "2588644.23",
-      "Shares Held": "2596000",
+      "Weight": "0.08037015",
+      "Market Value": "2621501.66",
+      "Shares Held": "2626000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Travel + Leisure Co. 6.25 6/1/2031",
+      "Name": "Rocket Companies Inc 6.125 08/01/2031",
       "Ticker": "-",
-      "Identifier": "894164AD4",
-      "Weight": "0.07968181",
-      "Market Value": "2584462.88",
-      "Shares Held": "2624000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "FS KKR Capital Corp 7.5 8/1/2031",
-      "Ticker": "-",
-      "Identifier": "302635AR8",
-      "Weight": "0.07938063",
-      "Market Value": "2574694.28",
+      "Identifier": "77311WAE1",
+      "Weight": "0.08030446",
+      "Market Value": "2619358.93",
       "Shares Held": "2636000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "US Foods Inc 4.75 02/15/2029",
+      "Name": "Cooper-Standard Automotive Inc 9.25 03/01/2031",
       "Ticker": "-",
-      "Identifier": "90290MAD3",
-      "Weight": "0.07934012",
-      "Market Value": "2573380.24",
-      "Shares Held": "2636000",
+      "Identifier": "216762AK0",
+      "Weight": "0.08028106",
+      "Market Value": "2618595.82",
+      "Shares Held": "3242000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Nrg Energy Inc 6 02/01/2033",
+      "Ticker": "-",
+      "Identifier": "629377CW0",
+      "Weight": "0.08023621",
+      "Market Value": "2617132.7",
+      "Shares Held": "2684000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Block Inc 3.5 6/1/2031",
+      "Ticker": "-",
+      "Identifier": "852234AP8",
+      "Weight": "0.0801884",
+      "Market Value": "2615573.25",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Entegris Escrow Corp 5.95 06/15/2030",
+      "Ticker": "-",
+      "Identifier": "29365BAB9",
+      "Weight": "0.08012012",
+      "Market Value": "2613346.3",
+      "Shares Held": "2627000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Cloud Software Group Inc 6.63 08/15/2033",
+      "Ticker": "-",
+      "Identifier": "18912UAG7",
+      "Weight": "0.08007068",
+      "Market Value": "2611733.6",
+      "Shares Held": "2979000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Adt Sec Corp 5.875 10/15/2033",
+      "Ticker": "-",
+      "Identifier": "00109LAB9",
+      "Weight": "0.08001629",
+      "Market Value": "2609959.52",
+      "Shares Held": "2902000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Comstock Resources Inc 5.875 15/01/2030",
+      "Ticker": "-",
+      "Identifier": "205768AT1",
+      "Weight": "0.07998054",
+      "Market Value": "2608793.48",
+      "Shares Held": "2827000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "MATADOR RESOURCES CO 6.5 4/15/2032",
       "Ticker": "-",
       "Identifier": "576485AG1",
-      "Weight": "0.07885764",
-      "Market Value": "2557731.25",
+      "Weight": "0.07972856",
+      "Market Value": "2600574.36",
+      "Shares Held": "2667000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Sunoco Lp 5.875 3/15/2034",
+      "Ticker": "-",
+      "Identifier": "86765KAG4",
+      "Weight": "0.07965626",
+      "Market Value": "2598216.14",
+      "Shares Held": "2712000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Clear Channel Outdoor Holdings Inc 7.875 04/01/2030",
+      "Ticker": "-",
+      "Identifier": "18453HAF3",
+      "Weight": "0.07954582",
+      "Market Value": "2594613.67",
+      "Shares Held": "2530000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Travel + Leisure Co. 6.25 6/1/2031",
+      "Ticker": "-",
+      "Identifier": "894164AD4",
+      "Weight": "0.07942194",
+      "Market Value": "2590573.13",
+      "Shares Held": "2624000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Hilton Grand Vacations Borrower Escrow Llc / Hilton Grand Vacations Borrower Esc 6.625 01/15/2032",
+      "Ticker": "-",
+      "Identifier": "43283QAC4",
+      "Weight": "0.07934383",
+      "Market Value": "2588025.37",
       "Shares Held": "2637000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "HLF Financing SARL LLC 7.75 05/01/2033",
+      "Name": "FS KKR Capital Corp 7.5 8/1/2031",
       "Ticker": "-",
-      "Identifier": "40390DAE5",
-      "Weight": "0.07867523",
-      "Market Value": "2551814.61",
-      "Shares Held": "2521000",
+      "Identifier": "302635AR8",
+      "Weight": "0.07920203",
+      "Market Value": "2583400.2",
+      "Shares Held": "2636000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Caesars Entertainment Inc 6 10/15/2032",
       "Ticker": "-",
       "Identifier": "12769GAD2",
-      "Weight": "0.07851894",
-      "Market Value": "2546745.48",
-      "Shares Held": "3222000",
+      "Weight": "0.07916304",
+      "Market Value": "2582128.18",
+      "Shares Held": "3242000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "TRANSOCEAN INC 8.25 05/15/2029",
+      "Ticker": "-",
+      "Identifier": "893830BY4",
+      "Weight": "0.07890603",
+      "Market Value": "2573745.1",
+      "Shares Held": "2523000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "US Foods Inc 4.75 02/15/2029",
+      "Ticker": "-",
+      "Identifier": "90290MAD3",
+      "Weight": "0.07884342",
+      "Market Value": "2571702.95",
+      "Shares Held": "2636000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Level 3 Financing Inc. 7.5 2/15/2037",
+      "Ticker": "-",
+      "Identifier": "527298CR2",
+      "Weight": "0.07860288",
+      "Market Value": "2563857.06",
+      "Shares Held": "2927000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "H.B. Fuller Co 7.625 10/15/2034",
+      "Ticker": "-",
+      "Identifier": "40410KAB1",
+      "Weight": "0.07834627",
+      "Market Value": "2555487",
+      "Shares Held": "2490000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "HLF Financing SARL LLC 7.75 05/01/2033",
+      "Ticker": "-",
+      "Identifier": "40390DAE5",
+      "Weight": "0.078336",
+      "Market Value": "2555151.99",
+      "Shares Held": "2521000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Fair Isaac Corp 4.00 06/15/2028",
       "Ticker": "-",
       "Identifier": "303250AF1",
-      "Weight": "0.07850461",
-      "Market Value": "2546280.58",
+      "Weight": "0.0783005",
+      "Market Value": "2553994.04",
       "Shares Held": "2636000",
       "Asset Category": "Fixed Income"
     },
@@ -1592,107 +1619,107 @@
       "Name": "STENA INTERNATIONAL SA 7.25 1/15/2031",
       "Ticker": "-",
       "Identifier": "85858EAD5",
-      "Weight": "0.07848612",
-      "Market Value": "2545680.99",
+      "Weight": "0.07819618",
+      "Market Value": "2550591.43",
       "Shares Held": "2546000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "H.B. Fuller Co 7.625 10/15/2034",
-      "Ticker": "-",
-      "Identifier": "40410KAB1",
-      "Weight": "0.07846823",
-      "Market Value": "2545100.86",
-      "Shares Held": "2490000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Cloud Software Group Inc 6.63 08/15/2033",
-      "Ticker": "-",
-      "Identifier": "18912UAG7",
-      "Weight": "0.07799112",
-      "Market Value": "2529625.87",
-      "Shares Held": "2929000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Level 3 Financing Inc. 7.5 2/15/2037",
-      "Ticker": "-",
-      "Identifier": "527298CR2",
-      "Weight": "0.07794238",
-      "Market Value": "2528044.92",
-      "Shares Held": "2927000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Cleveland-Cliffs Inc 7.375 05/01/2033",
-      "Ticker": "-",
-      "Identifier": "185899AR2",
-      "Weight": "0.07770566",
-      "Market Value": "2520366.98",
-      "Shares Held": "2571000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Lcm Investments Holdings Ii Llc 8.25 08/01/2031",
-      "Ticker": "-",
-      "Identifier": "50190EAC8",
-      "Weight": "0.0776452",
-      "Market Value": "2518405.84",
-      "Shares Held": "2487000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "TRANSOCEAN INC 8.25 05/15/2029",
-      "Ticker": "-",
-      "Identifier": "893830BY4",
-      "Weight": "0.07760169",
-      "Market Value": "2516994.67",
-      "Shares Held": "2473000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Waste Pro Usa Inc 7 02/01/2033",
-      "Ticker": "-",
-      "Identifier": "94107JAC7",
-      "Weight": "0.0771561",
-      "Market Value": "2502542.13",
-      "Shares Held": "2490000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Iliad Holding SAS 7.00 10/15/2028",
-      "Ticker": "-",
-      "Identifier": "449691AC8",
-      "Weight": "0.07713939",
-      "Market Value": "2502000",
-      "Shares Held": "2502000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Crosscountry Inter 6.5 10/01/2030",
-      "Ticker": "-",
-      "Identifier": "22757VAA8",
-      "Weight": "0.0770223",
-      "Market Value": "2498202.31",
-      "Shares Held": "2636000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Cleveland-Cliffs Inc 7.5 01/02/1900",
-      "Ticker": "-",
-      "Identifier": "185899AS0",
-      "Weight": "0.07673174",
-      "Market Value": "2488777.91",
-      "Shares Held": "2490000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Molina Healthcare Inc 6.5 2/15/2031",
       "Ticker": "-",
       "Identifier": "60855RAN0",
-      "Weight": "0.07656609",
-      "Market Value": "2483405.24",
+      "Weight": "0.07773653",
+      "Market Value": "2535598.69",
+      "Shares Held": "2540000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Lcm Investments Holdings Ii Llc 8.25 08/01/2031",
+      "Ticker": "-",
+      "Identifier": "50190EAC8",
+      "Weight": "0.07770087",
+      "Market Value": "2534435.42",
+      "Shares Held": "2487000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Wesco Distribution Inc 6.625 03/15/2032",
+      "Ticker": "-",
+      "Identifier": "95081QAR5",
+      "Weight": "0.07752979",
+      "Market Value": "2528855.07",
+      "Shares Held": "2517000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Cleveland-Cliffs Inc 7.375 05/01/2033",
+      "Ticker": "-",
+      "Identifier": "185899AR2",
+      "Weight": "0.07749623",
+      "Market Value": "2527760.41",
+      "Shares Held": "2571000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Open Text Holdings Inc 4.125 02/15/2030",
+      "Ticker": "-",
+      "Identifier": "683720AA4",
+      "Weight": "0.07744209",
+      "Market Value": "2525994.5",
+      "Shares Held": "2753000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Iliad Holding Sas 7 04/15/2032",
+      "Ticker": "-",
+      "Identifier": "449691AG9",
+      "Weight": "0.07721785",
+      "Market Value": "2518680.51",
+      "Shares Held": "2540000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Waste Pro Usa Inc 7 02/01/2033",
+      "Ticker": "-",
+      "Identifier": "94107JAC7",
+      "Weight": "0.07695217",
+      "Market Value": "2510014.62",
+      "Shares Held": "2490000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Mgm Resorts International 6.125 09/15/2029",
+      "Ticker": "-",
+      "Identifier": "552953CK5",
+      "Weight": "0.07689463",
+      "Market Value": "2508137.58",
+      "Shares Held": "2540000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Crosscountry Inter 6.5 10/01/2030",
+      "Ticker": "-",
+      "Identifier": "22757VAA8",
+      "Weight": "0.07685938",
+      "Market Value": "2506987.83",
+      "Shares Held": "2636000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Altice France Lux 3 10.0 01/15/2030",
+      "Ticker": "-",
+      "Identifier": "020956AA6",
+      "Weight": "0.0768343",
+      "Market Value": "2506169.82",
+      "Shares Held": "2801000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Cleveland-Cliffs Inc 7.5 01/02/1900",
+      "Ticker": "-",
+      "Identifier": "185899AS0",
+      "Weight": "0.07645452",
+      "Market Value": "2493782.31",
       "Shares Held": "2490000",
       "Asset Category": "Fixed Income"
     },
@@ -1700,143 +1727,125 @@
       "Name": "Coty/Hfc Prestige/Int Us 5.6 01/15/2031",
       "Ticker": "-",
       "Identifier": "22207AAC6",
-      "Weight": "0.07656509",
-      "Market Value": "2483372.63",
+      "Weight": "0.07619734",
+      "Market Value": "2485393.49",
       "Shares Held": "2612000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Wesco Distribution Inc 6.625 03/15/2032",
-      "Ticker": "-",
-      "Identifier": "95081QAR5",
-      "Weight": "0.07635967",
-      "Market Value": "2476710.11",
-      "Shares Held": "2467000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Altice France Lux 3 10.0 01/15/2030",
-      "Ticker": "-",
-      "Identifier": "020956AA6",
-      "Weight": "0.07635062",
-      "Market Value": "2476416.48",
-      "Shares Held": "2801000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Open Text Holdings Inc 4.125 02/15/2030",
-      "Ticker": "-",
-      "Identifier": "683720AA4",
-      "Weight": "0.07616274",
-      "Market Value": "2470322.79",
-      "Shares Held": "2703000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Clearway Energy Operating Llc 3.75 02/15/2031",
       "Ticker": "-",
       "Identifier": "18539UAD7",
-      "Weight": "0.07614759",
-      "Market Value": "2469831.13",
+      "Weight": "0.07585316",
+      "Market Value": "2474167.13",
       "Shares Held": "2710000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Xplr Infrastructure Operating Partners Lp 8.375 01/15/2031",
+      "Name": "Sotheby's Inc. 8.25 04/15/2031",
       "Ticker": "-",
-      "Identifier": "98380MAA3",
-      "Weight": "0.07582305",
-      "Market Value": "2459304.75",
-      "Shares Held": "2417000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Iliad Holding Sas 7 04/15/2032",
-      "Ticker": "-",
-      "Identifier": "449691AG9",
-      "Weight": "0.07580275",
-      "Market Value": "2458646.57",
-      "Shares Held": "2490000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "L Brands Inc 6.625 10/01/2030",
-      "Ticker": "-",
-      "Identifier": "501797AW4",
-      "Weight": "0.07572542",
-      "Market Value": "2456138.34",
-      "Shares Held": "2473000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Hta Group Ltd 7.5 06/04/2029",
-      "Ticker": "-",
-      "Identifier": "40435WAC4",
-      "Weight": "0.07565603",
-      "Market Value": "2453887.69",
-      "Shares Held": "2455000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Radiology Partners Inc 8.50 07/15/2032",
-      "Ticker": "-",
-      "Identifier": "75041VAE4",
-      "Weight": "0.07560913",
-      "Market Value": "2452366.3",
-      "Shares Held": "2622000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Boyd Gaming Corporation 4.75 15/06/2031",
-      "Ticker": "-",
-      "Identifier": "103304BV2",
-      "Weight": "0.0755131",
-      "Market Value": "2449251.61",
-      "Shares Held": "2609000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Mgm Resorts International 6.125 09/15/2029",
-      "Ticker": "-",
-      "Identifier": "552953CK5",
-      "Weight": "0.07548162",
-      "Market Value": "2448230.75",
-      "Shares Held": "2490000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Gray Media Inc 7.25 08/15/2033",
-      "Ticker": "-",
-      "Identifier": "389375AP1",
-      "Weight": "0.07543042",
-      "Market Value": "2446569.85",
-      "Shares Held": "2480000",
+      "Identifier": "835898AJ6",
+      "Weight": "0.07577635",
+      "Market Value": "2471661.84",
+      "Shares Held": "2497000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Six Flags/Can Won/Millen 8.625 01/15/2032",
       "Ticker": "-",
       "Identifier": "83003AAA8",
-      "Weight": "0.07506534",
-      "Market Value": "2434728.73",
+      "Weight": "0.07574671",
+      "Market Value": "2470694.89",
       "Shares Held": "2892000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Radiology Partners Inc 8.50 07/15/2032",
+      "Ticker": "-",
+      "Identifier": "75041VAE4",
+      "Weight": "0.07569424",
+      "Market Value": "2468983.49",
+      "Shares Held": "2622000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Xplr Infrastructure Operating Partners Lp 8.375 01/15/2031",
+      "Ticker": "-",
+      "Identifier": "98380MAA3",
+      "Weight": "0.075532",
+      "Market Value": "2463691.61",
+      "Shares Held": "2417000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Hta Group Ltd 7.5 06/04/2029",
+      "Ticker": "-",
+      "Identifier": "40435WAC4",
+      "Weight": "0.07523259",
+      "Market Value": "2453925.57",
+      "Shares Held": "2455000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Boyd Gaming Corporation 4.75 15/06/2031",
+      "Ticker": "-",
+      "Identifier": "103304BV2",
+      "Weight": "0.07523235",
+      "Market Value": "2453917.65",
+      "Shares Held": "2609000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "L Brands Inc 6.625 10/01/2030",
+      "Ticker": "-",
+      "Identifier": "501797AW4",
+      "Weight": "0.07517051",
+      "Market Value": "2451900.61",
+      "Shares Held": "2473000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Gray Media Inc 7.25 08/15/2033",
+      "Ticker": "-",
+      "Identifier": "389375AP1",
+      "Weight": "0.0750255",
+      "Market Value": "2447170.5",
+      "Shares Held": "2480000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Iron Mountain Inc 5.25 03/15/2028",
+      "Ticker": "-",
+      "Identifier": "46284VAE1",
+      "Weight": "0.07501563",
+      "Market Value": "2446848.8",
+      "Shares Held": "2467000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Delek Logistics Partners Lp 6.875 6/1/2034",
       "Ticker": "-",
       "Identifier": "24665FAG7",
-      "Weight": "0.07503575",
-      "Market Value": "2433769.02",
+      "Weight": "0.07482484",
+      "Market Value": "2440625.41",
       "Shares Held": "2515000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Ritchie Bros Holdings Inc 7.75 3/15/2031",
+      "Ticker": "-",
+      "Identifier": "76774LAC1",
+      "Weight": "0.07480692",
+      "Market Value": "2440040.93",
+      "Shares Held": "2392000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Clearway Energy Operating LLC 4.75 03/15/2028",
       "Ticker": "-",
       "Identifier": "18539UAC9",
-      "Weight": "0.07493262",
-      "Market Value": "2430424.01",
+      "Weight": "0.07457232",
+      "Market Value": "2432388.73",
       "Shares Held": "2467000",
       "Asset Category": "Fixed Income"
     },
@@ -1844,8 +1853,8 @@
       "Name": "Biomarin Pharmaceutical Inc. 5.5 02/15/2034",
       "Ticker": "-",
       "Identifier": "09061GAL5",
-      "Weight": "0.07483028",
-      "Market Value": "2427104.73",
+      "Weight": "0.07442479",
+      "Market Value": "2427576.89",
       "Shares Held": "2544000",
       "Asset Category": "Fixed Income"
     },
@@ -1853,26 +1862,35 @@
       "Name": "Uwm Holdings Llc 6.25 03/15/2031",
       "Ticker": "-",
       "Identifier": "903522AB6",
-      "Weight": "0.07391666",
-      "Market Value": "2397471.48",
+      "Weight": "0.07382125",
+      "Market Value": "2407890.44",
       "Shares Held": "2935000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Iron Mountain Inc 5.25 03/15/2028",
+      "Name": "Whirlpool Corp 7.5 7/1/2031",
       "Ticker": "-",
-      "Identifier": "46284VAE1",
-      "Weight": "0.07384986",
-      "Market Value": "2395304.77",
-      "Shares Held": "2417000",
+      "Identifier": "963320BF2",
+      "Weight": "0.07363843",
+      "Market Value": "2401927.24",
+      "Shares Held": "2929000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Lifepoint Health Inc 9.875 08/15/2030",
+      "Ticker": "-",
+      "Identifier": "53219LAV1",
+      "Weight": "0.07356132",
+      "Market Value": "2399412.37",
+      "Shares Held": "2344000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Springleaf Finance Corp 6.625 01/15/2028",
       "Ticker": "-",
       "Identifier": "85172FAQ2",
-      "Weight": "0.07384588",
-      "Market Value": "2395175.88",
+      "Weight": "0.07352877",
+      "Market Value": "2398350.59",
       "Shares Held": "2398000",
       "Asset Category": "Fixed Income"
     },
@@ -1880,98 +1898,71 @@
       "Name": "Hilton Grand Vacations Borrower Escrow LLC 4.875 01/07/2031",
       "Ticker": "-",
       "Identifier": "43284MAA6",
-      "Weight": "0.07372212",
-      "Market Value": "2391161.59",
+      "Weight": "0.07342533",
+      "Market Value": "2394976.37",
       "Shares Held": "2490000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Lifepoint Health Inc 9.875 08/15/2030",
-      "Ticker": "-",
-      "Identifier": "53219LAV1",
-      "Weight": "0.07371394",
-      "Market Value": "2390896.41",
-      "Shares Held": "2344000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Ritchie Bros Holdings Inc 7.75 3/15/2031",
-      "Ticker": "-",
-      "Identifier": "76774LAC1",
-      "Weight": "0.07361153",
-      "Market Value": "2387574.59",
-      "Shares Held": "2342000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Whirlpool Corp 7.5 7/1/2031",
-      "Ticker": "-",
-      "Identifier": "963320BF2",
-      "Weight": "0.07350159",
-      "Market Value": "2384008.91",
-      "Shares Held": "2929000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Skydance Corp 4.875 5/15/2030",
       "Ticker": "-",
       "Identifier": "69932AAB1",
-      "Weight": "0.07340731",
-      "Market Value": "2380950.79",
+      "Weight": "0.07309327",
+      "Market Value": "2384145.4",
       "Shares Held": "2640000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Celanese Us Holdings Llc 7.375 02/15/2034",
-      "Ticker": "-",
-      "Identifier": "15089QBD5",
-      "Weight": "0.07329679",
-      "Market Value": "2377366.25",
-      "Shares Held": "2358000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sotheby's Inc. 8.25 04/15/2031",
-      "Ticker": "-",
-      "Identifier": "835898AJ6",
-      "Weight": "0.07328615",
-      "Market Value": "2377020.89",
-      "Shares Held": "2417000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Wesco Distribution Inc. 5.5 04/15/2034",
       "Ticker": "-",
       "Identifier": "95081QAU8",
-      "Weight": "0.07319691",
-      "Market Value": "2374126.59",
+      "Weight": "0.07300602",
+      "Market Value": "2381299.7",
       "Shares Held": "2513000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Celanese Us Holdings Llc 7.375 02/15/2034",
+      "Ticker": "-",
+      "Identifier": "15089QBD5",
+      "Weight": "0.07293562",
+      "Market Value": "2379003.13",
+      "Shares Held": "2358000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Olympus Water US Holding Corp. 4.25 10/01/2028",
+      "Ticker": "-",
+      "Identifier": "681639AA8",
+      "Weight": "0.07280574",
+      "Market Value": "2374766.92",
+      "Shares Held": "2455000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Univision Communications Inc 7.375 06/30/2030",
+      "Ticker": "-",
+      "Identifier": "914906AX0",
+      "Weight": "0.07276242",
+      "Market Value": "2373353.94",
+      "Shares Held": "2667000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Fortress Trans & Infrast 7 6/15/2032",
       "Ticker": "-",
       "Identifier": "34960PAG6",
-      "Weight": "0.07293693",
-      "Market Value": "2365694.2",
+      "Weight": "0.07261518",
+      "Market Value": "2368551.23",
       "Shares Held": "2341000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Nova Securitisation Sarl 5.75 02/03/2031",
-      "Ticker": "-",
-      "Identifier": "66984FAA5",
-      "Weight": "0.0728748",
-      "Market Value": "2363679.14",
-      "Shares Held": "2498000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Wayfair Llc 7.25 10/31/2029",
       "Ticker": "-",
       "Identifier": "94419NAA5",
-      "Weight": "0.07283388",
-      "Market Value": "2362351.72",
+      "Weight": "0.07249616",
+      "Market Value": "2364669.07",
       "Shares Held": "2322000",
       "Asset Category": "Fixed Income"
     },
@@ -1979,26 +1970,35 @@
       "Name": "Rocket Software Inc 9 11/28/2028",
       "Ticker": "-",
       "Identifier": "77314EAB4",
-      "Weight": "0.07266136",
-      "Market Value": "2356756.05",
+      "Weight": "0.07233225",
+      "Market Value": "2359322.73",
       "Shares Held": "2344000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Melco Resorts Finance Ltd 5.75 07/21/2028",
+      "Name": "Nova Securitisation Sarl 5.75 02/03/2031",
       "Ticker": "-",
-      "Identifier": "58547DAE9",
-      "Weight": "0.07239673",
-      "Market Value": "2348172.75",
-      "Shares Held": "2480000",
+      "Identifier": "66984FAA5",
+      "Weight": "0.07232039",
+      "Market Value": "2358935.84",
+      "Shares Held": "2498000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "NRG ENERGY INC 5.75 1/15/2028",
+      "Ticker": "-",
+      "Identifier": "629377CE0",
+      "Weight": "0.07220126",
+      "Market Value": "2355050.16",
+      "Shares Held": "2363000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Wbi Operating Llc 6.25 10/15/2030",
       "Ticker": "-",
       "Identifier": "92944BAA9",
-      "Weight": "0.07219348",
-      "Market Value": "2341580.5",
+      "Weight": "0.07216051",
+      "Market Value": "2353720.81",
       "Shares Held": "2394000",
       "Asset Category": "Fixed Income"
     },
@@ -2006,17 +2006,26 @@
       "Name": "ZF NA CAPITAL 8.375 11/02/2031",
       "Ticker": "-",
       "Identifier": "98877DAK1",
-      "Weight": "0.07215895",
-      "Market Value": "2340460.56",
-      "Shares Held": "2344000",
+      "Weight": "0.07211327",
+      "Market Value": "2352180",
+      "Shares Held": "2364000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Melco Resorts Finance Ltd 5.75 07/21/2028",
+      "Ticker": "-",
+      "Identifier": "58547DAE9",
+      "Weight": "0.07186738",
+      "Market Value": "2344159.69",
+      "Shares Held": "2480000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Hess Midstream Operations Lp 5.875 01/02/1900",
       "Ticker": "-",
       "Identifier": "428102AH0",
-      "Weight": "0.07213359",
-      "Market Value": "2339638.1",
+      "Weight": "0.07176298",
+      "Market Value": "2340754.26",
       "Shares Held": "2344000",
       "Asset Category": "Fixed Income"
     },
@@ -2024,233 +2033,215 @@
       "Name": "Herc Holdings Inc 6.625 6/15/2029",
       "Ticker": "-",
       "Identifier": "42704LAE4",
-      "Weight": "0.07205649",
-      "Market Value": "2337137.12",
+      "Weight": "0.0717163",
+      "Market Value": "2339231.56",
       "Shares Held": "2322000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Olympus Water US Holding Corp. 4.25 10/01/2028",
-      "Ticker": "-",
-      "Identifier": "681639AA8",
-      "Weight": "0.07192645",
-      "Market Value": "2332919.36",
-      "Shares Held": "2425000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Wesco Distribution Inc 6.375 03/15/2033",
-      "Ticker": "-",
-      "Identifier": "95081QAS3",
-      "Weight": "0.07185702",
-      "Market Value": "2330667.56",
-      "Shares Held": "2344000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Univision Communications Inc 7.375 06/30/2030",
-      "Ticker": "-",
-      "Identifier": "914906AX0",
-      "Weight": "0.07178703",
-      "Market Value": "2328397.43",
-      "Shares Held": "2637000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Service Corp International 3.375 08/15/2030",
-      "Ticker": "-",
-      "Identifier": "817565CF9",
-      "Weight": "0.07171956",
-      "Market Value": "2326208.89",
-      "Shares Held": "2536000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "NRG ENERGY INC 5.75 1/15/2028",
-      "Ticker": "-",
-      "Identifier": "629377CE0",
-      "Weight": "0.07169616",
-      "Market Value": "2325449.95",
-      "Shares Held": "2333000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Cyprium Holdings, LLC 6.375 04/15/2034",
-      "Ticker": "-",
-      "Identifier": "23292NAB4",
-      "Weight": "0.07162898",
-      "Market Value": "2323271.02",
-      "Shares Held": "2423000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Altice France Sa 6.875 10/15/2030",
-      "Ticker": "-",
-      "Identifier": "02090DAB4",
-      "Weight": "0.07159039",
-      "Market Value": "2322019.55",
-      "Shares Held": "2433695",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Ncl Corporation Ltd 6.25 09/15/2033",
-      "Ticker": "-",
-      "Identifier": "62886HBZ3",
-      "Weight": "0.07143276",
-      "Market Value": "2316906.63",
-      "Shares Held": "2487000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Six Flags Entertainment Corp 6.625 05/01/2032",
-      "Ticker": "-",
-      "Identifier": "83002YAA7",
-      "Weight": "0.07142819",
-      "Market Value": "2316758.5",
-      "Shares Held": "2490000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Service Corporation International 5.75 10/15/2032",
-      "Ticker": "-",
-      "Identifier": "817565CH5",
-      "Weight": "0.07139395",
-      "Market Value": "2315648.03",
-      "Shares Held": "2374000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Olympus Water Us Holding Corp 7.25 06/15/2031",
       "Ticker": "-",
       "Identifier": "681639AD2",
-      "Weight": "0.07129311",
-      "Market Value": "2312377.3",
+      "Weight": "0.07157941",
+      "Market Value": "2334766.58",
       "Shares Held": "2351000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Nrg Energy Inc 5.75 7/15/2029",
+      "Name": "Wesco Distribution Inc 6.375 03/15/2033",
       "Ticker": "-",
-      "Identifier": "629377CY6",
-      "Weight": "0.07123796",
-      "Market Value": "2310588.59",
-      "Shares Held": "2353000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Ferrellgas Escrow Llc 5.875 04/01/2029",
-      "Ticker": "-",
-      "Identifier": "315289AC2",
-      "Weight": "0.0708713",
-      "Market Value": "2298695.83",
-      "Shares Held": "2417000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Sunoco Finance Corp 4.50 05/15/2029",
-      "Ticker": "-",
-      "Identifier": "86765LAT4",
-      "Weight": "0.07076941",
-      "Market Value": "2295391.01",
-      "Shares Held": "2384000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Pilgrim's Pride Corp 3.5 3/1/2032",
-      "Ticker": "-",
-      "Identifier": "72147KAH1",
-      "Weight": "0.07065237",
-      "Market Value": "2291594.79",
-      "Shares Held": "2581000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Avis Budget Car Rental Llc 8 2/15/2031",
-      "Ticker": "-",
-      "Identifier": "053773BH9",
-      "Weight": "0.0706294",
-      "Market Value": "2290849.8",
+      "Identifier": "95081QAS3",
+      "Weight": "0.07152472",
+      "Market Value": "2332982.73",
       "Shares Held": "2344000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "American Axle & Mfg Inc 6.375 10/15/2032",
+      "Name": "Altice France Sa 6.875 10/15/2030",
       "Ticker": "-",
-      "Identifier": "02406PBC3",
-      "Weight": "0.0706222",
-      "Market Value": "2290616.4",
-      "Shares Held": "2453000",
+      "Identifier": "02090DAB4",
+      "Weight": "0.07150546",
+      "Market Value": "2332354.58",
+      "Shares Held": "2433695",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "B&G Foods Inc.",
+      "Name": "Six Flags Entertainment Corp 6.625 05/01/2032",
       "Ticker": "-",
-      "Identifier": "05508WAC9",
-      "Weight": "0.07045209",
-      "Market Value": "2285098.77",
-      "Shares Held": "2342000",
+      "Identifier": "83002YAA7",
+      "Weight": "0.07147979",
+      "Market Value": "2331517.23",
+      "Shares Held": "2490000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Acrisure Llc 8.25 02/01/2029",
       "Ticker": "-",
       "Identifier": "00489LAK9",
-      "Weight": "0.07038809",
-      "Market Value": "2283022.94",
-      "Shares Held": "2660000",
+      "Weight": "0.07132937",
+      "Market Value": "2326610.88",
+      "Shares Held": "2710000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Service Corp International 3.375 08/15/2030",
+      "Ticker": "-",
+      "Identifier": "817565CF9",
+      "Weight": "0.07128248",
+      "Market Value": "2325081.34",
+      "Shares Held": "2536000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "B&G Foods Inc.",
+      "Ticker": "-",
+      "Identifier": "05508WAC9",
+      "Weight": "0.071238",
+      "Market Value": "2323630.65",
+      "Shares Held": "2372000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Service Corporation International 5.75 10/15/2032",
+      "Ticker": "-",
+      "Identifier": "817565CH5",
+      "Weight": "0.07118804",
+      "Market Value": "2322000.85",
+      "Shares Held": "2374000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Nrg Energy Inc 5.75 7/15/2029",
+      "Ticker": "-",
+      "Identifier": "629377CY6",
+      "Weight": "0.07110018",
+      "Market Value": "2319135.15",
+      "Shares Held": "2353000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Ncl Corporation Ltd 6.25 09/15/2033",
+      "Ticker": "-",
+      "Identifier": "62886HBZ3",
+      "Weight": "0.07104076",
+      "Market Value": "2317197.09",
+      "Shares Held": "2487000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Cyprium Holdings, LLC 6.375 04/15/2034",
+      "Ticker": "-",
+      "Identifier": "23292NAB4",
+      "Weight": "0.0707041",
+      "Market Value": "2306215.76",
+      "Shares Held": "2423000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Bausch Health Inc 4.875 06/01/2028",
       "Ticker": "-",
       "Identifier": "071734AN7",
-      "Weight": "0.07030938",
-      "Market Value": "2280470",
-      "Shares Held": "2351000",
+      "Weight": "0.07068613",
+      "Market Value": "2305629.87",
+      "Shares Held": "2381000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Encompass Health Corp 4.75 02/01/2030",
+      "Name": "Ferrellgas Escrow Llc 5.875 04/01/2029",
       "Ticker": "-",
-      "Identifier": "29261AAB6",
-      "Weight": "0.07002197",
-      "Market Value": "2271148.01",
+      "Identifier": "315289AC2",
+      "Weight": "0.0706402",
+      "Market Value": "2304131.66",
+      "Shares Held": "2417000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "American Axle & Mfg Inc 6.375 10/15/2032",
+      "Ticker": "-",
+      "Identifier": "02406PBC3",
+      "Weight": "0.07059008",
+      "Market Value": "2302496.68",
+      "Shares Held": "2453000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Sunoco Finance Corp 4.50 05/15/2029",
+      "Ticker": "-",
+      "Identifier": "86765LAT4",
+      "Weight": "0.07049612",
+      "Market Value": "2299432.13",
+      "Shares Held": "2384000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Avis Budget Car Rental Llc 8 2/15/2031",
+      "Ticker": "-",
+      "Identifier": "053773BH9",
+      "Weight": "0.07024558",
+      "Market Value": "2291260",
       "Shares Held": "2344000",
       "Asset Category": "Fixed Income"
     },
     {
-      "Name": "Open Text Corp 3.875 12/01/2029",
+      "Name": "CSC Holdings LLC 6.50 02/01/2029",
       "Ticker": "-",
-      "Identifier": "683715AD8",
-      "Weight": "0.07001208",
-      "Market Value": "2270827.2",
-      "Shares Held": "2474000",
+      "Identifier": "126307AZ0",
+      "Weight": "0.0701433",
+      "Market Value": "2287923.75",
+      "Shares Held": "5127000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Bombardier Inc 7 06/01/2032",
+      "Ticker": "-",
+      "Identifier": "097751CC3",
+      "Weight": "0.06997466",
+      "Market Value": "2282422.97",
+      "Shares Held": "2247000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Pilgrim's Pride Corp 3.5 3/1/2032",
+      "Ticker": "-",
+      "Identifier": "72147KAH1",
+      "Weight": "0.06993674",
+      "Market Value": "2281186.14",
+      "Shares Held": "2581000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "Chobani, LLC / Chobani Finance Corporation 6.375% 04/15/2034",
       "Ticker": "-",
       "Identifier": "17027NAD4",
-      "Weight": "0.06996976",
-      "Market Value": "2269454.59",
+      "Weight": "0.06978819",
+      "Market Value": "2276340.68",
       "Shares Held": "2361000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Open Text Corp 3.875 12/01/2029",
+      "Ticker": "-",
+      "Identifier": "683715AD8",
+      "Weight": "0.06974109",
+      "Market Value": "2274804.41",
+      "Shares Held": "2474000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Encompass Health Corp 4.75 02/01/2030",
+      "Ticker": "-",
+      "Identifier": "29261AAB6",
+      "Weight": "0.06967493",
+      "Market Value": "2272646.53",
+      "Shares Held": "2344000",
       "Asset Category": "Fixed Income"
     },
     {
       "Name": "FMGResources (August 2006) Pty Ltd 6.125 04/15/2032",
       "Ticker": "-",
       "Identifier": "30251GBE6",
-      "Weight": "0.06985691",
-      "Market Value": "2265794.36",
-      "Shares Held": "2344000",
-      "Asset Category": "Fixed Income"
-    },
-    {
-      "Name": "Zf North America Capital Inc 6.75 04/23/2030",
-      "Ticker": "-",
-      "Identifier": "98877DAF2",
-      "Weight": "0.06983521",
-      "Market Value": "2265090.65",
+      "Weight": "0.06950489",
+      "Market Value": "2267100.32",
       "Shares Held": "2344000",
       "Asset Category": "Fixed Income"
     },
@@ -2258,9 +2249,18 @@
       "Name": "Sunoco Lp/Finance Corp 4.5 04/30/2030",
       "Ticker": "-",
       "Identifier": "86765LAZ0",
-      "Weight": "0.06976672",
-      "Market Value": "2262869.22",
+      "Weight": "0.06948311",
+      "Market Value": "2266389.87",
       "Shares Held": "2382000",
+      "Asset Category": "Fixed Income"
+    },
+    {
+      "Name": "Clydesdale Acquisition Holdings Inc.7.875 04/15/2032",
+      "Ticker": "-",
+      "Identifier": "18972EAG0",
+      "Weight": "0.06947106",
+      "Market Value": "2265996.66",
+      "Shares Held": "2274000",
       "Asset Category": "Fixed Income"
     }
   ]

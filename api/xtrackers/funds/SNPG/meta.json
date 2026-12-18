@@ -8,34 +8,30 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$51.48",
-  "navValue": 51.48,
-  "aum": "$12,869,240",
-  "aumValue": 12869240,
-  "asOfDate": "2026-12-16",
+  "nav": "$53.35",
+  "navValue": 53.35,
+  "aum": "$13,872,171",
+  "aumValue": 13872171,
+  "asOfDate": "2026-12-17",
   "inceptionDate": "2022-11-09",
   "exchange": "Cboe",
-  "closePrice": "$51.56",
-  "closePriceAsOfDate": "2026-12-17",
-  "premiumDiscount": "0.15%",
-  "premiumDiscountValue": 0.1535,
-  "premiumDiscountAsOfDate": "2026-12-16",
+  "closePrice": "$52.85",
+  "closePriceAsOfDate": "2026-12-18",
+  "premiumDiscount": "-0.12%",
+  "premiumDiscountValue": -0.1181,
+  "premiumDiscountAsOfDate": "2026-12-17",
   "cusip": "23306X308",
   "isin": "US23306X3089",
   "distributions": {
     "frequency": "Quarterly",
-    "exDate": "2026-09-18",
-    "dividend": "0.06563",
+    "exDate": "2026-12-18",
+    "dividend": "0.09231",
     "paymentsPerYear": 4,
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
-      [
-        "2024-09-20",
-        "0.0512"
-      ],
       [
         "2024-12-06",
         "0"
@@ -79,6 +75,10 @@
       [
         "2026-12-04",
         "0"
+      ],
+      [
+        "2026-12-18",
+        "0.09231"
       ]
     ]
   },
@@ -112,8 +112,8 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 21.46,
-    "dividendYield": 0.53,
-    "dividendYieldText": "0.53%",
+    "dividendYield": 0.52,
+    "dividendYieldText": "0.52%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": 0.64,
     "secYieldText": "0.64%",
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 86,
-    "asOfDate": "2026-12-16",
+    "asOfDate": "2026-12-17",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/SNPG/Securities"
   },
   "history": {
@@ -135,11 +135,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1031,
-    "asOfDate": "2026-12-17",
+    "totalRows": 1032,
+    "asOfDate": "2026-12-18",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SNPG/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SNPG"
   },
-  "generatedAt": "2026-12-17T18:39:46.573Z",
+  "generatedAt": "2026-12-18T18:23:57.322Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -159,8 +159,8 @@
     "indexTicker": "SPXGEUT"
   },
   "yields": {
-    "dividendYield": 0.53,
-    "dividendYieldText": "0.53%",
+    "dividendYield": 0.52,
+    "dividendYieldText": "0.52%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
     "secYield": 0.64,
@@ -314,6 +314,13 @@
       "amount": 0,
       "recordDate": "2026-12-04",
       "payDate": "2026-12-11"
+    },
+    {
+      "exDate": "2026-12-18",
+      "epoch": 1797552000,
+      "amount": 0.09231,
+      "recordDate": "2026-12-18",
+      "payDate": "2026-12-28"
     }
   ]
 }

@@ -8,18 +8,18 @@
   "terValue": 0.05,
   "terGross": "0.05%",
   "terGrossValue": 0.05,
-  "nav": "$34.65",
-  "navValue": 34.65,
-  "aum": "$3,242,856,332",
-  "aumValue": 3242856332,
-  "asOfDate": "2026-12-16",
+  "nav": "$34.72",
+  "navValue": 34.72,
+  "aum": "$3,249,519,101",
+  "aumValue": 3249519101,
+  "asOfDate": "2026-12-17",
   "inceptionDate": "2016-12-07",
   "exchange": "NYSE",
-  "closePrice": "$34.73",
-  "closePriceAsOfDate": "2026-12-17",
+  "closePrice": "$34.80",
+  "closePriceAsOfDate": "2026-12-18",
   "premiumDiscount": "0.03%",
-  "premiumDiscountValue": 0.0289,
-  "premiumDiscountAsOfDate": "2026-12-16",
+  "premiumDiscountValue": 0.0288,
+  "premiumDiscountAsOfDate": "2026-12-17",
   "cusip": "233051432",
   "isin": "US2330514322",
   "distributions": {
@@ -112,11 +112,11 @@
     "tr5y": 20.21,
     "tr10y": null,
     "siAnn": 2.14,
-    "dividendYield": 6.87,
-    "dividendYieldText": "6.87%",
+    "dividendYield": 6.85,
+    "dividendYieldText": "6.85%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 8.57,
-    "secYieldText": "8.57%",
+    "secYield": 8.48,
+    "secYieldText": "8.48%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -130,8 +130,8 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1289,
-    "asOfDate": "2026-12-16",
+    "totalRows": 1288,
+    "asOfDate": "2026-12-17",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYLB/Securities"
   },
   "history": {
@@ -141,11 +141,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2522,
-    "asOfDate": "2026-12-17",
+    "totalRows": 2523,
+    "asOfDate": "2026-12-18",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYLB/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYLB"
   },
-  "generatedAt": "2026-12-17T18:39:00.269Z",
+  "generatedAt": "2026-12-18T18:23:05.600Z",
   "netTerValue": 0.05,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -165,12 +165,12 @@
     "indexTicker": "SOLHYCTM"
   },
   "yields": {
-    "dividendYield": 6.87,
-    "dividendYieldText": "6.87%",
+    "dividendYield": 6.85,
+    "dividendYieldText": "6.85%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 8.57,
-    "secYieldText": "8.57%",
+    "secYield": 8.48,
+    "secYieldText": "8.48%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

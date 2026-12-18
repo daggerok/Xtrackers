@@ -8,24 +8,24 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$23.52",
-  "navValue": 23.52,
-  "aum": "$4,704,332",
-  "aumValue": 4704332,
-  "asOfDate": "2026-12-16",
+  "nav": "$23.87",
+  "navValue": 23.87,
+  "aum": "$4,773,259",
+  "aumValue": 4773259,
+  "asOfDate": "2026-12-17",
   "inceptionDate": "2026-10-01",
   "exchange": "Cboe",
-  "closePrice": "$23.63",
-  "closePriceAsOfDate": "2026-12-17",
-  "premiumDiscount": "0.47%",
-  "premiumDiscountValue": 0.4677,
-  "premiumDiscountAsOfDate": "2026-12-16",
+  "closePrice": "$24.05",
+  "closePriceAsOfDate": "2026-12-18",
+  "premiumDiscount": "0.75%",
+  "premiumDiscountValue": 0.7541,
+  "premiumDiscountAsOfDate": "2026-12-17",
   "cusip": "23306X753",
   "isin": "US23306X7536",
   "distributions": {
     "frequency": "Semi-annually",
-    "exDate": null,
-    "dividend": null,
+    "exDate": "2026-12-18",
+    "dividend": "0.11",
     "paymentsPerYear": 2,
     "headers": [
       "Ex-Date",
@@ -35,6 +35,10 @@
       [
         "2026-12-04",
         "0"
+      ],
+      [
+        "2026-12-18",
+        "0.11"
       ]
     ]
   },
@@ -71,8 +75,8 @@
     "dividendYield": 0,
     "dividendYieldText": "0.00%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 2.38,
-    "secYieldText": "2.38%",
+    "secYield": 2.35,
+    "secYieldText": "2.35%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": null
   },
@@ -84,7 +88,7 @@
     ],
     "pageSize": 250,
     "totalRows": 634,
-    "asOfDate": "2026-12-16",
+    "asOfDate": "2026-12-17",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/EAFH/Securities"
   },
   "history": {
@@ -92,11 +96,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 56,
-    "asOfDate": "2026-12-17",
+    "totalRows": 57,
+    "asOfDate": "2026-12-18",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EAFH/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EAFH"
   },
-  "generatedAt": "2026-12-17T18:38:35.950Z",
+  "generatedAt": "2026-12-18T18:22:48.321Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -120,8 +124,8 @@
     "dividendYieldText": "0.00%",
     "dividendYieldKind": "official distribution rate 0.00% (no distributions in the last 12 months)",
     "distributionRate": 0,
-    "secYield": 2.38,
-    "secYieldText": "2.38%",
+    "secYield": 2.35,
+    "secYieldText": "2.35%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
@@ -131,6 +135,13 @@
       "amount": 0,
       "recordDate": "2026-12-04",
       "payDate": "2026-12-11"
+    },
+    {
+      "exDate": "2026-12-18",
+      "epoch": 1797552000,
+      "amount": 0.11,
+      "recordDate": "2026-12-18",
+      "payDate": "2026-12-28"
     }
   ]
 }

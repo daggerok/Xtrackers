@@ -2,7 +2,7 @@
   "ticker": "ASHS",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3165,
+  "totalRows": 3166,
   "headers": [
     "Date",
     "NAV",
@@ -996,8 +996,14 @@
     },
     {
       "Date": "2026-12-17",
+      "NAV": "35.83",
+      "Market Price": "36.009998",
+      "Premium/Discount": "0.5024"
+    },
+    {
+      "Date": "2026-12-18",
       "NAV": "",
-      "Market Price": "36.011299",
+      "Market Price": "34.939899",
       "Premium/Discount": ""
     }
   ]
