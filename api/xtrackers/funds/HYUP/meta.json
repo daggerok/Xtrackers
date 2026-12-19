@@ -8,34 +8,30 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$38.51",
-  "navValue": 38.51,
-  "aum": "$38,513,036",
-  "aumValue": 38513036,
-  "asOfDate": "2026-12-17",
+  "nav": "$38.63",
+  "navValue": 38.63,
+  "aum": "$38,628,822",
+  "aumValue": 38628822,
+  "asOfDate": "2026-12-18",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
   "closePrice": "$38.61",
   "closePriceAsOfDate": "2026-12-18",
-  "premiumDiscount": "-0.04%",
-  "premiumDiscountValue": -0.039,
-  "premiumDiscountAsOfDate": "2026-12-17",
+  "premiumDiscount": "-0.06%",
+  "premiumDiscountValue": -0.0569,
+  "premiumDiscountAsOfDate": "2026-12-18",
   "cusip": "233051259",
   "isin": "US2330512599",
   "distributions": {
     "frequency": "Monthly",
-    "exDate": "2026-12-01",
-    "dividend": "0.292",
+    "exDate": "2026-12-21",
+    "dividend": "0.284",
     "paymentsPerYear": 12,
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
-      [
-        "2026-02-02",
-        "0.24667"
-      ],
       [
         "2026-03-02",
         "0.19368"
@@ -79,6 +75,10 @@
       [
         "2026-12-04",
         "0"
+      ],
+      [
+        "2026-12-21",
+        "0.284"
       ]
     ]
   },
@@ -112,11 +112,11 @@
     "tr5y": 20.21,
     "tr10y": null,
     "siAnn": 4.35,
-    "dividendYield": 8.22,
-    "dividendYieldText": "8.22%",
+    "dividendYield": 8.19,
+    "dividendYieldText": "8.19%",
     "dividendYieldBasis": "computed-trailing-12m",
-    "secYield": 9.93,
-    "secYieldText": "9.93%",
+    "secYield": 9.85,
+    "secYieldText": "9.85%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -128,7 +128,7 @@
     ],
     "pageSize": 250,
     "totalRows": 719,
-    "asOfDate": "2026-12-17",
+    "asOfDate": "2026-12-18",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYUP/Securities"
   },
   "history": {
@@ -142,7 +142,7 @@
     "asOfDate": "2026-12-18",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYUP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYUP"
   },
-  "generatedAt": "2026-12-18T23:01:01.807Z",
+  "generatedAt": "2026-12-19T17:52:59.349Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -162,12 +162,12 @@
     "indexTicker": "SOLHYCHB"
   },
   "yields": {
-    "dividendYield": 8.22,
-    "dividendYieldText": "8.22%",
+    "dividendYield": 8.19,
+    "dividendYieldText": "8.19%",
     "dividendYieldKind": "trailing 12-month distributions / NAV (the official distribution rate is 0 but distributions were paid)",
     "distributionRate": 0,
-    "secYield": 9.93,
-    "secYieldText": "9.93%",
+    "secYield": 9.85,
+    "secYieldText": "9.85%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
@@ -968,6 +968,13 @@
       "amount": 0,
       "recordDate": "2026-12-04",
       "payDate": "2026-12-11"
+    },
+    {
+      "exDate": "2026-12-21",
+      "epoch": 1797811200,
+      "amount": 0.284,
+      "recordDate": "2026-12-21",
+      "payDate": "2026-12-29"
     }
   ]
 }

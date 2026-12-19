@@ -8,34 +8,30 @@
   "terValue": 0.15,
   "terGross": "0.15%",
   "terGrossValue": 0.15,
-  "nav": "$23.67",
-  "navValue": 23.67,
-  "aum": "$125,450,612",
-  "aumValue": 125450612,
-  "asOfDate": "2026-12-17",
+  "nav": "$23.66",
+  "navValue": 23.66,
+  "aum": "$125,424,221",
+  "aumValue": 125424221,
+  "asOfDate": "2026-12-18",
   "inceptionDate": "2013-06-04",
   "exchange": "NYSE",
   "closePrice": "$23.59",
   "closePriceAsOfDate": "2026-12-18",
-  "premiumDiscount": "-0.34%",
-  "premiumDiscountValue": -0.338,
-  "premiumDiscountAsOfDate": "2026-12-17",
+  "premiumDiscount": "-0.30%",
+  "premiumDiscountValue": -0.2959,
+  "premiumDiscountAsOfDate": "2026-12-18",
   "cusip": "233051705",
   "isin": "US2330517051",
   "distributions": {
     "frequency": "Monthly",
-    "exDate": "2026-12-01",
-    "dividend": "0.07444",
+    "exDate": "2026-12-21",
+    "dividend": "0.08076",
     "paymentsPerYear": 12,
     "headers": [
       "Ex-Date",
       "Amount"
     ],
     "rows": [
-      [
-        "2026-02-02",
-        "0.0767"
-      ],
       [
         "2026-03-02",
         "0.07339"
@@ -79,6 +75,10 @@
       [
         "2026-12-04",
         "0"
+      ],
+      [
+        "2026-12-21",
+        "0.08076"
       ]
     ]
   },
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 187,
-    "asOfDate": "2026-12-17",
+    "asOfDate": "2026-12-18",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/RVNU/Securities"
   },
   "history": {
@@ -141,7 +141,7 @@
     "asOfDate": "2026-12-18",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/RVNU/Performance + https://query1.finance.yahoo.com/v8/finance/chart/RVNU"
   },
-  "generatedAt": "2026-12-18T23:01:24.336Z",
+  "generatedAt": "2026-12-19T17:53:29.377Z",
   "netTerValue": 0.15,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -1352,6 +1352,13 @@
       "amount": 0,
       "recordDate": "2026-12-04",
       "payDate": "2026-12-11"
+    },
+    {
+      "exDate": "2026-12-21",
+      "epoch": 1797811200,
+      "amount": 0.08076,
+      "recordDate": "2026-12-21",
+      "payDate": "2026-12-29"
     }
   ]
 }

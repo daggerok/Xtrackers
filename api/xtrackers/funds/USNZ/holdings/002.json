@@ -14,20 +14,11 @@
   ],
   "rows": [
     {
-      "Name": "Ameriprise Financial Inc",
-      "Ticker": "AMP",
-      "Identifier": "03076C106",
-      "Weight": "0.05084829",
-      "Market Value": "141186.72",
-      "Shares Held": "304",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Arch Capital Gp",
       "Ticker": "ACGL",
       "Identifier": "G0450A105",
-      "Weight": "0.04959237",
-      "Market Value": "137699.51",
+      "Weight": "0.04916591",
+      "Market Value": "138362.39",
       "Shares Held": "1381",
       "Asset Category": "Equity"
     },
@@ -35,8 +26,8 @@
       "Name": "MongoDB Inc",
       "Ticker": "MDB",
       "Identifier": "60937P106",
-      "Weight": "0.04945131",
-      "Market Value": "137307.84",
+      "Weight": "0.04890332",
+      "Market Value": "137623.42",
       "Shares Held": "509",
       "Asset Category": "Equity"
     },
@@ -44,8 +35,8 @@
       "Name": "Equifax",
       "Ticker": "EFX",
       "Identifier": "294429105",
-      "Weight": "0.04703565",
-      "Market Value": "130600.45",
+      "Weight": "0.04675366",
+      "Market Value": "131573.85",
       "Shares Held": "785",
       "Asset Category": "Equity"
     },
@@ -53,8 +44,8 @@
       "Name": "HP Inc",
       "Ticker": "HPQ",
       "Identifier": "40434L105",
-      "Weight": "0.04567286",
-      "Market Value": "126816.48",
+      "Weight": "0.04641599",
+      "Market Value": "130623.6",
       "Shares Held": "4376",
       "Asset Category": "Equity"
     },
@@ -62,8 +53,8 @@
       "Name": "MicroStrategy Inc",
       "Ticker": "MSTR",
       "Identifier": "594972408",
-      "Weight": "0.04438652",
-      "Market Value": "123244.8",
+      "Weight": "0.04405468",
+      "Market Value": "123978.4",
       "Shares Held": "2096",
       "Asset Category": "Equity"
     },
@@ -71,8 +62,8 @@
       "Name": "MetLife Inc",
       "Ticker": "MET",
       "Identifier": "59156R108",
-      "Weight": "0.04387592",
-      "Market Value": "121827.06",
+      "Weight": "0.04351432",
+      "Market Value": "122457.72",
       "Shares Held": "1371",
       "Asset Category": "Equity"
     },
@@ -80,8 +71,8 @@
       "Name": "Coinbase Global Inc",
       "Ticker": "COIN",
       "Identifier": "19260Q107",
-      "Weight": "0.04361497",
-      "Market Value": "121102.48",
+      "Weight": "0.04340343",
+      "Market Value": "122145.68",
       "Shares Held": "1304",
       "Asset Category": "Equity"
     },
@@ -89,8 +80,8 @@
       "Name": "Rocket Companies Inc",
       "Ticker": "RKT",
       "Identifier": "77311W101",
-      "Weight": "0.04245785",
-      "Market Value": "117889.59",
+      "Weight": "0.04299419",
+      "Market Value": "120993.99",
       "Shares Held": "7761",
       "Asset Category": "Equity"
     },
@@ -98,35 +89,35 @@
       "Name": "Hartford Financial Services Group",
       "Ticker": "HIG",
       "Identifier": "416515104",
-      "Weight": "0.04228137",
-      "Market Value": "117399.59",
+      "Weight": "0.04183136",
+      "Market Value": "117721.57",
       "Shares Held": "947",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Synchrony Financial",
-      "Ticker": "SYF",
-      "Identifier": "87165B103",
-      "Weight": "0.04016502",
-      "Market Value": "111523.28",
-      "Shares Held": "1804",
       "Asset Category": "Equity"
     },
     {
       "Name": "Nucor Corp",
       "Ticker": "NUE",
       "Identifier": "670346105",
-      "Weight": "0.03965921",
-      "Market Value": "110118.82",
+      "Weight": "0.04112383",
+      "Market Value": "115730.44",
       "Shares Held": "434",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Synchrony Financial",
+      "Ticker": "SYF",
+      "Identifier": "87165B103",
+      "Weight": "0.0400904",
+      "Market Value": "112822.16",
+      "Shares Held": "1804",
       "Asset Category": "Equity"
     },
     {
       "Name": "Cincinnati Fin Cp",
       "Ticker": "CINF",
       "Identifier": "172062101",
-      "Weight": "0.03878764",
-      "Market Value": "107698.8",
+      "Weight": "0.03858673",
+      "Market Value": "108590.55",
       "Shares Held": "615",
       "Asset Category": "Equity"
     },
@@ -134,26 +125,44 @@
       "Name": "Fifth Third Bancorp",
       "Ticker": "FITB",
       "Identifier": "316773100",
-      "Weight": "0.03663856",
-      "Market Value": "101731.61",
+      "Weight": "0.03658984",
+      "Market Value": "102970.89",
       "Shares Held": "2213",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Reddit INC",
+      "Ticker": "RDDT",
+      "Identifier": "75734B100",
+      "Weight": "0.03364499",
+      "Market Value": "94683.52",
+      "Shares Held": "878",
       "Asset Category": "Equity"
     },
     {
       "Name": "Fair Isaac Corp",
       "Ticker": "FICO",
       "Identifier": "303250104",
-      "Weight": "0.03374715",
-      "Market Value": "93703.24",
+      "Weight": "0.03329823",
+      "Market Value": "93707.68",
       "Shares Held": "148",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Rollins Inc",
+      "Ticker": "ROL",
+      "Identifier": "775711104",
+      "Weight": "0.03213009",
+      "Market Value": "90420.3",
+      "Shares Held": "2430",
       "Asset Category": "Equity"
     },
     {
       "Name": "Globalfoundries Inc",
       "Ticker": "GFS",
       "Identifier": "G39387108",
-      "Weight": "0.03267442",
-      "Market Value": "90724.66",
+      "Weight": "0.03206242",
+      "Market Value": "90229.88",
       "Shares Held": "2249",
       "Asset Category": "Equity"
     },
@@ -161,35 +170,17 @@
       "Name": "Wabtec Corp",
       "Ticker": "WAB",
       "Identifier": "929740108",
-      "Weight": "0.03199453",
-      "Market Value": "88836.88",
+      "Weight": "0.03153396",
+      "Market Value": "88742.68",
       "Shares Held": "314",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Rollins Inc",
-      "Ticker": "ROL",
-      "Identifier": "775711104",
-      "Weight": "0.03196094",
-      "Market Value": "88743.6",
-      "Shares Held": "2430",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Reddit INC",
-      "Ticker": "RDDT",
-      "Identifier": "75734B100",
-      "Weight": "0.03178869",
-      "Market Value": "88265.34",
-      "Shares Held": "878",
       "Asset Category": "Equity"
     },
     {
       "Name": "Fidelity National Information",
       "Ticker": "FIS",
       "Identifier": "31620M106",
-      "Weight": "0.03151415",
-      "Market Value": "87503.02",
+      "Weight": "0.03136575",
+      "Market Value": "88269.31",
       "Shares Held": "3649",
       "Asset Category": "Equity"
     },
@@ -197,35 +188,35 @@
       "Name": "Southwest Airlines Co",
       "Ticker": "LUV",
       "Identifier": "844741108",
-      "Weight": "0.02954463",
-      "Market Value": "82034.4",
+      "Weight": "0.02990167",
+      "Market Value": "84149.1",
       "Shares Held": "1995",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "PACCAR Inc",
-      "Ticker": "PCAR",
-      "Identifier": "693718108",
-      "Weight": "0.02878429",
-      "Market Value": "79923.24",
-      "Shares Held": "774",
       "Asset Category": "Equity"
     },
     {
       "Name": "Prudential Financial Inc",
       "Ticker": "PRU",
       "Identifier": "744320102",
-      "Weight": "0.02862962",
-      "Market Value": "79493.76",
+      "Weight": "0.02853638",
+      "Market Value": "80306.9",
       "Shares Held": "746",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "PACCAR Inc",
+      "Ticker": "PCAR",
+      "Identifier": "693718108",
+      "Weight": "0.02849631",
+      "Market Value": "80194.14",
+      "Shares Held": "774",
       "Asset Category": "Equity"
     },
     {
       "Name": "Berkley W R",
       "Ticker": "WRB",
       "Identifier": "084423102",
-      "Weight": "0.02850031",
-      "Market Value": "79134.72",
+      "Weight": "0.02841015",
+      "Market Value": "79951.68",
       "Shares Held": "1104",
       "Asset Category": "Equity"
     },
@@ -233,8 +224,8 @@
       "Name": "MARKEL CORP",
       "Ticker": "MKL",
       "Identifier": "570535104",
-      "Weight": "0.02751241",
-      "Market Value": "76391.7",
+      "Weight": "0.02737901",
+      "Market Value": "77049.84",
       "Shares Held": "42",
       "Asset Category": "Equity"
     },
@@ -242,8 +233,8 @@
       "Name": "YUM! BRANDS INC",
       "Ticker": "YUM",
       "Identifier": "988498101",
-      "Weight": "0.02597728",
-      "Market Value": "72129.2",
+      "Weight": "0.02589942",
+      "Market Value": "72886",
       "Shares Held": "440",
       "Asset Category": "Equity"
     },
@@ -251,8 +242,8 @@
       "Name": "Fox Corp Class A",
       "Ticker": "FOXA",
       "Identifier": "35137L105",
-      "Weight": "0.02394779",
-      "Market Value": "66494.08",
+      "Weight": "0.02360741",
+      "Market Value": "66435.82",
       "Shares Held": "971",
       "Asset Category": "Equity"
     },
@@ -260,8 +251,8 @@
       "Name": "Charter Communications Inc. Cl A",
       "Ticker": "CHTR",
       "Identifier": "16119P108",
-      "Weight": "0.01982928",
-      "Market Value": "55058.52",
+      "Weight": "0.02078157",
+      "Market Value": "58483.38",
       "Shares Held": "318",
       "Asset Category": "Equity"
     },
@@ -269,8 +260,8 @@
       "Name": "M&T Bank Corp",
       "Ticker": "MTB",
       "Identifier": "55261F104",
-      "Weight": "0.01949577",
-      "Market Value": "54132.48",
+      "Weight": "0.01932558",
+      "Market Value": "54385.92",
       "Shares Held": "288",
       "Asset Category": "Equity"
     },
@@ -278,17 +269,26 @@
       "Name": "Principal Financial Group Inc",
       "Ticker": "PFG",
       "Identifier": "74251V102",
-      "Weight": "0.01796254",
-      "Market Value": "49875.28",
+      "Weight": "0.01793437",
+      "Market Value": "50470.79",
       "Shares Held": "527",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "XTRACK MSCI USA CLIM ACT EQ",
+      "Ticker": "USCA",
+      "Identifier": "23306X605",
+      "Weight": "0.01748174",
+      "Market Value": "49197",
+      "Shares Held": "1150",
       "Asset Category": "Equity"
     },
     {
       "Name": "Corteva Inc.",
       "Ticker": "CTVA",
       "Identifier": "22052L104",
-      "Weight": "0.01665967",
-      "Market Value": "46257.68",
+      "Weight": "0.01606323",
+      "Market Value": "45205.04",
       "Shares Held": "5848",
       "Asset Category": "Equity"
     },
@@ -296,8 +296,8 @@
       "Name": "International Paper Co",
       "Ticker": "IP",
       "Identifier": "460146103",
-      "Weight": "0.01553846",
-      "Market Value": "43144.5",
+      "Weight": "0.01522656",
+      "Market Value": "42850.5",
       "Shares Held": "1470",
       "Asset Category": "Equity"
     },
@@ -305,8 +305,8 @@
       "Name": "Fox Corp Class B",
       "Ticker": "FOX",
       "Identifier": "35137L204",
-      "Weight": "0.01442187",
-      "Market Value": "40044.15",
+      "Weight": "0.01427604",
+      "Market Value": "40175.55",
       "Shares Held": "657",
       "Asset Category": "Equity"
     },
@@ -314,62 +314,44 @@
       "Name": "Regions Financial Corp",
       "Ticker": "RF",
       "Identifier": "7591EP100",
-      "Weight": "0.01369748",
-      "Market Value": "38032.8",
+      "Weight": "0.01363328",
+      "Market Value": "38366.7",
       "Shares Held": "1590",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Lennar Corporation Class B",
-      "Ticker": "LEN/B",
-      "Identifier": "526057302",
-      "Weight": "0.01327709",
-      "Market Value": "36865.51",
-      "Shares Held": "569",
       "Asset Category": "Equity"
     },
     {
       "Name": "KeyCorp",
       "Ticker": "KEY",
       "Identifier": "493267108",
-      "Weight": "0.01322518",
-      "Market Value": "36721.4",
+      "Weight": "0.01312928",
+      "Market Value": "36948.33",
       "Shares Held": "2063",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Vanguard Mid-Cap ETF",
-      "Ticker": "VO",
-      "Identifier": "922908629",
-      "Weight": "0.01140232",
-      "Market Value": "31660",
-      "Shares Held": "400",
+      "Name": "Lennar Corporation Class B",
+      "Ticker": "LEN/B",
+      "Identifier": "526057302",
+      "Weight": "0.01247508",
+      "Market Value": "35107.3",
+      "Shares Held": "569",
       "Asset Category": "Equity"
     },
     {
       "Name": "General Motors Co",
       "Ticker": "GM",
       "Identifier": "37045V100",
-      "Weight": "0.00957818",
-      "Market Value": "26595.03",
+      "Weight": "0.00964642",
+      "Market Value": "27146.9",
       "Shares Held": "319",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "ISHARES PARIS - ALIG CLI MUE",
-      "Ticker": "PABU",
-      "Identifier": "46436E411",
-      "Weight": "0.0077378",
-      "Market Value": "21484.98",
-      "Shares Held": "300",
       "Asset Category": "Equity"
     },
     {
       "Name": "Ford Motor Co",
       "Ticker": "F",
       "Identifier": "345370860",
-      "Weight": "0.00236663",
-      "Market Value": "6571.26",
+      "Weight": "0.00238532",
+      "Market Value": "6712.76",
       "Shares Held": "566",
       "Asset Category": "Equity"
     },
@@ -377,8 +359,8 @@
       "Name": "Northern Trust Corp",
       "Ticker": "NTRS",
       "Identifier": "665859104",
-      "Weight": "0.00211047",
-      "Market Value": "5859.98",
+      "Weight": "0.00209647",
+      "Market Value": "5899.88",
       "Shares Held": "38",
       "Asset Category": "Equity"
     },
@@ -386,8 +368,8 @@
       "Name": "Humana Inc",
       "Ticker": "HUM",
       "Identifier": "444859102",
-      "Weight": "0.00200907",
-      "Market Value": "5578.43",
+      "Weight": "0.00199444",
+      "Market Value": "5612.75",
       "Shares Held": "13",
       "Asset Category": "Equity"
     },
@@ -395,8 +377,8 @@
       "Name": "Ares Management Corp",
       "Ticker": "ARES",
       "Identifier": "03990B101",
-      "Weight": "0.00131254",
-      "Market Value": "3644.43",
+      "Weight": "0.00132202",
+      "Market Value": "3720.41",
       "Shares Held": "29",
       "Asset Category": "Equity"
     },
@@ -404,8 +386,8 @@
       "Name": "Citizens Financial Group Inc",
       "Ticker": "CFG",
       "Identifier": "174610105",
-      "Weight": "0.00109958",
-      "Market Value": "3053.12",
+      "Weight": "0.00108868",
+      "Market Value": "3063.76",
       "Shares Held": "56",
       "Asset Category": "Equity"
     },
@@ -413,8 +395,8 @@
       "Name": "Tyson Foods Inc-CL A",
       "Ticker": "TSN",
       "Identifier": "902494103",
-      "Weight": "0.00105489",
-      "Market Value": "2929.04",
+      "Weight": "0.00104348",
+      "Market Value": "2936.56",
       "Shares Held": "47",
       "Asset Category": "Equity"
     },
@@ -422,8 +404,8 @@
       "Name": "Everest Re Group",
       "Ticker": "RE",
       "Identifier": "G3223R108",
-      "Weight": "0.00055702",
-      "Market Value": "1546.64",
+      "Weight": "0.00055378",
+      "Market Value": "1558.44",
       "Shares Held": "4",
       "Asset Category": "Equity"
     },
@@ -431,8 +413,8 @@
       "Name": "Archer-Daniels-Midland Co",
       "Ticker": "ADM",
       "Identifier": "039483102",
-      "Weight": "0.00026674",
-      "Market Value": "740.64",
+      "Weight": "0.00026228",
+      "Market Value": "738.12",
       "Shares Held": "12",
       "Asset Category": "Equity"
     },
@@ -442,7 +424,7 @@
       "Identifier": "-",
       "Weight": "0",
       "Market Value": "0",
-      "Shares Held": "1",
+      "Shares Held": "0",
       "Asset Category": "Future"
     },
     {
@@ -451,8 +433,26 @@
       "Identifier": "-",
       "Weight": "0",
       "Market Value": "0",
-      "Shares Held": "22",
+      "Shares Held": "7",
       "Asset Category": "Future"
+    },
+    {
+      "Name": "ISHARES PARIS - ALIG CLI MUE",
+      "Ticker": "PABU",
+      "Identifier": "46436E411",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "0",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Vanguard Mid-Cap ETF",
+      "Ticker": "VO",
+      "Identifier": "922908629",
+      "Weight": "0",
+      "Market Value": "0",
+      "Shares Held": "0",
+      "Asset Category": "Equity"
     }
   ]
 }
