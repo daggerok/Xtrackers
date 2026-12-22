@@ -2,7 +2,7 @@
   "ticker": "SNPD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1029,
+  "totalRows": 1033,
   "headers": [
     "Date",
     "NAV",
@@ -180,9 +180,33 @@
     },
     {
       "Date": "2026-12-15",
-      "NAV": "",
+      "NAV": "29.58",
       "Market Price": "29.612",
-      "Premium/Discount": ""
+      "Premium/Discount": "0.1082"
+    },
+    {
+      "Date": "2026-12-16",
+      "NAV": "29.64",
+      "Market Price": "29.650999",
+      "Premium/Discount": "0.0371"
+    },
+    {
+      "Date": "2026-12-17",
+      "NAV": "29.9",
+      "Market Price": "29.874001",
+      "Premium/Discount": "-0.087"
+    },
+    {
+      "Date": "2026-12-18",
+      "NAV": "29.88",
+      "Market Price": "29.875999",
+      "Premium/Discount": "-0.0134"
+    },
+    {
+      "Date": "2026-12-21",
+      "NAV": "29.73",
+      "Market Price": "29.743",
+      "Premium/Discount": "0.0437"
     }
   ]
 }

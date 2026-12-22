@@ -2,7 +2,7 @@
   "ticker": "ASHS",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3163,
+  "totalRows": 3167,
   "headers": [
     "Date",
     "NAV",
@@ -984,9 +984,33 @@
     },
     {
       "Date": "2026-12-15",
-      "NAV": "",
-      "Market Price": "35.630199",
-      "Premium/Discount": ""
+      "NAV": "35.97",
+      "Market Price": "35.630001",
+      "Premium/Discount": "-0.9452"
+    },
+    {
+      "Date": "2026-12-16",
+      "NAV": "35.94",
+      "Market Price": "35.939999",
+      "Premium/Discount": "0"
+    },
+    {
+      "Date": "2026-12-17",
+      "NAV": "35.83",
+      "Market Price": "36.009998",
+      "Premium/Discount": "0.5024"
+    },
+    {
+      "Date": "2026-12-18",
+      "NAV": "34.77",
+      "Market Price": "34.919998",
+      "Premium/Discount": "0.4314"
+    },
+    {
+      "Date": "2026-12-21",
+      "NAV": "35.28",
+      "Market Price": "35.220001",
+      "Premium/Discount": "-0.1701"
     }
   ]
 }

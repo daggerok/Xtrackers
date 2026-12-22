@@ -2,7 +2,7 @@
   "ticker": "MIDE",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 264,
+  "totalRows": 263,
   "headers": [
     "Name",
     "Ticker",
@@ -14,65 +14,65 @@
   ],
   "rows": [
     {
-      "Name": "Euronet Worldwide Inc",
-      "Ticker": "EEFT",
-      "Identifier": "298736109",
-      "Weight": "0.11268423",
-      "Market Value": "3982.86",
-      "Shares Held": "58",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Scotts Miracle-Gro",
       "Ticker": "SMG",
       "Identifier": "810186106",
-      "Weight": "0.11043358",
-      "Market Value": "3903.31",
+      "Weight": "0.10745122",
+      "Market Value": "3837.61",
       "Shares Held": "73",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Avis Budget Group Inc",
-      "Ticker": "CAR",
-      "Identifier": "053774105",
-      "Weight": "0.10857675",
-      "Market Value": "3837.68",
-      "Shares Held": "28",
       "Asset Category": "Equity"
     },
     {
       "Name": "Visteon Corp",
       "Ticker": "VC",
       "Identifier": "92839U206",
-      "Weight": "0.10792518",
-      "Market Value": "3814.65",
+      "Weight": "0.10683355",
+      "Market Value": "3815.55",
       "Shares Held": "45",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Hilton Grand Vacations Inc",
-      "Ticker": "HGV",
-      "Identifier": "43283X105",
-      "Weight": "0.10681754",
-      "Market Value": "3775.5",
-      "Shares Held": "90",
+      "Name": "KB HOME",
+      "Ticker": "KBH",
+      "Identifier": "48666K109",
+      "Weight": "0.10661376",
+      "Market Value": "3807.7",
+      "Shares Held": "101",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "iShares ESG Screened S&P Mid-Cap ETF",
+      "Ticker": "XJH",
+      "Identifier": "46436E551",
+      "Weight": "0.10134425",
+      "Market Value": "3619.5",
+      "Shares Held": "75",
       "Asset Category": "Equity"
     },
     {
       "Name": "LANCASTER COLONY CORP",
       "Ticker": "LANC",
       "Identifier": "513847103",
-      "Weight": "0.10549261",
-      "Market Value": "3728.67",
+      "Weight": "0.10064958",
+      "Market Value": "3594.69",
       "Shares Held": "33",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Hilton Grand Vacations Inc",
+      "Ticker": "HGV",
+      "Identifier": "43283X105",
+      "Weight": "0.09507796",
+      "Market Value": "3395.7",
+      "Shares Held": "90",
       "Asset Category": "Equity"
     },
     {
       "Name": "Westlake Chemical Corp",
       "Ticker": "WLK",
       "Identifier": "960413102",
-      "Weight": "0.09122792",
-      "Market Value": "3224.48",
+      "Weight": "0.08898246",
+      "Market Value": "3178",
       "Shares Held": "56",
       "Asset Category": "Equity"
     },
@@ -80,17 +80,26 @@
       "Name": "IPG Photonics Corp",
       "Ticker": "IPGP",
       "Identifier": "44980X109",
-      "Weight": "0.07946003",
-      "Market Value": "2808.54",
+      "Weight": "0.08020181",
+      "Market Value": "2864.4",
       "Shares Held": "42",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "DENTSPLY SIRONA INC",
+      "Ticker": "XRAY",
+      "Identifier": "24906P109",
+      "Weight": "0.07187588",
+      "Market Value": "2567.04",
+      "Shares Held": "336",
       "Asset Category": "Equity"
     },
     {
       "Name": "Brighthouse Financial",
       "Ticker": "BHF",
       "Identifier": "10922N103",
-      "Weight": "0.07592491",
-      "Market Value": "2683.59",
+      "Weight": "0.07062934",
+      "Market Value": "2522.52",
       "Shares Held": "91",
       "Asset Category": "Equity"
     },
@@ -98,40 +107,22 @@
       "Name": "Greif Inc-CL A",
       "Ticker": "GEF",
       "Identifier": "397624107",
-      "Weight": "0.0719654",
-      "Market Value": "2543.64",
+      "Weight": "0.06746679",
+      "Market Value": "2409.57",
       "Shares Held": "41",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "DENTSPLY SIRONA INC",
-      "Ticker": "XRAY",
-      "Identifier": "24906P109",
-      "Weight": "0.07186694",
-      "Market Value": "2540.16",
-      "Shares Held": "336",
       "Asset Category": "Equity"
     },
     {
       "Name": "Pilgrim's Pride Corp",
       "Ticker": "PPC",
       "Identifier": "72147K108",
-      "Weight": "0.0622702",
-      "Market Value": "2200.96",
+      "Weight": "0.06213653",
+      "Market Value": "2219.2",
       "Shares Held": "76",
       "Asset Category": "Equity"
     },
     {
-      "Name": "Whirlpool Corp",
-      "Ticker": "WHR",
-      "Identifier": "963320106",
-      "Weight": "0.06137446",
-      "Market Value": "2169.3",
-      "Shares Held": "105",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "MCR EM S&P SC 400 DEC26",
+      "Name": "Mcr Em S&P SC 400 Mar27",
       "Ticker": "-",
       "Identifier": "-",
       "Weight": "0",

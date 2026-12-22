@@ -2,7 +2,7 @@
   "ticker": "KOKU",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1682,
+  "totalRows": 1686,
   "headers": [
     "Date",
     "NAV",
@@ -4098,9 +4098,33 @@
     },
     {
       "Date": "2026-12-15",
-      "NAV": "",
+      "NAV": "120.79",
       "Market Price": "120.527",
-      "Premium/Discount": ""
+      "Premium/Discount": "-0.2177"
+    },
+    {
+      "Date": "2026-12-16",
+      "NAV": "121.51",
+      "Market Price": "121.541",
+      "Premium/Discount": "0.0255"
+    },
+    {
+      "Date": "2026-12-17",
+      "NAV": "124.81",
+      "Market Price": "124.483002",
+      "Premium/Discount": "-0.262"
+    },
+    {
+      "Date": "2026-12-18",
+      "NAV": "125.93",
+      "Market Price": "125.654999",
+      "Premium/Discount": "-0.2184"
+    },
+    {
+      "Date": "2026-12-21",
+      "NAV": "126.81",
+      "Market Price": "126.587997",
+      "Premium/Discount": "-0.1751"
     }
   ]
 }
