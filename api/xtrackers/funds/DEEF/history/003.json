@@ -2,7 +2,7 @@
   "ticker": "DEEF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2785,
+  "totalRows": 2786,
   "headers": [
     "Date",
     "NAV",
@@ -4719,6 +4719,12 @@
       "NAV": "37.96",
       "Market Price": "38.023998",
       "Premium/Discount": "0.1686"
+    },
+    {
+      "Date": "2026-12-22",
+      "NAV": "",
+      "Market Price": "38.189999",
+      "Premium/Discount": ""
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "DBEM",
   "page": 4,
   "pageSize": 1000,
-  "totalRows": 3908,
+  "totalRows": 3909,
   "headers": [
     "Date",
     "NAV",
@@ -5457,6 +5457,12 @@
       "NAV": "34.09",
       "Market Price": "34",
       "Premium/Discount": "-0.264"
+    },
+    {
+      "Date": "2026-12-22",
+      "NAV": "",
+      "Market Price": "33.595001",
+      "Premium/Discount": ""
     }
   ]
 }

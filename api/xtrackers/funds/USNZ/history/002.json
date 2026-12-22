@@ -2,7 +2,7 @@
   "ticker": "USNZ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1127,
+  "totalRows": 1128,
   "headers": [
     "Date",
     "NAV",
@@ -771,6 +771,12 @@
       "NAV": "46.04",
       "Market Price": "46.046001",
       "Premium/Discount": "0.013"
+    },
+    {
+      "Date": "2026-12-22",
+      "NAV": "",
+      "Market Price": "45.639999",
+      "Premium/Discount": ""
     }
   ]
 }

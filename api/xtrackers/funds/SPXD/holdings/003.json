@@ -2,7 +2,7 @@
   "ticker": "SPXD",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 509,
+  "totalRows": 506,
   "headers": [
     "Name",
     "Ticker",
@@ -17,8 +17,8 @@
       "Name": "Autodesk Inc",
       "Ticker": "ADSK",
       "Identifier": "052769106",
-      "Weight": "0.00558094",
-      "Market Value": "445.52",
+      "Weight": "0.00539623",
+      "Market Value": "431.94",
       "Shares Held": "2",
       "Asset Category": "Equity"
     },
@@ -26,8 +26,8 @@
       "Name": "Datadog Inc",
       "Ticker": "DDOG",
       "Identifier": "23804L103",
-      "Weight": "0.00508889",
-      "Market Value": "406.24",
+      "Weight": "0.00510064",
+      "Market Value": "408.28",
       "Shares Held": "2",
       "Asset Category": "Equity"
     },
@@ -35,8 +35,8 @@
       "Name": "Old Dominion Freight Line Inc",
       "Ticker": "ODFL",
       "Identifier": "679580100",
-      "Weight": "0.00423256",
-      "Market Value": "337.88",
+      "Weight": "0.00423413",
+      "Market Value": "338.92",
       "Shares Held": "2",
       "Asset Category": "Equity"
     },
@@ -44,8 +44,8 @@
       "Name": "PTC Inc",
       "Ticker": "PMTC",
       "Identifier": "69370C100",
-      "Weight": "0.002454",
-      "Market Value": "195.9",
+      "Weight": "0.00245575",
+      "Market Value": "196.57",
       "Shares Held": "1",
       "Asset Category": "Equity"
     },
@@ -53,8 +53,8 @@
       "Name": "Incyte",
       "Ticker": "INCY",
       "Identifier": "45337C102",
-      "Weight": "0.00147002",
-      "Market Value": "117.35",
+      "Weight": "0.00145244",
+      "Market Value": "116.26",
       "Shares Held": "1",
       "Asset Category": "Equity"
     },
@@ -62,36 +62,9 @@
       "Name": "TPG Inc. - Contingent Value Right",
       "Ticker": "-",
       "Identifier": "436CVR021",
-      "Weight": "0.00000313",
+      "Weight": "0.00000312",
       "Market Value": "0.25",
       "Shares Held": "25",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "SP500 MIC EMIN Futures Mar27",
-      "Ticker": "-",
-      "Identifier": "-",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Future"
-    },
-    {
-      "Name": "Alexandria Real Estate Equities",
-      "Ticker": "ARE",
-      "Identifier": "015271109",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Mosaic Co/The",
-      "Ticker": "MOS",
-      "Identifier": "61945C103",
-      "Weight": "0",
-      "Market Value": "0",
-      "Shares Held": "0",
       "Asset Category": "Equity"
     }
   ]
