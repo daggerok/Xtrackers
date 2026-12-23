@@ -2,7 +2,7 @@
   "ticker": "SPXD",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 358,
+  "totalRows": 359,
   "headers": [
     "Date",
     "NAV",
@@ -2154,8 +2154,14 @@
     },
     {
       "Date": "2026-12-22",
-      "NAV": "",
+      "NAV": "29.65",
       "Market Price": "29.6441",
+      "Premium/Discount": "-0.0199"
+    },
+    {
+      "Date": "2026-12-23",
+      "NAV": "",
+      "Market Price": "29.709999",
       "Premium/Discount": ""
     }
   ]

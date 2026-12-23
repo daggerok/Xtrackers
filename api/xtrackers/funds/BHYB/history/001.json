@@ -2,7 +2,7 @@
   "ticker": "BHYB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 792,
+  "totalRows": 793,
   "headers": [
     "Date",
     "NAV",
@@ -4758,8 +4758,14 @@
     },
     {
       "Date": "2026-12-22",
-      "NAV": "",
+      "NAV": "51.7",
       "Market Price": "51.900101",
+      "Premium/Discount": "0.387"
+    },
+    {
+      "Date": "2026-12-23",
+      "NAV": "",
+      "Market Price": "51.874001",
       "Premium/Discount": ""
     }
   ]
