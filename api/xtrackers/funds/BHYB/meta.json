@@ -17,9 +17,9 @@
   "exchange": "Cboe",
   "closePrice": "$51.94",
   "closePriceAsOfDate": "2026-12-23",
-  "premiumDiscount": "0.34%",
-  "premiumDiscountValue": 0.3366,
-  "premiumDiscountAsOfDate": "2026-12-22",
+  "premiumDiscount": "0.37%",
+  "premiumDiscountValue": 0.3671,
+  "premiumDiscountAsOfDate": "2026-12-23",
   "cusip": "23306X878",
   "isin": "US23306X8781",
   "distributions": {
@@ -112,11 +112,11 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": 8.11,
-    "dividendYield": 9.02,
-    "dividendYieldText": "9.02%",
+    "dividendYield": 9.01,
+    "dividendYieldText": "9.01%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 7.42,
-    "secYieldText": "7.42%",
+    "secYield": 7.4,
+    "secYieldText": "7.40%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": "2026-11-30"
   },
@@ -130,7 +130,7 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1462,
+    "totalRows": 1460,
     "asOfDate": "2026-12-22",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/BHYB/Securities"
   },
@@ -143,7 +143,7 @@
     "asOfDate": "2026-12-23",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/BHYB/Performance + https://query1.finance.yahoo.com/v8/finance/chart/BHYB"
   },
-  "generatedAt": "2026-12-24T06:41:09.369Z",
+  "generatedAt": "2026-12-24T07:11:33.663Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -163,12 +163,12 @@
     "indexTicker": "H4CC"
   },
   "yields": {
-    "dividendYield": 9.02,
-    "dividendYieldText": "9.02%",
+    "dividendYield": 9.01,
+    "dividendYieldText": "9.01%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 9.02,
-    "secYield": 7.42,
-    "secYieldText": "7.42%",
+    "distributionRate": 9.01,
+    "secYield": 7.4,
+    "secYieldText": "7.40%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [
