@@ -75,14 +75,14 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published or coverage-checked derived annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized when coverage supports it and the fund is at least one year old (DWS's cumulative SI of a younger fund is dropped) -> *SI Ann.*
-- `dividendYield` - official indicated distribution rate, or latest positive distribution × frequency ÷ NAV when the rate is missing; when the official rate is 0 but distributions were paid in the last 12 months, the trailing 12-month distributions ÷ NAV; a published 0.00% with no payments in 12 months stays 0 and `yields.dividendYieldKind` says so
+- `dividendYield` - official indicated distribution rate, or regular distributions of a year / last close when the rate is missing; when the official rate is 0 but distributions were paid in the last 12 months, the trailing 12-month distributions ÷ NAV; a published 0.00% with no payments in 12 months stays 0 and `yields.dividendYieldKind` says so
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when the yield is `null`:
 
   | Code | Meaning for Xtrackers |
   | --- | --- |
   | `official-distribution-rate` | the official DWS distribution rate (also a published 0.00% with no payments in 12 months) |
   | `computed-trailing-12m` | the official rate is 0 but distributions were paid: trailing 12-month distributions ÷ NAV |
-  | `indicated` | no official rate: latest positive distribution × payments per year ÷ NAV |
+  | `indicated` | no official rate: regular distributions of a year / last close |
 - `terValue` / `terGrossValue` - net expense ratio (after waivers; the gross one when it is the only number) and gross expense ratio (`Total operating expenses`), with `ter` / `terGross` text; `meta.json` keeps `netTerValue`
 - `secYield` - 30-day SEC yield when published; `—` otherwise
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the Yahoo Finance daily closes since listing (chart API, split-adjusted, not dividend-adjusted; the published NAV and market price history is not split-adjusted), with the last close as the price. Read for every fund the run updates; a failed chart, or one that starts more than 31 days after the published history, keeps the published values; `null` (never `0`) when the history is too short:
