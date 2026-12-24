@@ -905,7 +905,9 @@ describe('pipeline 4', () => {
     const third = await seeded();
     await quietRun(third, { TICKERS: 'ASHR' }, noRate);
     const thirdMetrics = record((await rowOf(third, 'ASHR')).metrics);
-    expect([thirdMetrics.dividendYield, thirdMetrics.dividendYieldBasis]).toEqual([0.61, 'indicated']);
+    // dividendRate of the price history / last close
+    expect([thirdMetrics.dividendYield, thirdMetrics.dividendYieldBasis]).toEqual([0.71, 'indicated']);
+    expect([thirdMetrics.dividendRate, Number((Number(thirdMetrics.dividendRate) / Number(thirdMetrics.range52wClose) * 100).toFixed(2))]).toEqual([0.25, 0.71]);
   });
 
   test('a new catalog fund is reported, the step summary lists controls, outcomes and failures and redacts the SEC contact', async () => {
