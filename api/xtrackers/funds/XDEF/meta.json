@@ -17,8 +17,8 @@
   "exchange": "NASDAQ",
   "closePrice": "$22.62",
   "closePriceAsOfDate": "2026-12-23",
-  "premiumDiscount": "0.52%",
-  "premiumDiscountValue": 0.5162,
+  "premiumDiscount": "0.54%",
+  "premiumDiscountValue": 0.5386,
   "premiumDiscountAsOfDate": "2026-12-22",
   "cusip": "23306X761",
   "isin": "US23306X7619",
@@ -110,7 +110,7 @@
     "asOfDate": "2026-12-23",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/XDEF/Performance + https://query1.finance.yahoo.com/v8/finance/chart/XDEF"
   },
-  "generatedAt": "2026-12-23T22:07:15.207Z",
+  "generatedAt": "2026-12-24T01:57:19.707Z",
   "netTerValue": 0.35,
   "source": {
     "provider": "Xtrackers (DWS)",

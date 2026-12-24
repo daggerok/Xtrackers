@@ -17,8 +17,8 @@
   "exchange": "NYSE",
   "closePrice": "$33.73",
   "closePriceAsOfDate": "2026-12-23",
-  "premiumDiscount": "-0.20%",
-  "premiumDiscountValue": -0.2019,
+  "premiumDiscount": "-0.21%",
+  "premiumDiscountValue": -0.2081,
   "premiumDiscountAsOfDate": "2026-12-22",
   "cusip": "233051101",
   "isin": "US2330511013",
@@ -145,7 +145,7 @@
     "asOfDate": "2026-12-23",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DBEM/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DBEM"
   },
-  "generatedAt": "2026-12-23T22:05:11.412Z",
+  "generatedAt": "2026-12-24T01:55:15.178Z",
   "netTerValue": 0.66,
   "source": {
     "provider": "Xtrackers (DWS)",
