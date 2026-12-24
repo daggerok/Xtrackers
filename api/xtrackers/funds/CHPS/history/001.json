@@ -2,7 +2,7 @@
   "ticker": "CHPS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 868,
+  "totalRows": 869,
   "headers": [
     "Date",
     "NAV",
@@ -5217,6 +5217,12 @@
       "NAV": "66.07",
       "Market Price": "66.629997",
       "Premium/Discount": "0.8476"
+    },
+    {
+      "Date": "2026-12-24",
+      "NAV": "",
+      "Market Price": "65.9636",
+      "Premium/Discount": ""
     }
   ]
 }

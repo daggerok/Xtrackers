@@ -2,7 +2,7 @@
   "ticker": "HYUP",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2251,
+  "totalRows": 2252,
   "headers": [
     "Date",
     "NAV",
@@ -1515,6 +1515,12 @@
       "NAV": "38.46",
       "Market Price": "38.466",
       "Premium/Discount": "0.0156"
+    },
+    {
+      "Date": "2026-12-24",
+      "NAV": "",
+      "Market Price": "38.555",
+      "Premium/Discount": ""
     }
   ]
 }

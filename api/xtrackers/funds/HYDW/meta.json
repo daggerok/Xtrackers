@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-23",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
-  "closePrice": "$45.78",
-  "closePriceAsOfDate": "2026-12-23",
+  "closePrice": "$45.81",
+  "closePriceAsOfDate": "2026-12-24",
   "premiumDiscount": "0.28%",
   "premiumDiscountValue": 0.276,
   "premiumDiscountAsOfDate": "2026-12-23",
@@ -138,11 +138,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2251,
-    "asOfDate": "2026-12-23",
+    "totalRows": 2252,
+    "asOfDate": "2026-12-24",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYDW/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYDW"
   },
-  "generatedAt": "2026-12-24T07:12:35.405Z",
+  "generatedAt": "2026-12-24T19:40:57.632Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

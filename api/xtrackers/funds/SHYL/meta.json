@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-23",
   "inceptionDate": "2018-01-10",
   "exchange": "NYSE",
-  "closePrice": "$42.04",
-  "closePriceAsOfDate": "2026-12-23",
+  "closePrice": "$42.16",
+  "closePriceAsOfDate": "2026-12-24",
   "premiumDiscount": "-0.07%",
   "premiumDiscountValue": -0.0713,
   "premiumDiscountAsOfDate": "2026-12-23",
@@ -139,11 +139,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2252,
-    "asOfDate": "2026-12-23",
+    "totalRows": 2253,
+    "asOfDate": "2026-12-24",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SHYL/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SHYL"
   },
-  "generatedAt": "2026-12-24T07:13:12.286Z",
+  "generatedAt": "2026-12-24T19:41:34.522Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

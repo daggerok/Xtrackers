@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-23",
   "inceptionDate": "2026-10-01",
   "exchange": "Cboe",
-  "closePrice": "$24.52",
-  "closePriceAsOfDate": "2026-12-23",
+  "closePrice": "$24.72",
+  "closePriceAsOfDate": "2026-12-24",
   "premiumDiscount": "0.45%",
   "premiumDiscountValue": 0.4506,
   "premiumDiscountAsOfDate": "2026-12-23",
@@ -72,11 +72,11 @@
     "tr5y": null,
     "tr10y": null,
     "siAnn": null,
-    "dividendYield": 0.91,
-    "dividendYieldText": "0.91%",
+    "dividendYield": 0.9,
+    "dividendYieldText": "0.90%",
     "dividendYieldBasis": "official-distribution-rate",
-    "secYield": 2.31,
-    "secYieldText": "2.31%",
+    "secYield": 2.39,
+    "secYieldText": "2.39%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
     "performanceAsOf": null
   },
@@ -96,11 +96,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 60,
-    "asOfDate": "2026-12-23",
+    "totalRows": 61,
+    "asOfDate": "2026-12-24",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EAFH/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EAFH"
   },
-  "generatedAt": "2026-12-24T07:12:18.835Z",
+  "generatedAt": "2026-12-24T19:40:41.044Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -120,12 +120,12 @@
     "indexTicker": "HU123756"
   },
   "yields": {
-    "dividendYield": 0.91,
-    "dividendYieldText": "0.91%",
+    "dividendYield": 0.9,
+    "dividendYieldText": "0.90%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 0.91,
-    "secYield": 2.31,
-    "secYieldText": "2.31%",
+    "distributionRate": 0.9,
+    "secYield": 2.39,
+    "secYieldText": "2.39%",
     "secYieldKind": "official DWS 30-day SEC yield"
   },
   "distributionEvents": [

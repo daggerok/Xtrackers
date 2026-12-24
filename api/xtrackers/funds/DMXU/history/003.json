@@ -2,7 +2,7 @@
   "ticker": "DMXU",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2087,
+  "totalRows": 2088,
   "headers": [
     "Date",
     "NAV",
@@ -531,6 +531,12 @@
       "NAV": "35.61",
       "Market Price": "35.654999",
       "Premium/Discount": "0.1264"
+    },
+    {
+      "Date": "2026-12-24",
+      "NAV": "",
+      "Market Price": "35.8951",
+      "Premium/Discount": ""
     }
   ]
 }

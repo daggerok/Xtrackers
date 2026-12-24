@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-23",
   "inceptionDate": "2019-03-07",
   "exchange": "NYSE",
-  "closePrice": "$65.70",
-  "closePriceAsOfDate": "2026-12-23",
+  "closePrice": "$66.17",
+  "closePriceAsOfDate": "2026-12-24",
   "premiumDiscount": "0.02%",
   "premiumDiscountValue": 0.0198,
   "premiumDiscountAsOfDate": "2026-12-23",
@@ -135,11 +135,11 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1963,
-    "asOfDate": "2026-12-23",
+    "totalRows": 1964,
+    "asOfDate": "2026-12-24",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/USSG/Performance + https://query1.finance.yahoo.com/v8/finance/chart/USSG"
   },
-  "generatedAt": "2026-12-24T07:13:48.927Z",
+  "generatedAt": "2026-12-24T19:42:10.519Z",
   "netTerValue": 0.09,
   "source": {
     "provider": "Xtrackers (DWS)",

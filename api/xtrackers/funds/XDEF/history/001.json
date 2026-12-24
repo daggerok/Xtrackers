@@ -2,7 +2,7 @@
   "ticker": "XDEF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 218,
+  "totalRows": 219,
   "headers": [
     "Date",
     "NAV",
@@ -1317,6 +1317,12 @@
       "NAV": "22.51",
       "Market Price": "22.620001",
       "Premium/Discount": "0.4887"
+    },
+    {
+      "Date": "2026-12-24",
+      "NAV": "",
+      "Market Price": "22.695",
+      "Premium/Discount": ""
     }
   ]
 }

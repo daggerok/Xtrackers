@@ -2,7 +2,7 @@
   "ticker": "SNPD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1035,
+  "totalRows": 1036,
   "headers": [
     "Date",
     "NAV",
@@ -219,6 +219,12 @@
       "NAV": "29.99",
       "Market Price": "29.969999",
       "Premium/Discount": "-0.0667"
+    },
+    {
+      "Date": "2026-12-24",
+      "NAV": "",
+      "Market Price": "30.243",
+      "Premium/Discount": ""
     }
   ]
 }
