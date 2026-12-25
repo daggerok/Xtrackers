@@ -78,20 +78,7 @@
     "secYield": 2.39,
     "secYieldText": "2.39%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
-    "performanceAsOf": null,
-    "week52Low": 23.6325,
-    "week52High": 25.995,
-    "range52w": 46.12,
-    "range52wClose": 24.722,
-    "range52wAsOf": "2026-12-24",
-    "range52wSince": "2026-10-22",
-    "range52wBasis": "Close",
-    "pctFrom52wHigh": -4.9,
-    "athPrice": 25.995,
-    "athDate": "2026-10-29",
-    "athBasis": "daily closes since 2026-10-22",
-    "pctFromAth": -4.9,
-    "benchmarkAsOf": "2026-12-24"
+    "performanceAsOf": null
   },
   "holdings": {
     "pages": [
@@ -113,7 +100,7 @@
     "asOfDate": "2026-12-24",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/EAFH/Performance + https://query1.finance.yahoo.com/v8/finance/chart/EAFH"
   },
-  "generatedAt": "2026-12-24T19:40:41.044Z",
+  "generatedAt": "2026-12-25T04:45:11.428Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
