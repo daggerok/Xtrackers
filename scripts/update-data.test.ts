@@ -1,4 +1,6 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
+import { pathToFileURL } from 'node:url';
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { mkdir, mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import { readFileSync, readdirSync, rmSync, statSync, utimesSync } from 'node:fs';
@@ -26,8 +28,8 @@ import {
 // ---------------------------------------------------------------------------
 // Shared setup: clean environment, pinned TZ, restored fetch / exit code / console / AbortSignal
 // ---------------------------------------------------------------------------
-const scriptsDir = new URL('.', import.meta.url).pathname;
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const scriptsDir = new URL('.', pathToFileURL(__filename).href).pathname;
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const configFile = (): Record<string, string> => JSON.parse(read('scripts/update-data.config.json'));
 const realFetch = globalThis.fetch;
 const realExitCode = process.exitCode;
@@ -268,7 +270,7 @@ describe('controls 3', () => {
   test('a real bootstrap uses the edited adjacent config, ENOENT keeps the built-in defaults, malformed JSON or unknown keys fail', async () => {
     const root = await tempRoot();
     const script = join(root, 'scripts', 'update-data.ts'), file = join(root, 'scripts', 'update-data.config.json');
-    await Bun.write(script, await Bun.file(new URL('./update-data.ts', import.meta.url)).text());
+    await Bun.write(script, await Bun.file(new URL('./update-data.ts', pathToFileURL(__filename).href)).text());
     await Bun.write(file, JSON.stringify({ ...configFile(), REQUEST_SLEEP: '2.5', CONCURRENCY: '3', TICKERS: 'HYLB', HISTORY_RANGE: '5y' }));
     const evaluate = async (env: Record<string, string | undefined>) => {
       const code = `const m=await import(${JSON.stringify(script)});const c=m.readConfig(await m.runtimeControls());console.log(JSON.stringify({sleep:c.requestSleepSeconds,lanes:c.concurrency,tickers:[...c.tickers],range:c.historyRange}));`;
@@ -958,7 +960,7 @@ describe('pipeline 4', () => {
         const manifest = record(meta[kind]), pages = array(manifest.pages).map(String);
         expect(pages.length).toBe(Math.ceil(Number(manifest.totalRows) / Number(manifest.pageSize)));
         let rowCount = 0;
-        for (const [i, path] of pages.entries()) {
+        for (const [i, path] of Array.from(pages.entries())) {
           const page = await json(`funds/${ticker}/${path}`), rows = array(page.rows).map(record);
           expect([page.ticker, page.page, page.totalRows]).toEqual([ticker, i + 1, manifest.totalRows]);
           expect(rows.length).toBeLessThanOrEqual(Number(manifest.pageSize));

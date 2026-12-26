@@ -1,5 +1,6 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 
 // Xtrackers (DWS) static feed. Bun-only, zero runtime dependencies.
 // ZIP/OpenXML helpers adapted from daggerok/SPDR @ d26fe5547c98f1a259f1198f4e789363b11f2491.
@@ -8,7 +9,7 @@ import { inflateRawSync } from 'node:zlib';
 import { readFileSync as readUpdaterConfig } from 'node:fs';
 import { appendFile, readFile, readdir, mkdir, writeFile, rename, rm } from 'node:fs/promises';
 import { join, dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
@@ -212,8 +213,8 @@ export function parseXlsxSheet(bytes: Uint8Array): string[][] {
   const entries = readZipEntries(bytes);
   const stringsXml = entries.get('xl/sharedStrings.xml');
   const shared = stringsXml ? parseSharedStrings(new TextDecoder().decode(stringsXml)) : [];
-  const sheetName = [...entries.keys()].find(name => /^xl\/worksheets\/sheet1\.xml$/.test(name))
-    ?? [...entries.keys()].find(name => /^xl\/worksheets\/.+\.xml$/.test(name));
+  const sheetName = Array.from(entries.keys()).find(name => /^xl\/worksheets\/sheet1\.xml$/.test(name))
+    ?? Array.from(entries.keys()).find(name => /^xl\/worksheets\/.+\.xml$/.test(name));
   if (!sheetName) throw new Error('XLSX: worksheet not found');
   return parseWorksheetXml(new TextDecoder().decode(entries.get(sheetName)), shared);
 }
@@ -273,14 +274,14 @@ export function parseCatalogRows(rows: string[][], asOfDate: string | null = nul
 }
 export function parseSitemap(xml: string): CatalogFund[] {
   const funds = new Map<string, CatalogFund>();
-  for (const match of xml.matchAll(/<loc(?:\s[^>]*)?>([\s\S]*?)<\/loc>/g)) {
+  for (const match of Array.from(xml.matchAll(/<loc(?:\s[^>]*)?>([\s\S]*?)<\/loc>/g))) {
     const url = cleanText(match[1]);
     const ticker = /^https:\/\/etf\.dws\.com\/en-us\/([A-Z][A-Z0-9.]{1,9})-[^/?]+-etf\/$/.exec(url)?.[1];
     if (!ticker) continue;
     funds.set(ticker, { ticker, name: null, category: null, fundPage: url, inceptionDate: null,
       terValue: null, netTerValue: null, aumValue: null, officialReturns: emptyReturns() });
   }
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 function itemValue(items: unknown, label: string): unknown {
   const found = array(items).map(record).find(item => headerKey(item.key) === headerKey(label));
@@ -371,7 +372,7 @@ export function parseDistributionsRows(rows: string[][], ticker: string): Divide
     if (previous && previous.amount !== amount) throw new Error(`Distributions: ambiguous duplicate ${date}`);
     events.set(date, event);
   }
-  return [...events.values()].sort((a, b) => a.epoch - b.epoch);
+  return Array.from(events.values()).sort((a, b) => a.epoch - b.epoch);
 }
 export function parseNavRows(rows: string[][], ticker: string): NavPoint[] {
   validateWorkbookTicker(rows, ticker);
@@ -383,7 +384,7 @@ export function parseNavRows(rows: string[][], ticker: string): NavPoint[] {
     points.set(date, { date, nav, aum: numberOrNull(row.aum), shares: numberOrNull(row.outstandingshares), dividend: numberOrNull(row.dividendspaid) });
   }
   if (!points.size) throw new Error('Performance: no daily NAV points');
-  return [...points.values()].sort((a, b) => a.date.localeCompare(b.date));
+  return Array.from(points.values()).sort((a, b) => a.date.localeCompare(b.date));
 }
 export function parseChart(payload: unknown): ParsedChart {
   const chart = record(record(payload).chart);
@@ -423,7 +424,7 @@ export function distributionFrequency(raw: string | null, dividends: Dividend[])
   const known: Record<string, [string, number]> = { monthly: ['Monthly', 12], quarterly: ['Quarterly', 4],
     semiannual: ['Semi-annually', 2], semiannually: ['Semi-annually', 2], annual: ['Annually', 1], annually: ['Annually', 1], yearly: ['Annually', 1] };
   if (known[key]) return { frequency: known[key][0], paymentsPerYear: known[key][1] };
-  const dates = [...new Set(dividends.filter(d => d.amount > 0).map(d => d.epoch))].sort((a, b) => a - b).slice(-13);
+  const dates = Array.from(new Set(dividends.filter(d => d.amount > 0).map(d => d.epoch))).sort((a, b) => a - b).slice(-13);
   if (dates.length < 3) return { frequency: dates.length ? 'Unknown' : 'None', paymentsPerYear: null };
   const gaps = dates.slice(1).map((date, i) => (date - dates[i]) / 86400);
   for (const [lo, hi, frequency, payments] of [[20, 40, 'Monthly', 12], [65, 115, 'Quarterly', 4], [140, 220, 'Semi-annually', 2], [300, 400, 'Annually', 1]] as const) {
@@ -483,7 +484,7 @@ export function historySheet(points: NavPoint[], days: ChartDay[]): Sheet {
     rows: days.map(day => ({ Date: day.date, Close: String(day.close), 'Adj Close': String(day.adjClose), Volume: String(day.volume) })) };
   const nav = new Map(points.map(point => [point.date, point]));
   const prices = new Map(days.map(day => [day.date, day]));
-  const dates = [...new Set([...nav.keys(), ...prices.keys()])].sort();
+  const dates = Array.from(new Set([...Array.from(nav.keys()), ...Array.from(prices.keys())])).sort();
   return { headers: HISTORY_HEADERS, asOfDate: dates.at(-1) ?? null, rows: dates.map(date => {
     const n = nav.get(date), p = prices.get(date);
     return { Date: date, NAV: n ? String(n.nav) : '', 'Market Price': p ? String(p.close) : '',
@@ -589,11 +590,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -775,7 +776,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -846,7 +847,7 @@ const BUILTIN_CONTROL_DEFAULTS: Record<string, string> = {
   HISTORY_RANGE: 'max', SEC_UA: DEFAULT_SEC_UA, SKIP_YAHOO: 'false', EDGAR_FALLBACK: 'true', VERBOSE: 'false', USE_SYSTEM_CA: 'auto',
   ...Object.fromEntries(RETURN_PERIODS.flatMap(period => [[`PERFORMANCE_${period}`, ':'], [`TOTAL_RETURN_${period}`, ':']])),
 };
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 function readConfigFile(path: string | URL = CONFIG_FILE_URL): unknown {
   try { return JSON.parse(readUpdaterConfig(path, 'utf8')); }
   catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error; return {}; }
@@ -1101,7 +1102,7 @@ async function readJson(path: string): Promise<JsonRecord> {
 }
 export async function writePages(fundDir: string, ticker: string, kind: 'holdings' | 'history', sheet: Sheet, pageSize: number, source: string): Promise<PageManifest> {
   const manifest = pageManifest(kind, sheet, pageSize, source);
-  for (const [i, path] of manifest.pages.entries()) await writeJsonIfChanged(join(fundDir, path), {
+  for (const [i, path] of Array.from(manifest.pages.entries())) await writeJsonIfChanged(join(fundDir, path), {
     ticker, page: i + 1, pageSize, totalRows: sheet.rows.length, headers: sheet.headers, rows: sheet.rows.slice(i * pageSize, (i + 1) * pageSize),
   });
   return manifest;
@@ -1234,7 +1235,7 @@ function previousDividends(meta: JsonRecord): Dividend[] {
 function mergeDividends(previous: Dividend[], current: Dividend[]): Dividend[] {
   const merged = new Map(previous.map(event => [event.exDate, event]));
   current.forEach(event => merged.set(event.exDate, event));
-  return [...merged.values()].sort((a, b) => a.epoch - b.epoch);
+  return Array.from(merged.values()).sort((a, b) => a.epoch - b.epoch);
 }
 function navFromPublished(sheet: Sheet): NavPoint[] {
   return sheet.rows.flatMap(row => {
@@ -1366,7 +1367,7 @@ export async function writeSummary(config: UpdaterConfig, result: UpdateResult, 
   if (path?.trim()) await appendFile(path, renderUpdateSummary(config, result));
 }
 
-const API_ROOT = fileURLToPath(new URL('../api/xtrackers/', import.meta.url));
+const API_ROOT = fileURLToPath(new URL('../api/xtrackers/', pathToFileURL(__filename).href));
 function catalogFromPrevious(row: JsonRecord): CatalogFund {
   const ticker = sanitizeTicker(row.ticker);
   return { ticker, name: cleanText(row.name) || null, category: cleanText(row.category) || null,
@@ -1426,12 +1427,12 @@ async function updateFund(fund: CatalogFund, previousRow: JsonRecord, root: stri
   });
   const nav = new Map(navFromPublished(previousHistory).map(point => [point.date, point]));
   currentNav?.forEach(point => nav.set(point.date, point));
-  const points = [...nav.values()].sort((a, b) => a.date.localeCompare(b.date));
+  const points = Array.from(nav.values()).sort((a, b) => a.date.localeCompare(b.date));
   const prices = new Map(pricesFromPublished(previousHistory).map(day => [day.date, day]));
   // Only a published Adj Close column is a cent to keep; the NAV schema has none.
-  const chartDays = chart ? keepPublishedAdjClose(previousHistory.headers.includes('Adj Close') ? [...prices.values()] : [], chart.days) : null;
+  const chartDays = chart ? keepPublishedAdjClose(previousHistory.headers.includes('Adj Close') ? Array.from(prices.values()) : [], chart.days) : null;
   chartDays?.forEach(day => prices.set(day.date, day));
-  const days = [...prices.values()].sort((a, b) => a.date.localeCompare(b.date));
+  const days = Array.from(prices.values()).sort((a, b) => a.date.localeCompare(b.date));
   const events = mergeDividends(previousEvents, currentEvents ?? chart?.dividends ?? []);
   if (!currentNav && points.length) retainedSources.push('NAV history');
   if (!chart && days.length) retainedSources.push('market-price history');
@@ -1565,18 +1566,18 @@ export async function runUpdater(config: UpdaterConfig, options: RuntimeOptions 
   // The live catalog (null when only the published feed is known): a catalog-only row it no longer lists is dropped, never retried.
   const live = catalogFresh ? discovered.map(fund => fund.ticker) : null;
   const catalog = new Map(discovered.map(fund => [fund.ticker, fund]));
-  for (const [ticker, row] of previousRows) if (!catalog.has(ticker) && (!live || row.dataFile)) catalog.set(ticker, catalogFromPrevious(row));
+  for (const [ticker, row] of Array.from(previousRows)) if (!catalog.has(ticker) && (!live || row.dataFile)) catalog.set(ticker, catalogFromPrevious(row));
   if (!catalog.size) throw new Error('no official or published catalog available; no files changed');
   // Q27: a TICKERS entry outside the live catalog and the published funds stops the run before any fund request
   assertKnownTickers(config.tickers.size ? Array.from(config.tickers) : null, knownTickers(live, Array.from(previousRows.values())), 'the Xtrackers catalog or published feed');
-  const universe = [...catalog.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  const universe = Array.from(catalog.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
   console.log(`[ catalog   ] ${universe.length} Xtrackers ETFs (${catalogSource})`);
   // A closed fund leaves the run here, before the MAX_FETCHES budget and any request: never fetched, guarded or reported.
   const filtered = withoutClosedFunds(universe.filter(fund => !config.tickers.size || config.tickers.has(fund.ticker)), fund => fund.ticker, CLOSED_FUNDS);
   const deferred = Boolean(config.aumRange || config.terRange || config.dividendYieldRange || config.secYieldRange || Object.keys(config.performanceRanges).length || Object.keys(config.totalReturnRanges).length);
   outputPrintFilter(filtered.length, universe.length, deferred);
   const statePath = join(root, 'update-state.json'), updateState = await readJson(statePath);
-  const scope = outputContentKey({ tickers: [...config.tickers].sort(), aum: config.aumRange, ter: config.terRange, dividend: config.dividendYieldRange, sec: config.secYieldRange, performance: config.performanceRanges, totalReturn: config.totalReturnRanges });
+  const scope = outputContentKey({ tickers: Array.from(config.tickers).sort(), aum: config.aumRange, ter: config.terRange, dividend: config.dividendYieldRange, sec: config.secYieldRange, performance: config.performanceRanges, totalReturn: config.totalReturnRanges });
   // One cursor per filter scope (TICKERS included): a run with other filters never moves or deletes this scope's cursor.
   const scopeId = outputCreateHash('sha256').update(scope).digest('hex').slice(0, 12);
   const cursors: Record<string, string> = Object.fromEntries(Object.entries(record(updateState.cursors)).map(([key, value]) => [key, cleanText(value)]).filter(([, value]) => value));
@@ -1609,7 +1610,7 @@ export async function runUpdater(config: UpdaterConfig, options: RuntimeOptions 
   }
   await Promise.all(Array.from({ length: Math.min(config.concurrency, batch.length) }, worker));
   // A row points at its meta.json only when that file exists (the path is written with the same ./ prefix everywhere).
-  for (const [ticker, row] of rows) {
+  for (const [ticker, row] of Array.from(rows)) {
     const hasMeta = await Bun.file(join(root, 'funds', ticker, 'meta.json')).exists();
     const dataFile = hasMeta ? `./funds/${ticker}/meta.json` : null;
     if (row.dataFile !== dataFile) rows.set(ticker, { ...row, dataFile });
@@ -1625,7 +1626,7 @@ export async function runUpdater(config: UpdaterConfig, options: RuntimeOptions 
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const dividendCharts = dividendsTap(rangeRows.fetchChart);
   const benchRows = benchmarkTap(dividendCharts.fetchChart, benchmarks);
-  const funds = await withBenchmark(root, await withDividends(root, await withSwing(root, await withRange52w(root, markClosedFunds([...rows.values()].sort((a, b) => String(a.ticker).localeCompare(String(b.ticker))), CLOSED_FUNDS)), {
+  const funds = await withBenchmark(root, await withDividends(root, await withSwing(root, await withRange52w(root, markClosedFunds(Array.from(rows.values()).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker))), CLOSED_FUNDS)), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo ? [] : fresh, previous: Array.from(previousRows.values()), concurrency: config.concurrency,
     onError: (ticker, error) => outputNote(`[ swing     ] ${ticker}: ${errorMessage(error)}; published swing metrics kept`),
@@ -1670,20 +1671,21 @@ export async function runUpdater(config: UpdaterConfig, options: RuntimeOptions 
     processedThrough: config.maxFetches > 0 ? lastDispatched : null, newFunds, deadlineReached };
 }
 export { outputFundLine, outputConfigEntries };
-if (import.meta.main) {
-  try {
-    const args = process.argv.slice(2);
-    if (args.some(arg => arg === '-h' || arg === '--help')) printHelp();
-    else {
-      if (args.length) throw new Error(`unknown arguments: ${args.join(' ')}`);
-      const config = readConfig(await runtimeControls());
-      installSystemCa(config.useSystemCa);
-      globalThis.fetch = guardSecContact(globalThis.fetch); // etf-std sec-contact block: no SEC request without the SEC_UA contact
-      const result = await runUpdater(config);
-      await writeSummary(config, result);
-      if (result.failures) process.exitCode = 1;
-    }
-  } catch (error) { console.error(`[ failed    ] ${errorMessage(error)}`); process.exitCode = 1; }
+async function runCli(): Promise<void> {
+  const args = process.argv.slice(2);
+  if (args.some(arg => arg === '-h' || arg === '--help')) printHelp();
+  else {
+    if (args.length) throw new Error(`unknown arguments: ${args.join(' ')}`);
+    const config = readConfig(await runtimeControls());
+    installSystemCa(config.useSystemCa);
+    globalThis.fetch = guardSecContact(globalThis.fetch); // etf-std sec-contact block: no SEC request without the SEC_UA contact
+    const result = await runUpdater(config);
+    await writeSummary(config, result);
+    if (result.failures) process.exitCode = 1;
+  }
+}
+if (require.main === module) {
+  runCli().catch((error: unknown) => { console.error(`[ failed    ] ${errorMessage(error)}`); process.exitCode = 1; });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo
