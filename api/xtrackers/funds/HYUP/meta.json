@@ -8,18 +8,18 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$38.53",
-  "navValue": 38.53,
-  "aum": "$38,530,281",
-  "aumValue": 38530281,
-  "asOfDate": "2026-12-29",
+  "nav": "$38.48",
+  "navValue": 38.48,
+  "aum": "$38,479,962",
+  "aumValue": 38479962,
+  "asOfDate": "2026-12-30",
   "inceptionDate": "2018-01-11",
   "exchange": "NYSE",
   "closePrice": "$38.39",
   "closePriceAsOfDate": "2026-12-30",
-  "premiumDiscount": "0.00%",
-  "premiumDiscountValue": 0,
-  "premiumDiscountAsOfDate": "2026-12-29",
+  "premiumDiscount": "-0.23%",
+  "premiumDiscountValue": -0.2261,
+  "premiumDiscountAsOfDate": "2026-12-30",
   "cusip": "233051259",
   "isin": "US2330512599",
   "distributions": {
@@ -112,8 +112,8 @@
     "tr5y": 20.21,
     "tr10y": null,
     "siAnn": 4.35,
-    "dividendYield": 8.85,
-    "dividendYieldText": "8.85%",
+    "dividendYield": 8.86,
+    "dividendYieldText": "8.86%",
     "dividendYieldBasis": "official-distribution-rate",
     "secYield": 9.69,
     "secYieldText": "9.69%",
@@ -127,8 +127,8 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 719,
-    "asOfDate": "2026-12-29",
+    "totalRows": 709,
+    "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYUP/Securities"
   },
   "history": {
@@ -142,7 +142,7 @@
     "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYUP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYUP"
   },
-  "generatedAt": "2026-12-30T23:41:58.631Z",
+  "generatedAt": "2026-12-31T07:18:06.649Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -162,10 +162,10 @@
     "indexTicker": "SOLHYCHB"
   },
   "yields": {
-    "dividendYield": 8.85,
-    "dividendYieldText": "8.85%",
+    "dividendYield": 8.86,
+    "dividendYieldText": "8.86%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 8.85,
+    "distributionRate": 8.86,
     "secYield": 9.69,
     "secYieldText": "9.69%",
     "secYieldKind": "official DWS 30-day SEC yield"

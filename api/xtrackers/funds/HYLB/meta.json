@@ -8,18 +8,18 @@
   "terValue": 0.05,
   "terGross": "0.05%",
   "terGrossValue": 0.05,
-  "nav": "$34.74",
-  "navValue": 34.74,
-  "aum": "$3,250,985,879",
-  "aumValue": 3250985879,
-  "asOfDate": "2026-12-29",
+  "nav": "$34.70",
+  "navValue": 34.7,
+  "aum": "$3,247,643,386",
+  "aumValue": 3247643386,
+  "asOfDate": "2026-12-30",
   "inceptionDate": "2016-12-07",
   "exchange": "NYSE",
   "closePrice": "$34.62",
   "closePriceAsOfDate": "2026-12-30",
-  "premiumDiscount": "-0.06%",
-  "premiumDiscountValue": -0.0576,
-  "premiumDiscountAsOfDate": "2026-12-29",
+  "premiumDiscount": "-0.23%",
+  "premiumDiscountValue": -0.2306,
+  "premiumDiscountAsOfDate": "2026-12-30",
   "cusip": "233051432",
   "isin": "US2330514322",
   "distributions": {
@@ -130,8 +130,8 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1285,
-    "asOfDate": "2026-12-29",
+    "totalRows": 1262,
+    "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HYLB/Securities"
   },
   "history": {
@@ -145,7 +145,7 @@
     "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HYLB/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HYLB"
   },
-  "generatedAt": "2026-12-30T23:41:53.966Z",
+  "generatedAt": "2026-12-31T07:18:01.966Z",
   "netTerValue": 0.05,
   "source": {
     "provider": "Xtrackers (DWS)",
