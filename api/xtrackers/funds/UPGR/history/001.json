@@ -2,7 +2,7 @@
   "ticker": "UPGR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 869,
+  "totalRows": 872,
   "headers": [
     "Date",
     "NAV",
@@ -5223,6 +5223,24 @@
       "NAV": "20.83",
       "Market Price": "20.851999",
       "Premium/Discount": "0.1056"
+    },
+    {
+      "Date": "2026-12-28",
+      "NAV": "20.81",
+      "Market Price": "20.815001",
+      "Premium/Discount": "0.024"
+    },
+    {
+      "Date": "2026-12-29",
+      "NAV": "20.89",
+      "Market Price": "20.889999",
+      "Premium/Discount": "0"
+    },
+    {
+      "Date": "2026-12-30",
+      "NAV": "",
+      "Market Price": "20.5189",
+      "Premium/Discount": ""
     }
   ]
 }

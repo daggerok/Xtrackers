@@ -2,7 +2,7 @@
   "ticker": "SNPG",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1036,
+  "totalRows": 1039,
   "headers": [
     "Date",
     "NAV",
@@ -225,6 +225,24 @@
       "NAV": "54.03",
       "Market Price": "53.969002",
       "Premium/Discount": "-0.1129"
+    },
+    {
+      "Date": "2026-12-28",
+      "NAV": "53.86",
+      "Market Price": "53.862999",
+      "Premium/Discount": "0.0056"
+    },
+    {
+      "Date": "2026-12-29",
+      "NAV": "53.39",
+      "Market Price": "53.379002",
+      "Premium/Discount": "-0.0206"
+    },
+    {
+      "Date": "2026-12-30",
+      "NAV": "",
+      "Market Price": "52.853699",
+      "Premium/Discount": ""
     }
   ]
 }
