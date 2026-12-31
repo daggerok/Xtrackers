@@ -2,7 +2,7 @@
   "ticker": "NRES",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 715,
+  "totalRows": 716,
   "headers": [
     "Date",
     "NAV",
@@ -4299,6 +4299,12 @@
       "NAV": "29.68",
       "Market Price": "29.517",
       "Premium/Discount": "-0.5492"
+    },
+    {
+      "Date": "2026-12-31",
+      "NAV": "",
+      "Market Price": "29.8647",
+      "Premium/Discount": ""
     }
   ]
 }
