@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-30",
   "inceptionDate": "2025-11-25",
   "exchange": "NASDAQ",
-  "closePrice": "$23.54",
-  "closePriceAsOfDate": "2026-12-30",
+  "closePrice": "$23.55",
+  "closePriceAsOfDate": "2026-12-31",
   "premiumDiscount": "0.74%",
   "premiumDiscountValue": 0.7403,
   "premiumDiscountAsOfDate": "2026-12-30",
@@ -99,7 +99,7 @@
     ],
     "pageSize": 250,
     "totalRows": 500,
-    "asOfDate": "2026-12-29",
+    "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/IND/Securities"
   },
   "history": {
@@ -107,11 +107,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 276,
-    "asOfDate": "2026-12-30",
+    "totalRows": 277,
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/IND/Performance + https://query1.finance.yahoo.com/v8/finance/chart/IND"
   },
-  "generatedAt": "2026-12-31T07:18:09.548Z",
+  "generatedAt": "2026-12-31T20:42:15.355Z",
   "netTerValue": 0.19,
   "source": {
     "provider": "Xtrackers (DWS)",

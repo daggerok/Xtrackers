@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-30",
   "inceptionDate": "2023-10-27",
   "exchange": "Cboe",
-  "closePrice": "$51.88",
-  "closePriceAsOfDate": "2026-12-30",
+  "closePrice": "$51.68",
+  "closePriceAsOfDate": "2026-12-31",
   "premiumDiscount": "0.20%",
   "premiumDiscountValue": 0.2008,
   "premiumDiscountAsOfDate": "2026-12-30",
@@ -139,11 +139,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 797,
-    "asOfDate": "2026-12-30",
+    "totalRows": 798,
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/BHYB/Performance + https://query1.finance.yahoo.com/v8/finance/chart/BHYB"
   },
-  "generatedAt": "2026-12-31T07:16:55.528Z",
+  "generatedAt": "2026-12-31T20:41:02.348Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

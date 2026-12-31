@@ -16,7 +16,7 @@
   "inceptionDate": "2024-10-09",
   "exchange": "Cboe",
   "closePrice": "$30.12",
-  "closePriceAsOfDate": "2026-12-30",
+  "closePriceAsOfDate": "2026-12-31",
   "premiumDiscount": "0.03%",
   "premiumDiscountValue": 0.0332,
   "premiumDiscountAsOfDate": "2026-12-30",
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 89,
-    "asOfDate": "2026-12-29",
+    "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/TRSY/Securities"
   },
   "history": {
@@ -134,11 +134,11 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 558,
-    "asOfDate": "2026-12-30",
+    "totalRows": 559,
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/TRSY/Performance + https://query1.finance.yahoo.com/v8/finance/chart/TRSY"
   },
-  "generatedAt": "2026-12-31T07:18:54.603Z",
+  "generatedAt": "2026-12-31T20:43:00.424Z",
   "netTerValue": 0.06,
   "source": {
     "provider": "Xtrackers (DWS)",

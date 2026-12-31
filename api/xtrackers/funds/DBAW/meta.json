@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-30",
   "inceptionDate": "2014-01-23",
   "exchange": "NYSE",
-  "closePrice": "$46.10",
-  "closePriceAsOfDate": "2026-12-30",
+  "closePrice": "$45.97",
+  "closePriceAsOfDate": "2026-12-31",
   "premiumDiscount": "-0.04%",
   "premiumDiscountValue": -0.0434,
   "premiumDiscountAsOfDate": "2026-12-30",
@@ -131,8 +131,8 @@
       "holdings/007.json"
     ],
     "pageSize": 250,
-    "totalRows": 1689,
-    "asOfDate": "2026-12-29",
+    "totalRows": 1690,
+    "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/DBAW/Securities"
   },
   "history": {
@@ -143,11 +143,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3255,
-    "asOfDate": "2026-12-30",
+    "totalRows": 3256,
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/DBAW/Performance + https://query1.finance.yahoo.com/v8/finance/chart/DBAW"
   },
-  "generatedAt": "2026-12-31T07:17:04.015Z",
+  "generatedAt": "2026-12-31T20:41:12.380Z",
   "netTerValue": 0.4,
   "source": {
     "provider": "Xtrackers (DWS)",

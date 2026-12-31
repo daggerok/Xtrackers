@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-30",
   "inceptionDate": "2013-10-01",
   "exchange": "NYSE",
-  "closePrice": "$21.15",
-  "closePriceAsOfDate": "2026-12-30",
+  "closePrice": "$21.05",
+  "closePriceAsOfDate": "2026-12-31",
   "premiumDiscount": "-0.75%",
   "premiumDiscountValue": -0.7508,
   "premiumDiscountAsOfDate": "2026-12-30",
@@ -126,8 +126,8 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 398,
-    "asOfDate": "2026-12-29",
+    "totalRows": 399,
+    "asOfDate": "2026-12-30",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/HAUZ/Securities"
   },
   "history": {
@@ -138,11 +138,11 @@
       "history/004.json"
     ],
     "pageSize": 1000,
-    "totalRows": 3333,
-    "asOfDate": "2026-12-30",
+    "totalRows": 3334,
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/HAUZ/Performance + https://query1.finance.yahoo.com/v8/finance/chart/HAUZ"
   },
-  "generatedAt": "2026-12-31T07:17:51.639Z",
+  "generatedAt": "2026-12-31T20:41:58.096Z",
   "netTerValue": 0.1,
   "source": {
     "provider": "Xtrackers (DWS)",

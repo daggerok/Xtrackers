@@ -15,8 +15,8 @@
   "asOfDate": "2026-12-30",
   "inceptionDate": "2018-04-05",
   "exchange": "NYSE",
-  "closePrice": "$67.43",
-  "closePriceAsOfDate": "2026-12-30",
+  "closePrice": "$66.92",
+  "closePriceAsOfDate": "2026-12-31",
   "premiumDiscount": "-0.02%",
   "premiumDiscountValue": -0.0178,
   "premiumDiscountAsOfDate": "2026-12-30",
@@ -137,11 +137,11 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2198,
-    "asOfDate": "2026-12-30",
+    "totalRows": 2199,
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/QARP/Performance + https://query1.finance.yahoo.com/v8/finance/chart/QARP"
   },
-  "generatedAt": "2026-12-31T07:18:28.975Z",
+  "generatedAt": "2026-12-31T20:42:35.570Z",
   "netTerValue": 0.19,
   "source": {
     "provider": "Xtrackers (DWS)",
