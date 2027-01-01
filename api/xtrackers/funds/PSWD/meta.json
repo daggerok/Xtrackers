@@ -8,18 +8,18 @@
   "terValue": 0.2,
   "terGross": "0.20%",
   "terGrossValue": 0.2,
-  "nav": "$61.93",
-  "navValue": 61.93,
-  "aum": "$10,218,369",
-  "aumValue": 10218369,
-  "asOfDate": "2026-12-30",
+  "nav": "$61.28",
+  "navValue": 61.28,
+  "aum": "$10,110,835",
+  "aumValue": 10110835,
+  "asOfDate": "2026-12-31",
   "inceptionDate": "2023-07-13",
   "exchange": "NASDAQ",
   "closePrice": "$61.51",
   "closePriceAsOfDate": "2026-12-31",
-  "premiumDiscount": "0.52%",
-  "premiumDiscountValue": 0.5248,
-  "premiumDiscountAsOfDate": "2026-12-30",
+  "premiumDiscount": "0.38%",
+  "premiumDiscountValue": 0.377,
+  "premiumDiscountAsOfDate": "2026-12-31",
   "cusip": "23306X803",
   "isin": "US23306X8039",
   "distributions": {
@@ -84,41 +84,41 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-11-30",
-      "ytd": 46.04,
-      "yr1": 40.42,
-      "yr3": 21.38,
+      "asOfDate": "2026-12-31",
+      "ytd": 86.34,
+      "yr1": 86.34,
+      "yr3": 27.8,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 22.36
+      "sinceInception": 30.61
     },
     "quarterEnd": {
-      "asOfDate": "2026-09-30",
-      "ytd": 45.25,
-      "yr1": 29.38,
-      "yr3": 24.6,
+      "asOfDate": "2026-12-31",
+      "ytd": 86.34,
+      "yr1": 86.34,
+      "yr3": 27.8,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 23.44
+      "sinceInception": 30.61
     }
   },
   "metrics": {
-    "ytd": 46.04,
-    "tr1y": 40.42,
-    "cagr3y": 21.38,
+    "ytd": 86.34,
+    "tr1y": 86.34,
+    "cagr3y": 27.8,
     "cagr5y": null,
     "cagr10y": null,
-    "tr3y": 78.83,
+    "tr3y": 108.73,
     "tr5y": null,
     "tr10y": null,
-    "siAnn": 22.36,
+    "siAnn": 30.61,
     "dividendYield": 0.48,
     "dividendYieldText": "0.48%",
     "dividendYieldBasis": "official-distribution-rate",
     "secYield": -0.16,
     "secYieldText": "-0.16%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
-    "performanceAsOf": "2026-11-30"
+    "performanceAsOf": "2026-12-31"
   },
   "holdings": {
     "pages": [
@@ -126,7 +126,7 @@
     ],
     "pageSize": 250,
     "totalRows": 52,
-    "asOfDate": "2026-12-30",
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/PSWD/Securities"
   },
   "history": {
@@ -138,7 +138,7 @@
     "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/PSWD/Performance + https://query1.finance.yahoo.com/v8/finance/chart/PSWD"
   },
-  "generatedAt": "2026-12-31T22:49:20.460Z",
+  "generatedAt": "2027-01-01T07:38:38.778Z",
   "netTerValue": 0.2,
   "source": {
     "provider": "Xtrackers (DWS)",

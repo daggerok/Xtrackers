@@ -8,18 +8,18 @@
   "terValue": 0.09,
   "terGross": "0.09%",
   "terGrossValue": 0.09,
-  "nav": "$29.80",
-  "navValue": 29.8,
-  "aum": "$8,046,061",
-  "aumValue": 8046061,
-  "asOfDate": "2026-12-30",
+  "nav": "$29.56",
+  "navValue": 29.56,
+  "aum": "$7,980,436",
+  "aumValue": 7980436,
+  "asOfDate": "2026-12-31",
   "inceptionDate": "2025-07-24",
   "exchange": "NASDAQ",
   "closePrice": "$29.53",
   "closePriceAsOfDate": "2026-12-31",
-  "premiumDiscount": "-0.08%",
-  "premiumDiscountValue": -0.0772,
-  "premiumDiscountAsOfDate": "2026-12-30",
+  "premiumDiscount": "-0.11%",
+  "premiumDiscountValue": -0.1083,
+  "premiumDiscountAsOfDate": "2026-12-31",
   "cusip": "23306X795",
   "isin": "US23306X7957",
   "distributions": {
@@ -68,41 +68,41 @@
   },
   "returns": {
     "monthEnd": {
-      "asOfDate": "2026-11-30",
-      "ytd": 17.48,
-      "yr1": 17.69,
+      "asOfDate": "2026-12-31",
+      "ytd": 16.13,
+      "yr1": 16.13,
       "yr3": null,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 16.23
+      "sinceInception": 14.28
     },
     "quarterEnd": {
-      "asOfDate": "2026-09-30",
-      "ytd": 11,
-      "yr1": 13.02,
+      "asOfDate": "2026-12-31",
+      "ytd": 16.13,
+      "yr1": 16.13,
       "yr3": null,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 13.17
+      "sinceInception": 14.28
     }
   },
   "metrics": {
-    "ytd": 17.48,
-    "tr1y": 17.69,
+    "ytd": 16.13,
+    "tr1y": 16.13,
     "cagr3y": null,
     "cagr5y": null,
     "cagr10y": null,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
-    "siAnn": 16.23,
-    "dividendYield": 2.19,
-    "dividendYieldText": "2.19%",
+    "siAnn": 14.28,
+    "dividendYield": 2.21,
+    "dividendYieldText": "2.21%",
     "dividendYieldBasis": "official-distribution-rate",
     "secYield": 1.74,
     "secYieldText": "1.74%",
     "returnsBasis": "derived from official DWS daily NAV with total distributions reinvested at ex-date NAV; not published standardized NAV returns",
-    "performanceAsOf": "2026-11-30"
+    "performanceAsOf": "2026-12-31"
   },
   "holdings": {
     "pages": [
@@ -112,7 +112,7 @@
     ],
     "pageSize": 250,
     "totalRows": 506,
-    "asOfDate": "2026-12-30",
+    "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/export/etf/SPXD/Securities"
   },
   "history": {
@@ -124,7 +124,7 @@
     "asOfDate": "2026-12-31",
     "source": "https://etf.dws.com/api/pdp/en-us/Export/etf/SPXD/Performance + https://query1.finance.yahoo.com/v8/finance/chart/SPXD"
   },
-  "generatedAt": "2026-12-31T22:49:49.620Z",
+  "generatedAt": "2027-01-01T07:39:08.810Z",
   "netTerValue": 0.09,
   "source": {
     "provider": "Xtrackers (DWS)",
@@ -144,10 +144,10 @@
     "indexTicker": "SPXDSWUT"
   },
   "yields": {
-    "dividendYield": 2.19,
-    "dividendYieldText": "2.19%",
+    "dividendYield": 2.21,
+    "dividendYieldText": "2.21%",
     "dividendYieldKind": "official indicated distribution rate / NAV",
-    "distributionRate": 2.19,
+    "distributionRate": 2.21,
     "secYield": 1.74,
     "secYieldText": "1.74%",
     "secYieldKind": "official DWS 30-day SEC yield"
